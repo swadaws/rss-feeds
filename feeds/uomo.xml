@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+<rss xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
 <channel>
 <title>UOMO 新着記事</title>
 <link>https://www.webuomo.jp/</link>
 <description>WEB UOMOの新着記事一覧（非公式RSS）</description>
 <language>ja</language>
-<lastBuildDate>Sun, 29 Nov 2026 06:56:46 +0900</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 07:33:35 +0900</lastBuildDate>
 <item>
 <title>冬ボーナスで大人が買うべき「財布」BEST30【2026-27年最新】</title>
 <link>https://www.webuomo.jp/uomolist/wallet30-202627winter/</link>
@@ -13,8 +13,18 @@
 <pubDate>Sun, 29 Nov 2026 00:00:00 +0900</pubDate>
 <category>UOMO LIST</category>
 <description>&lt;img src="https://img.webuomo.jp/article/sns/image/2b/2b7104b4-7218-4704-8175-6f2182f72640-1200x630.jpg" alt=""&gt;&lt;p&gt;2026-27年冬の新作財布をピックアップ。 人気ブランドの逸品から、 新しい年を一緒に迎える相棒を 見つけて欲しい。&lt;/p&gt;&lt;p&gt;UOMO LIST / Celine&lt;/p&gt;</description>
-<media:content url="https://img.webuomo.jp/article/sns/image/2b/2b7104b4-7218-4704-8175-6f2182f72640-1200x630.jpg" medium="image"/>
-<media:thumbnail url="https://img.webuomo.jp/article/sns/image/2b/2b7104b4-7218-4704-8175-6f2182f72640-1200x630.jpg"/>
+<media:content url="https://img.webuomo.jp/article/sns/image/2b/2b7104b4-7218-4704-8175-6f2182f72640-1200x630.jpg" medium="image" />
+<media:thumbnail url="https://img.webuomo.jp/article/sns/image/2b/2b7104b4-7218-4704-8175-6f2182f72640-1200x630.jpg" />
+</item>
+<item>
+<title>【おしゃれな大人の愛用ダウン】4年着込んだ「ステューシー」。フェードした黒が今ちょうどいい【買ってよかった】</title>
+<link>https://www.webuomo.jp/fashion/bestbuy/IiRF1Q/</link>
+<guid isPermaLink="true">https://www.webuomo.jp/fashion/bestbuy/IiRF1Q/</guid>
+<pubDate>Sun, 29 Nov 2026 00:00:00 +0900</pubDate>
+<category>Fashion</category>
+<description>&lt;img src="https://img.webuomo.jp/article/parts/image/41/4196487f-417f-40b7-aff8-7d3139558da9-3000x2000.jpg" alt=""&gt;&lt;p&gt;ファッションの現場で働くおしゃれな大人たちが、私的愛用品をレビュー。今回は、スタイリストの豊島猛さんが愛用している「STÜSSY（ステューシー）」の「Ripstop Down Puffer Jacket（リップストップ ダウン パファー ジャケット）」。4年ほど前に購入して以来、冬の定番として着続けている一着だ。&lt;/p&gt;&lt;p&gt;Fashion / おしゃれな大人の「買ってよかった」&lt;/p&gt;</description>
+<media:content url="https://img.webuomo.jp/article/parts/image/41/4196487f-417f-40b7-aff8-7d3139558da9-3000x2000.jpg" medium="image" />
+<media:thumbnail url="https://img.webuomo.jp/article/parts/image/41/4196487f-417f-40b7-aff8-7d3139558da9-3000x2000.jpg" />
 </item>
 <item>
 <title>「大人のダウン」200【2026-27年】</title>
@@ -22,7 +32,9 @@
 <guid isPermaLink="true">https://www.webuomo.jp/uomolist/down200-2026aw/</guid>
 <pubDate>Sun, 29 Nov 2026 00:00:00 +0900</pubDate>
 <category>UOMO LIST</category>
-<description>&lt;p&gt;UOMO LIST / THE NORTH FACE PURPLE LABEL×BEAMS&lt;/p&gt;</description>
+<description>&lt;img src="https://img.webuomo.jp/article/sns/image/7e/7e34abf7-f77c-49f7-b55f-090448a38cbe-1200x630.jpg" alt=""&gt;&lt;p&gt;秋から冬へ、今年もダウンアウターの季節が到来。 機能性に優れた中綿のパファージャケットも含め、 推しのダウンを 今年も圧巻のボリュームで、全200着、 随時更新してお届けします。&lt;/p&gt;&lt;p&gt;UOMO LIST / THE NORTH FACE PURPLE LABEL×BEAMS&lt;/p&gt;</description>
+<media:content url="https://img.webuomo.jp/article/sns/image/7e/7e34abf7-f77c-49f7-b55f-090448a38cbe-1200x630.jpg" medium="image" />
+<media:thumbnail url="https://img.webuomo.jp/article/sns/image/7e/7e34abf7-f77c-49f7-b55f-090448a38cbe-1200x630.jpg" />
 </item>
 <item>
 <title>【大人のリーバイス】18通りから選べる「501®」に、同色のジャケットも。金子恵治氏愛用の1950年代モデルを再現した別注を解説</title>
@@ -31,8 +43,8 @@
 <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
 <category>Fashion</category>
 <description>&lt;img src="https://img.webuomo.jp/article/sns/image/fa/faa05a4e-6068-434f-85ca-af24df328000-1200x629.jpg" alt=""&gt;&lt;p&gt;「リーバイス」の「501」の別注を解説。「金子恵治」愛用の1950年代モデルの色落ち、ウエスト6×レングス3の18通りのサイズ、17,600円の価格が支持され、販売直後からサイズ欠けも出るほど話題になっている。&lt;/p&gt;&lt;p&gt;Fashion / ニュース / PR&lt;/p&gt;</description>
-<media:content url="https://img.webuomo.jp/article/sns/image/fa/faa05a4e-6068-434f-85ca-af24df328000-1200x629.jpg" medium="image"/>
-<media:thumbnail url="https://img.webuomo.jp/article/sns/image/fa/faa05a4e-6068-434f-85ca-af24df328000-1200x629.jpg"/>
+<media:content url="https://img.webuomo.jp/article/sns/image/fa/faa05a4e-6068-434f-85ca-af24df328000-1200x629.jpg" medium="image" />
+<media:thumbnail url="https://img.webuomo.jp/article/sns/image/fa/faa05a4e-6068-434f-85ca-af24df328000-1200x629.jpg" />
 </item>
 <item>
 <title>【大人のダウン11選】秋冬春と長く使える「ダウンベスト」がちょうどいい。パタゴニア、ピレネックス... 2026-27年冬新作まとめ</title>
@@ -41,8 +53,8 @@
 <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
 <category>Fashion</category>
 <description>&lt;img src="https://img.webuomo.jp/article/sns/image/78/7820cebd-8f30-49d1-a961-bea822811301-1200x630.jpg" alt=""&gt;&lt;p&gt;肌寒さを感じる程度の秋から冬本番、そして春先まで長く使えるダウンを探しているなら、袖なしのベストタイプがちょうどいい。ここでピックアップした11型なら、保温性もデザイン性も申し分ない。&lt;/p&gt;&lt;p&gt;Fashion / まとめ&lt;/p&gt;</description>
-<media:content url="https://img.webuomo.jp/article/sns/image/78/7820cebd-8f30-49d1-a961-bea822811301-1200x630.jpg" medium="image"/>
-<media:thumbnail url="https://img.webuomo.jp/article/sns/image/78/7820cebd-8f30-49d1-a961-bea822811301-1200x630.jpg"/>
+<media:content url="https://img.webuomo.jp/article/sns/image/78/7820cebd-8f30-49d1-a961-bea822811301-1200x630.jpg" medium="image" />
+<media:thumbnail url="https://img.webuomo.jp/article/sns/image/78/7820cebd-8f30-49d1-a961-bea822811301-1200x630.jpg" />
 </item>
 <item>
 <title>【大人の京都】築150年の京町家に「トムウッド ハウス 京都」がオープン。蝶モチーフの限定ジュエリーも見逃せない</title>
@@ -50,7 +62,9 @@
 <guid isPermaLink="true">https://www.webuomo.jp/fashion/news/2026-11-27-djdDVw/</guid>
 <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
 <category>Fashion</category>
-<description>&lt;p&gt;Fashion / ニュース&lt;/p&gt;</description>
+<description>&lt;img src="https://img.webuomo.jp/article/parts/image/6e/6e9f942a-c976-49f8-86a9-77a2c1428443-1200x800.jpg" alt=""&gt;&lt;p&gt;ノルウェー発のジュエリーブランド「トムウッド」が11月26日、京都・三条エリアに「トムウッド ハウス 京都」をオープン。京町家を改装した趣ある店内には、コレクションが豊富に揃うほかイベントスペースも展開。オープン記念の限定ジュエリーも登場する。&lt;/p&gt;&lt;p&gt;Fashion / ニュース&lt;/p&gt;</description>
+<media:content url="https://img.webuomo.jp/article/parts/image/6e/6e9f942a-c976-49f8-86a9-77a2c1428443-1200x800.jpg" medium="image" />
+<media:thumbnail url="https://img.webuomo.jp/article/parts/image/6e/6e9f942a-c976-49f8-86a9-77a2c1428443-1200x800.jpg" />
 </item>
 <item>
 <title>【差がつく大人のコラボスニーカー】トム ブラウン×アシックス「GEL-KAYANO™ 14」が待望の再販！</title>
@@ -59,8 +73,18 @@
 <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
 <category>SNEAKERS</category>
 <description>&lt;img src="https://img.webuomo.jp/article/sns/image/6a/6ab0c00a-a9a1-4571-af25-d8c9716c2f14-1200x630.jpg" alt=""&gt;&lt;p&gt;米・NY発祥のファッションブランドである「THOM BROWNE（トム ブラウン）」で、今秋冬、最速で完売したアイテムがある。それは、日本が世界に誇るスポーツメーカーの「ASICS（アシックス）」とコラボしたランニングシューズの「GEL-KAYANO™ 14（ゲルカヤノ14）」だ。この特別なコラボフットウェアが11月23日(月)より再発売中。購入に二の足を踏んでいた大人男子は、今度こそ確実にゲットしておこう。&lt;/p&gt;&lt;p&gt;SNEAKERS / ニュース&lt;/p&gt;</description>
-<media:content url="https://img.webuomo.jp/article/sns/image/6a/6ab0c00a-a9a1-4571-af25-d8c9716c2f14-1200x630.jpg" medium="image"/>
-<media:thumbnail url="https://img.webuomo.jp/article/sns/image/6a/6ab0c00a-a9a1-4571-af25-d8c9716c2f14-1200x630.jpg"/>
+<media:content url="https://img.webuomo.jp/article/sns/image/6a/6ab0c00a-a9a1-4571-af25-d8c9716c2f14-1200x630.jpg" medium="image" />
+<media:thumbnail url="https://img.webuomo.jp/article/sns/image/6a/6ab0c00a-a9a1-4571-af25-d8c9716c2f14-1200x630.jpg" />
+</item>
+<item>
+<title>【メンズ乳液・クリーム部門ベスト5】1位はBAUMの「モイスチャライジング エマルジョン n」【プロが選んだ大人名品美容フェス】</title>
+<link>https://www.webuomo.jp/beauty/fes/t/fes-202627fw/cE85Sg/</link>
+<guid isPermaLink="true">https://www.webuomo.jp/beauty/fes/t/fes-202627fw/cE85Sg/</guid>
+<pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
+<category>Beauty</category>
+<description>&lt;img src="https://img.webuomo.jp/article/parts/image/f9/f9b7cfb0-ae5c-4db0-9cae-ad6b5429c60b-800x1000.jpg" alt=""&gt;&lt;p&gt;実際に使って、比べて、採点して、いま買うべきものを見極める美容フェス。今回は普段からUOMOのビューティ企画を担当しているエディター、ヘア＆メイクの3名のプロが、本当におすすめしたい美容アイテムだけをセレクトした。化粧水から育毛ケアまでの8部門・合計40点の名品のランキングを発表！&lt;/p&gt;&lt;p&gt;Beauty / 男の美容フェス&lt;/p&gt;</description>
+<media:content url="https://img.webuomo.jp/article/parts/image/f9/f9b7cfb0-ae5c-4db0-9cae-ad6b5429c60b-800x1000.jpg" medium="image" />
+<media:thumbnail url="https://img.webuomo.jp/article/parts/image/f9/f9b7cfb0-ae5c-4db0-9cae-ad6b5429c60b-800x1000.jpg" />
 </item>
 <item>
 <title>【ルイ・ヴィトン】モノグラムを軽やかな新素材に施した新作「スピーディ」【LOUIS VUITTON】</title>
@@ -68,17 +92,59 @@
 <guid isPermaLink="true">https://www.webuomo.jp/fashion/topic/oElb8g/</guid>
 <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
 <category>Fashion</category>
-<description>&lt;p&gt;Fashion / トピック / PR&lt;/p&gt;</description>
+<description>&lt;img src="https://img.webuomo.jp/article/parts/image/02/02d3f3ff-0521-4121-b6eb-2cbbe8e9db5b-800x1000.jpg" alt=""&gt;&lt;p&gt;「モノグラム」が施されたアイコンバッグが新素材で登場。レザーではなくシルクとリクレイムドナイロンを独自の技法で織り上げ、軽量性と高い耐久性を備えたツイル素材「ルイ･ヴィトン シルクテック」を採用した「スピーディ･バンドリエール 40」。撥水加工、防シワ加工、ほつれ防止加工と至れり尽くせり。自分を心身ともに甘やかそう。&lt;/p&gt;&lt;p&gt;Fashion / トピック / PR&lt;/p&gt;</description>
+<media:content url="https://img.webuomo.jp/article/parts/image/02/02d3f3ff-0521-4121-b6eb-2cbbe8e9db5b-800x1000.jpg" medium="image" />
+<media:thumbnail url="https://img.webuomo.jp/article/parts/image/02/02d3f3ff-0521-4121-b6eb-2cbbe8e9db5b-800x1000.jpg" />
 </item>
 <item>
-<title>賀来賢人がカルティエの時計を選ぶ理由。</title>
-<link>https://www.webuomo.jp/watch/special/a01_cartier2611/</link>
-<guid isPermaLink="true">https://www.webuomo.jp/watch/special/a01_cartier2611/</guid>
+<title>【ロエベの財布＆カードケース4選】ディズニー『ティム・バートン ナイトメアー・ビフォア・クリスマス』とのコラボは完売必至。大人が買うべき新作まとめ</title>
+<link>https://www.webuomo.jp/fashion/matome/BQOJDg/</link>
+<guid isPermaLink="true">https://www.webuomo.jp/fashion/matome/BQOJDg/</guid>
 <pubDate>Wed, 25 Nov 2026 00:00:00 +0900</pubDate>
-<category>WATCH</category>
-<description>&lt;img src="https://img.webuomo.jp/article/sns/image/7c/7c1e2ab8-7f87-419f-95cb-7ec15bc00b56-1200x630.jpg" alt=""&gt;&lt;p&gt;カルティエ ウォッチ コレクターでありメゾンのアンバサダーを務める俳優・賀来賢人さん。なぜ熱烈にカルティエの時計に惹かれるのか。デザインやそれを支え...&lt;/p&gt;&lt;p&gt;WATCH / Celine&lt;/p&gt;</description>
-<media:content url="https://img.webuomo.jp/article/sns/image/7c/7c1e2ab8-7f87-419f-95cb-7ec15bc00b56-1200x630.jpg" medium="image"/>
-<media:thumbnail url="https://img.webuomo.jp/article/sns/image/7c/7c1e2ab8-7f87-419f-95cb-7ec15bc00b56-1200x630.jpg"/>
+<category>Fashion</category>
+<description>&lt;img src="https://img.webuomo.jp/article/sns/image/56/563ebf62-0fc7-421f-b84f-58d676af8da7-1200x630.jpg" alt=""&gt;&lt;p&gt;デザイン性、クラフツマンシップ、機能性を兼ね備えた財布やカードケースを探しているなら、ロエベの新作をチェックしておきたい。完売必至のディズニーコラボから人目を惹く鮮やかなカラーのモデルまで、周りと差がつくアイテムが揃っている。&lt;/p&gt;&lt;p&gt;Fashion / まとめ / PR&lt;/p&gt;</description>
+<media:content url="https://img.webuomo.jp/article/sns/image/56/563ebf62-0fc7-421f-b84f-58d676af8da7-1200x630.jpg" medium="image" />
+<media:thumbnail url="https://img.webuomo.jp/article/sns/image/56/563ebf62-0fc7-421f-b84f-58d676af8da7-1200x630.jpg" />
+</item>
+<item>
+<title>人気サロンが考える「大人ヘアの正解」SNAP</title>
+<link>https://www.webuomo.jp/uomolist/hair-snap/</link>
+<guid isPermaLink="true">https://www.webuomo.jp/uomolist/hair-snap/</guid>
+<pubDate>Wed, 25 Nov 2026 00:00:00 +0900</pubDate>
+<category>UOMO LIST</category>
+<description>&lt;img src="https://img.webuomo.jp/article/sns/image/3a/3a648043-0c9d-4d7b-90f7-4ee3666bf554-3749x1968.jpg" alt=""&gt;&lt;p&gt;人気サロンのスタイリストに大人に相応しいヘアスタイルを聞いた。「直毛を活かしながら、ザクザクとした無造作な動きをつくったベリーショートです。イメージしたの...&lt;/p&gt;&lt;p&gt;UOMO LIST / トップのつぶれとハチ張りをパーマでカバー&lt;/p&gt;</description>
+<media:content url="https://img.webuomo.jp/article/sns/image/3a/3a648043-0c9d-4d7b-90f7-4ee3666bf554-3749x1968.jpg" medium="image" />
+<media:thumbnail url="https://img.webuomo.jp/article/sns/image/3a/3a648043-0c9d-4d7b-90f7-4ee3666bf554-3749x1968.jpg" />
+</item>
+<item>
+<title>【ボッテガ・ヴェネタ初のムーミンコラボ】全アイテムが日本限定！ 「イントレチャート」で表現したバッグや財布、チャームに注目</title>
+<link>https://www.webuomo.jp/fashion/news/2026-11-19-e3JM5w/</link>
+<guid isPermaLink="true">https://www.webuomo.jp/fashion/news/2026-11-19-e3JM5w/</guid>
+<pubDate>Wed, 25 Nov 2026 00:00:00 +0900</pubDate>
+<category>Fashion</category>
+<description>&lt;img src="https://img.webuomo.jp/article/sns/image/80/800d193d-0550-46af-aad5-97ffb2a121ee-1200x630.jpg" alt=""&gt;&lt;p&gt;イタリアのラグジュアリーブランド「BOTTEGA VENETA（ボッテガ・ヴェネタ）」が、フィンランドの作家トーベ・ヤンソンが生み出した「ムーミン」と初のコラボレーションを実現。ムーミンの愛らしいキャラクターや物語の世界観を、ブランドが誇るレザークラフトで表現した特別なコレクションが登場した。&lt;/p&gt;&lt;p&gt;Fashion / ニュース&lt;/p&gt;</description>
+<media:content url="https://img.webuomo.jp/article/sns/image/80/800d193d-0550-46af-aad5-97ffb2a121ee-1200x630.jpg" medium="image" />
+<media:thumbnail url="https://img.webuomo.jp/article/sns/image/80/800d193d-0550-46af-aad5-97ffb2a121ee-1200x630.jpg" />
+</item>
+<item>
+<title>ダウンじゃないほう。「大人のライトアウター」BEST30</title>
+<link>https://www.webuomo.jp/uomolist/lightouter30-2026aw/</link>
+<guid isPermaLink="true">https://www.webuomo.jp/uomolist/lightouter30-2026aw/</guid>
+<pubDate>Wed, 25 Nov 2026 00:00:00 +0900</pubDate>
+<category>UOMO LIST</category>
+<description>&lt;img src="https://img.webuomo.jp/article/sns/image/fb/fbc8d02d-2c16-4041-b6f9-43120496d857-1200x629.jpg" alt=""&gt;&lt;p&gt;冬アウターの選択肢はダウンだけじゃない。 ダウンアウターに負けない軽さと あたたかさを備えた「ダウンじゃないほう」。 全30着をお届け！&lt;/p&gt;&lt;p&gt;UOMO LIST / Montgomery&lt;/p&gt;</description>
+<media:content url="https://img.webuomo.jp/article/sns/image/fb/fbc8d02d-2c16-4041-b6f9-43120496d857-1200x629.jpg" medium="image" />
+<media:thumbnail url="https://img.webuomo.jp/article/sns/image/fb/fbc8d02d-2c16-4041-b6f9-43120496d857-1200x629.jpg" />
+</item>
+<item>
+<title>【大人が買うべきコラボ服】「JW アンダーソン」とスコットランドの老舗「ジョンストンズ オブ エルガン」のコラボに注目！</title>
+<link>https://www.webuomo.jp/fashion/news/2026-11-19-NTcqYQ/</link>
+<guid isPermaLink="true">https://www.webuomo.jp/fashion/news/2026-11-19-NTcqYQ/</guid>
+<pubDate>Wed, 25 Nov 2026 00:00:00 +0900</pubDate>
+<category>Fashion</category>
+<description>&lt;img src="https://img.webuomo.jp/article/sns/image/d4/d403f9cd-1590-499b-b146-ca044d8d6619-1200x630.jpg" alt=""&gt;&lt;p&gt;JW アンダーソンと、スコットランドの老舗テキスタイルブランド「ジョンストンズ オブ エルガン」がコラボレーション。伝統的なチェック柄にモダンなひねりを加えた、スコットランド製のコート、ニット、スカーフの全3アイテムが揃う。&lt;/p&gt;&lt;p&gt;Fashion / ニュース / PR&lt;/p&gt;</description>
+<media:content url="https://img.webuomo.jp/article/sns/image/d4/d403f9cd-1590-499b-b146-ca044d8d6619-1200x630.jpg" medium="image" />
+<media:thumbnail url="https://img.webuomo.jp/article/sns/image/d4/d403f9cd-1590-499b-b146-ca044d8d6619-1200x630.jpg" />
 </item>
 <item>
 <title>40歳男子憧れの時計を、数字で読み解く。A.ランゲ&amp;ゾーネの1、2、3…</title>
@@ -86,7 +152,19 @@
 <guid isPermaLink="true">https://www.webuomo.jp/watch/special/a01_alange-soehne2611/</guid>
 <pubDate>Wed, 25 Nov 2026 00:00:00 +0900</pubDate>
 <category>WATCH</category>
-<description>&lt;p&gt;WATCH / PR&lt;/p&gt;</description>
+<description>&lt;img src="https://img.webuomo.jp/article/sns/image/0a/0a830438-3e79-4534-a82e-cfefb977ed22-1200x630.jpg" alt=""&gt;&lt;p&gt;文字盤で時を示すインデックス。周到に計算され精緻に組み立てられたメカニズム。時計は「数の芸術」でもある。ではA.ランゲ＆ゾーネという稀代のウォッチメ...&lt;/p&gt;&lt;p&gt;WATCH / PR&lt;/p&gt;</description>
+<media:content url="https://img.webuomo.jp/article/sns/image/0a/0a830438-3e79-4534-a82e-cfefb977ed22-1200x630.jpg" medium="image" />
+<media:thumbnail url="https://img.webuomo.jp/article/sns/image/0a/0a830438-3e79-4534-a82e-cfefb977ed22-1200x630.jpg" />
+</item>
+<item>
+<title>賀来賢人がカルティエの時計を選ぶ理由。</title>
+<link>https://www.webuomo.jp/watch/special/a01_cartier2611/</link>
+<guid isPermaLink="true">https://www.webuomo.jp/watch/special/a01_cartier2611/</guid>
+<pubDate>Wed, 25 Nov 2026 00:00:00 +0900</pubDate>
+<category>WATCH</category>
+<description>&lt;img src="https://img.webuomo.jp/article/sns/image/7c/7c1e2ab8-7f87-419f-95cb-7ec15bc00b56-1200x630.jpg" alt=""&gt;&lt;p&gt;カルティエ ウォッチ コレクターでありメゾンのアンバサダーを務める俳優・賀来賢人さん。なぜ熱烈にカルティエの時計に惹かれるのか。デザインやそれを支え...&lt;/p&gt;&lt;p&gt;WATCH / PR&lt;/p&gt;</description>
+<media:content url="https://img.webuomo.jp/article/sns/image/7c/7c1e2ab8-7f87-419f-95cb-7ec15bc00b56-1200x630.jpg" medium="image" />
+<media:thumbnail url="https://img.webuomo.jp/article/sns/image/7c/7c1e2ab8-7f87-419f-95cb-7ec15bc00b56-1200x630.jpg" />
 </item>
 <item>
 <title>旅でも仕事でもバディになれるキャリーケース。なぜあの人は、ブリーフィングを選ぶのか？</title>
@@ -95,8 +173,28 @@
 <pubDate>Wed, 25 Nov 2026 00:00:00 +0900</pubDate>
 <category>LIFE</category>
 <description>&lt;img src="https://img.webuomo.jp/article/sns/image/10/1065fdff-2615-4f41-96ce-d8ae796c6037-1280x720.jpg" alt=""&gt;&lt;p&gt;日頃からキャリーケースを高頻度で使う二人が、高い堅牢性を誇るブリーフィングの「HD」と、軽快な操作性が魅力の「SD」を試した。&lt;/p&gt;&lt;p&gt;LIFE&lt;/p&gt;</description>
-<media:content url="https://img.webuomo.jp/article/sns/image/10/1065fdff-2615-4f41-96ce-d8ae796c6037-1280x720.jpg" medium="image"/>
-<media:thumbnail url="https://img.webuomo.jp/article/sns/image/10/1065fdff-2615-4f41-96ce-d8ae796c6037-1280x720.jpg"/>
+<media:content url="https://img.webuomo.jp/article/sns/image/10/1065fdff-2615-4f41-96ce-d8ae796c6037-1280x720.jpg" medium="image" />
+<media:thumbnail url="https://img.webuomo.jp/article/sns/image/10/1065fdff-2615-4f41-96ce-d8ae796c6037-1280x720.jpg" />
+</item>
+<item>
+<title>【大人が買うべきトートバッグ】ディオール、バレンシアガ... ハイブランドの2026年秋冬新作3選</title>
+<link>https://www.webuomo.jp/fashion/matome/FfnWNA/</link>
+<guid isPermaLink="true">https://www.webuomo.jp/fashion/matome/FfnWNA/</guid>
+<pubDate>Tue, 24 Nov 2026 00:00:00 +0900</pubDate>
+<category>Fashion</category>
+<description>&lt;img src="https://img.webuomo.jp/article/sns/image/46/463880d2-b772-483f-82f3-82be535e8bbc-1200x629.jpg" alt=""&gt;&lt;p&gt;使い勝手も存在感も抜群のトートバッグは、大人の着こなしに欠かせないアイテム。個性的かつ高級感もたっぷりのハイブランドの新作で着こなし全体を格上げしよう。&lt;/p&gt;&lt;p&gt;Fashion / まとめ&lt;/p&gt;</description>
+<media:content url="https://img.webuomo.jp/article/sns/image/46/463880d2-b772-483f-82f3-82be535e8bbc-1200x629.jpg" medium="image" />
+<media:thumbnail url="https://img.webuomo.jp/article/sns/image/46/463880d2-b772-483f-82f3-82be535e8bbc-1200x629.jpg" />
+</item>
+<item>
+<title>【大人が買うべき冬サンダル】「ビルケンシュトック×エトロ」第2弾に注目。名作ボストンとアリゾナがウエスタン調に！</title>
+<link>https://www.webuomo.jp/fashion/news/2026-11-18-8_SRvg/</link>
+<guid isPermaLink="true">https://www.webuomo.jp/fashion/news/2026-11-18-8_SRvg/</guid>
+<pubDate>Tue, 24 Nov 2026 00:00:00 +0900</pubDate>
+<category>Fashion</category>
+<description>&lt;img src="https://img.webuomo.jp/article/sns/image/41/41dde64c-1490-49f5-b0b3-38cc15f7c6ef-1200x630.jpg" alt=""&gt;&lt;p&gt;「BIRKENSTOCK（ビルケンシュトック）」と「ETRO（エトロ）」によるコラボレーションモデルの第2弾が発売された。ウエスタン調のディテールが、足元を華やかに演出する。&lt;/p&gt;&lt;p&gt;Fashion / ニュース / PR&lt;/p&gt;</description>
+<media:content url="https://img.webuomo.jp/article/sns/image/41/41dde64c-1490-49f5-b0b3-38cc15f7c6ef-1200x630.jpg" medium="image" />
+<media:thumbnail url="https://img.webuomo.jp/article/sns/image/41/41dde64c-1490-49f5-b0b3-38cc15f7c6ef-1200x630.jpg" />
 </item>
 <item>
 <title>【大人の黒スニーカー】上質で機能的な「アウール」に注目。セットアップにも似合う「デバイス 1」の新定番3選</title>
@@ -104,7 +202,9 @@
 <guid isPermaLink="true">https://www.webuomo.jp/sneaker/news/2026-11-20-bCLOJQ/</guid>
 <pubDate>Fri, 20 Nov 2026 00:00:00 +0900</pubDate>
 <category>SNEAKERS</category>
-<description>&lt;p&gt;SNEAKERS / PR&lt;/p&gt;</description>
+<description>&lt;img src="https://img.webuomo.jp/article/sns/image/ee/eede641a-3469-4841-839d-12da731be354-1200x630.jpg" alt=""&gt;&lt;p&gt;「Affordable Chic~上質を着こなす日常~」をコンセプトに掲げるメンズブランド「AOURE（アウール）」。洗練されたデザインや上質な素材使いに加え、ストレッチやシワになりにくさ、自宅で洗えるイージーケアなど、日常にうれしい機能も追求。手に取りやすい価格にもこだわり、大人のワードローブを提案している。&lt;/p&gt;&lt;p&gt;SNEAKERS / BOTTEGA VENETA&lt;/p&gt;</description>
+<media:content url="https://img.webuomo.jp/article/sns/image/ee/eede641a-3469-4841-839d-12da731be354-1200x630.jpg" medium="image" />
+<media:thumbnail url="https://img.webuomo.jp/article/sns/image/ee/eede641a-3469-4841-839d-12da731be354-1200x630.jpg" />
 </item>
 <item>
 <title>【lululemon】パフォーマンスを毎日のスタイルに。冬アウターは柔らかなGORE-TEX®か、軽やかなダウンか？</title>
@@ -112,7 +212,9 @@
 <guid isPermaLink="true">https://www.webuomo.jp/fashion/special/a01_lululemon2611/</guid>
 <pubDate>Tue, 17 Nov 2026 00:00:00 +0900</pubDate>
 <category>Fashion</category>
-<description>&lt;p&gt;Fashion / PR&lt;/p&gt;</description>
+<description>&lt;img src="https://img.webuomo.jp/article/sns/image/a6/a6fe81b9-8ee7-4c57-979c-4ed31d540d76-1200x630.jpg" alt=""&gt;&lt;p&gt;スポーツのために培われてきた機能が、ワードローブに新しい選択肢をもたらした。軽さ、暖かさ、天候への対応力... 頼もしい性能を備えながら、都会的なデザ...&lt;/p&gt;&lt;p&gt;Fashion / PR&lt;/p&gt;</description>
+<media:content url="https://img.webuomo.jp/article/sns/image/a6/a6fe81b9-8ee7-4c57-979c-4ed31d540d76-1200x630.jpg" medium="image" />
+<media:thumbnail url="https://img.webuomo.jp/article/sns/image/a6/a6fe81b9-8ee7-4c57-979c-4ed31d540d76-1200x630.jpg" />
 </item>
 <item>
 <title>カーハート WIP、エイトン、ヨーク、バブアー…別注コラボを厳選。アークネッツで楽しむ、秋のウィークエンド</title>
@@ -121,8 +223,8 @@
 <pubDate>Mon, 16 Nov 2026 00:00:00 +0900</pubDate>
 <category>Fashion</category>
 <description>&lt;img src="https://img.webuomo.jp/article/sns/image/42/4270628a-0437-4da1-bb75-ede2100ebf0e-1200x630.jpg" alt=""&gt;&lt;p&gt;よく知っているブランドなのに、どこか新鮮。アークネッツの別注は、各ブランドの定番モデルやこれまで培ってきた素材開発や機能の魅力を活かしながら、色や...&lt;/p&gt;&lt;p&gt;Fashion / PR&lt;/p&gt;</description>
-<media:content url="https://img.webuomo.jp/article/sns/image/42/4270628a-0437-4da1-bb75-ede2100ebf0e-1200x630.jpg" medium="image"/>
-<media:thumbnail url="https://img.webuomo.jp/article/sns/image/42/4270628a-0437-4da1-bb75-ede2100ebf0e-1200x630.jpg"/>
+<media:content url="https://img.webuomo.jp/article/sns/image/42/4270628a-0437-4da1-bb75-ede2100ebf0e-1200x630.jpg" medium="image" />
+<media:thumbnail url="https://img.webuomo.jp/article/sns/image/42/4270628a-0437-4da1-bb75-ede2100ebf0e-1200x630.jpg" />
 </item>
 <item>
 <title>【LE LABO】松浦弥太郎さんに聞く「いい贈り物」ってなんだろう？ ル ラボで考える誰かを想う時間</title>
@@ -130,7 +232,9 @@
 <guid isPermaLink="true">https://www.webuomo.jp/beauty/topic/11-13_lelabo/</guid>
 <pubDate>Fri, 13 Nov 2026 00:00:00 +0900</pubDate>
 <category>Beauty</category>
-<description>&lt;p&gt;Beauty / PR&lt;/p&gt;</description>
+<description>&lt;img src="https://img.webuomo.jp/article/sns/image/db/dbf9c322-40ff-40e8-9d26-bc3b76ff915c-1200x630.jpg" alt=""&gt;&lt;p&gt;大切な人への贈り物に、何を選ぶべきか。松浦弥太郎さんがル ラボ 代官山を訪れ、香水やハンドクリーム、キャンドルを体験。香りを通じて、相手を想う気持ちや、日々の暮らしを豊かにする「いい贈り物」の本質を考える。&lt;/p&gt;&lt;p&gt;Beauty / PR&lt;/p&gt;</description>
+<media:content url="https://img.webuomo.jp/article/sns/image/db/dbf9c322-40ff-40e8-9d26-bc3b76ff915c-1200x630.jpg" medium="image" />
+<media:thumbnail url="https://img.webuomo.jp/article/sns/image/db/dbf9c322-40ff-40e8-9d26-bc3b76ff915c-1200x630.jpg" />
 </item>
 <item>
 <title>【ホワイトゴールド編】大人メンズのための「秋冬服」と「ゴールドアクセサリー」の相性学【マリハ】</title>
@@ -138,7 +242,19 @@
 <guid isPermaLink="true">https://www.webuomo.jp/fashion/topic/2026-10-30-mariha_w/</guid>
 <pubDate>Fri, 30 Oct 2026 00:00:00 +0900</pubDate>
 <category>Fashion</category>
-<description>&lt;p&gt;Fashion&lt;/p&gt;</description>
+<description>&lt;img src="https://img.webuomo.jp/article/sns/image/fa/fa5341ff-3a66-4385-908a-d0842ede062e-1200x630.jpg" alt=""&gt;&lt;p&gt;秋冬の装いに、軽やかさを足したい。そんなときに頼りになるのが、ホワイトゴールドだ。デニムやシャツのような日常着にも、控えめな輝きが服の色や素材を邪魔せず、すっと馴染む。ネックレスとリング、大人の秋冬にさりげなく光を添える2つのスタイルを、マリハのホワイトゴールドで紹介する。&lt;/p&gt;&lt;p&gt;Fashion / PR&lt;/p&gt;</description>
+<media:content url="https://img.webuomo.jp/article/sns/image/fa/fa5341ff-3a66-4385-908a-d0842ede062e-1200x630.jpg" medium="image" />
+<media:thumbnail url="https://img.webuomo.jp/article/sns/image/fa/fa5341ff-3a66-4385-908a-d0842ede062e-1200x630.jpg" />
+</item>
+<item>
+<title>【愛犬との日常を、冒険に】「TAVO」で広がる、ドライブと散歩の楽しみ方。【3役をこなすペットキャリア】</title>
+<link>https://www.webuomo.jp/life/topic/2026-10-28-tavo/</link>
+<guid isPermaLink="true">https://www.webuomo.jp/life/topic/2026-10-28-tavo/</guid>
+<pubDate>Wed, 28 Oct 2026 00:00:00 +0900</pubDate>
+<category>LIFE</category>
+<description>&lt;img src="https://img.webuomo.jp/article/sns/image/2b/2bf1d3f8-4336-411a-8c4e-e4924eff9c06-1280x720.png" alt=""&gt;&lt;p&gt;TAVOは、オランダにルーツを持つベビーブランド“nuna”の作り手が立ち上げたペット用品ブランド。移動の安全性と快適さを追求し、キャリア・カーシート・カートとして3役をこなす設計だ。&lt;/p&gt;&lt;p&gt;LIFE / PR&lt;/p&gt;</description>
+<media:content url="https://img.webuomo.jp/article/sns/image/2b/2bf1d3f8-4336-411a-8c4e-e4924eff9c06-1280x720.png" medium="image" />
+<media:thumbnail url="https://img.webuomo.jp/article/sns/image/2b/2bf1d3f8-4336-411a-8c4e-e4924eff9c06-1280x720.png" />
 </item>
 </channel>
 </rss>

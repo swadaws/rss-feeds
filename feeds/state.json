@@ -510,16 +510,6 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://newswitch.jp/p/50890": {
-   "desc": "12/2（水）～4（金）までインテックス大阪で開催する「MONO × TECH」と、現場改善雑誌「工場管理」のコラボセミナーが、12/3（木）会場内で開催する。「MONO × TECH」は、省人化、自動化、デジタル活用、設備最適化...",
-   "img": "https://images.newswitch.jp/images/b1c8b8b7-eca3-4655-bd1b-3e722fbb441f.png",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/50896": {
-   "desc": "戸田建設は山岳トンネルの覆工作業向けに、覆工コンクリートを打設するために使用する移動式の大型型枠「セントル」を、タブレット端末によるボタン操作一つで所定の位置に自動でセットできる「セントル自動セットシ...",
-   "img": "https://images.newswitch.jp/images/25226fe1-97e8-4424-b6ae-4199a541312f.jpg",
-   "tries": 0
-  },
   "https://newswitch.jp/p/50897": {
    "desc": "日本半導体製造装置協会（ＳＥＡＪ）がまとめた１０月の日本製半導体製造装置の販売高（速報値、８―１０月の３カ月移動平均ベース、輸出含む）によると、総額は前年同月比４４・６％増の５９８４億２１００万円だっ...",
    "img": "https://images.newswitch.jp/images/9a4a5275-954f-4ce3-9e2d-f9a5ceb87743.jpg",
@@ -735,6 +725,11 @@
    "img": "https://images.newswitch.jp/images/df1e068a-b5e8-41f5-8a2a-bce0ae50070a.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/50941": {
+   "desc": "開発費見通し6500億円 京セラは２６日、２０２７年３月期―３１年３月期の５年間で設備投資に計９０００億円を充てると発表した。２６年３月期までの５年間の実績との比較で１５・６％増となる。主にＡＩ（人工知能...",
+   "img": "https://images.newswitch.jp/images/1bc96dcc-6d32-45b1-85b2-2ff8381e5692.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/50942": {
    "desc": "キオクシアは２６日、高速処理により広帯域メモリー（ＨＢＭ）の拡張を目指すソリッド・ステート・ドライブ（ＳＳＤ）の新製品「ＧＰ２シリーズ」を開発したと発表した。読み出し速度を前世代品比約２倍の１８００万...",
    "img": "https://images.newswitch.jp/images/5b89fd5b-1313-47bd-992f-620202d43349.jpg",
@@ -755,6 +750,11 @@
    "img": "https://images.newswitch.jp/images/7a00b9f0-2501-4be0-8bbf-4fb794c41de3.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/50948": {
+   "desc": "官民で供給網・防災推進 環境省、農林水産省、国土交通省、経済産業省の４省は２０２７年１月、企業や研究機関、農林漁業者、ＮＰＯなどが連携し、自然再生型事業を創出する「日本ネイチャーポジティブコンソーシ...",
+   "img": "https://images.newswitch.jp/images/5ebf6b55-b2ed-4df4-94b8-ba3814dcede7.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/50949": {
    "desc": "ジェイフロンティア（東京都渋谷区、中村篤弘社長）は、小中高生が修学旅行中に急な発熱などで体調不良となった時にオンライン診療でサポートする取り組みで、９月の申し込み対象人数が６月に比べて４・５倍超に増え...",
    "img": "https://images.newswitch.jp/images/291c0b9a-5380-4462-9ae7-da430e635c08.jpg",
@@ -765,8 +765,6 @@
  "fashionpost": {},
  "monoque": {},
  "newswitch": {
-  "https://newswitch.jp/p/50890": "2026-11-26T08:53:48.706201+09:00",
-  "https://newswitch.jp/p/50896": "2026-11-26T08:53:48.706201+09:00",
   "https://newswitch.jp/p/50897": "2026-11-26T08:53:48.706201+09:00",
   "https://newswitch.jp/p/50898": "2026-11-26T08:53:48.706201+09:00",
   "https://newswitch.jp/p/50899": "2026-11-26T08:53:48.706201+09:00",
@@ -810,10 +808,12 @@
   "https://newswitch.jp/p/50937": "2026-11-29T06:56:50.077256+09:00",
   "https://newswitch.jp/p/50938": "2026-11-29T06:56:50.077256+09:00",
   "https://newswitch.jp/p/50939": "2026-11-29T06:56:50.077256+09:00",
+  "https://newswitch.jp/p/50941": "2026-11-30T06:58:42.593864+09:00",
   "https://newswitch.jp/p/50942": "2026-11-30T06:00:21.949573+09:00",
   "https://newswitch.jp/p/50943": "2026-11-30T06:00:21.949573+09:00",
   "https://newswitch.jp/p/50944": "2026-11-30T06:00:21.949573+09:00",
   "https://newswitch.jp/p/50945": "2026-11-30T06:00:21.949573+09:00",
+  "https://newswitch.jp/p/50948": "2026-11-30T06:58:42.593864+09:00",
   "https://newswitch.jp/p/50949": "2026-11-30T06:00:21.949573+09:00"
  },
  "uomo": {}

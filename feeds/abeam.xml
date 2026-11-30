@@ -5,7 +5,16 @@
 <link>https://www.abeam.com/jp/ja/</link>
 <description>ABeam Consultingのインサイト新着一覧（非公式RSS、実機ブラウザ経由で定期取得）</description>
 <language>ja</language>
-<lastBuildDate>Sat, 28 Nov 2026 15:33:33 +0900</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 03:22:00 +0900</lastBuildDate>
+<item>
+<title>【イベントレポート】AIが業務を動かすためのエンタープライズアーキテクチャとは――「マイクロオントロジー」で業務とデータの断絶を埋める</title>
+<link>https://www.abeam.com/jp/ja/insights/360/</link>
+<guid isPermaLink="true">https://www.abeam.com/jp/ja/insights/360/</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
+<description>ChatGPTの登場から数年が経ち、多くの企業で生成AIの導入や試行は進んだ。社内規程やマニュアルを読み込ませた問い合わせチャットボットは、いまや珍しいものではない。一方で、「AIがサプライチェーンや基幹業務そのものを動かしている」と言い切れる企業はまだ多くない。AIを“使っている”状態から、AIが“業務を動かしている”状態へ――その間には何が足りないのか。2026年9月30日に開催された「AI博覧会 Fukuoka 2026」では、AIエージェントを企業の業務に組み込むためのエンタープライズアーキテクチャの全体像と、その中核となる「AI Readyプラットフォーム」、そして両社が提唱する「マイクロオントロジー」という考え方が紹介された。</description>
+<media:thumbnail url="https://www.abeam.com/content/dam/abeam/jp/ja/insights/360/insight360_fig_01.jpg"/>
+<media:content url="https://www.abeam.com/content/dam/abeam/jp/ja/insights/360/insight360_fig_01.jpg" medium="image"/>
+</item>
 <item>
 <title>「通信×金融×リアル」で築く競争優位 「選ばれ続ける関係」をつくる“Fusion”による価値創造（ダイヤモンドクォータリー）</title>
 <link>https://www.abeam.com/jp/ja/insights/dq2026/03/</link>

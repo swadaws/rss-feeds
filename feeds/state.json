@@ -555,6 +555,11 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
+  "https://newswitch.jp/p/50774": {
+   "desc": "石油やガスといった国内で消費される一次エネルギーは、その4割しか目的のために利用されず、残る6割は熱として捨てられているのをご存じだろうか。「ヒートポンプ」はそのような熱を大気や水などから汲み上げ、駆動...",
+   "img": "https://images.newswitch.jp/images/75d16a2d-45b4-4639-8707-fc3fff4532c8.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/50898": {
    "desc": "ドライバー待遇改善 供給網全体で仕組みを 国内物流の要であるトラック輸送の担い手が減る中、ドライバーの待遇改善は喫緊の課題だ。国土交通省は改正貨物自動車運送事業法（トラック新法）に...",
    "img": "https://images.newswitch.jp/images/3fa43e2d-32e6-427d-a2aa-2fbab7331264.jpg",
@@ -810,6 +815,7 @@
  "fashionpost": {},
  "monoque": {},
  "newswitch": {
+  "https://newswitch.jp/p/50774": "2026-12-01T01:18:16.127914+09:00",
   "https://newswitch.jp/p/50898": "2026-11-26T08:53:48.706201+09:00",
   "https://newswitch.jp/p/50899": "2026-11-26T08:53:48.706201+09:00",
   "https://newswitch.jp/p/50900": "2026-11-26T08:53:48.706201+09:00",

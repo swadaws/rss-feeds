@@ -5,7 +5,17 @@
 <link>https://newswitch.jp/articles/latest</link>
 <description>ニュースイッチの新着記事一覧（非公式RSS、日付は初回検出時刻で代用）</description>
 <language>ja</language>
-<lastBuildDate>Mon, 30 Nov 2026 23:36:55 +0900</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 01:18:16 +0900</lastBuildDate>
+<item>
+<title>シグマ 産業用ヒートポンプ導入事例</title>
+<link>https://newswitch.jp/p/50774</link>
+<guid isPermaLink="true">https://newswitch.jp/p/50774</guid>
+<pubDate>Tue, 01 Dec 2026 01:18:16 +0900</pubDate>
+<category>ヒートポンプ</category>
+<description>&lt;img src="https://images.newswitch.jp/images/75d16a2d-45b4-4639-8707-fc3fff4532c8.jpg" alt=""&gt;&lt;p&gt;石油やガスといった国内で消費される一次エネルギーは、その4割しか目的のために利用されず、残る6割は熱として捨てられているのをご存じだろうか。「ヒートポンプ」はそのような熱を大気や水などから汲み上げ、駆動...&lt;/p&gt;&lt;p&gt;ヒートポンプ&lt;/p&gt;</description>
+<media:content url="https://images.newswitch.jp/images/75d16a2d-45b4-4639-8707-fc3fff4532c8.jpg" medium="image"/>
+<media:thumbnail url="https://images.newswitch.jp/images/75d16a2d-45b4-4639-8707-fc3fff4532c8.jpg"/>
+</item>
 <item>
 <title>イオン、「食」軸にショッピングセンター再生の狙い…立地‣客層別に改装</title>
 <link>https://newswitch.jp/p/50946</link>
@@ -295,16 +305,6 @@
 <description>&lt;img src="https://images.newswitch.jp/images/55cf8d9a-9c8e-46a9-bfcf-f1ff05764aaa.jpg" alt=""&gt;&lt;p&gt;新規取引に真価発揮 三菱ブランドは、各社の事業活動で実際にどのような力を発揮しているのか。三菱広報委員会と日刊工業新聞社が会員会社３５社の広報担当部長や担当役員らに聞いたところ、最も多かったのは「...&lt;/p&gt;&lt;p&gt;三菱広報委員会&lt;/p&gt;</description>
 <media:content url="https://images.newswitch.jp/images/55cf8d9a-9c8e-46a9-bfcf-f1ff05764aaa.jpg" medium="image"/>
 <media:thumbnail url="https://images.newswitch.jp/images/55cf8d9a-9c8e-46a9-bfcf-f1ff05764aaa.jpg"/>
-</item>
-<item>
-<title>キヤノンが24年ぶり投入、「ArFドライ半導体露光装置」新製品…コストでも優位性訴求</title>
-<link>https://newswitch.jp/p/50924</link>
-<guid isPermaLink="true">https://newswitch.jp/p/50924</guid>
-<pubDate>Fri, 27 Nov 2026 07:06:50 +0900</pubDate>
-<category>半導体露光装置</category>
-<description>&lt;img src="https://images.newswitch.jp/images/9132734e-f33c-4e36-b07b-03c98e3b4442.jpg" alt=""&gt;&lt;p&gt;キヤノンはフッ化アルゴン（ＡｒＦ）ドライ半導体露光装置の新製品「ＦＰＡ―６３００ＡＳ６」の受注を１２月上旬に始める。同社はかつてＡｒＦドライ装置を手がけていたが、２００７年に販売を終了しており、今回の...&lt;/p&gt;&lt;p&gt;半導体露光装置&lt;/p&gt;</description>
-<media:content url="https://images.newswitch.jp/images/9132734e-f33c-4e36-b07b-03c98e3b4442.jpg" medium="image"/>
-<media:thumbnail url="https://images.newswitch.jp/images/9132734e-f33c-4e36-b07b-03c98e3b4442.jpg"/>
 </item>
 </channel>
 </rss>

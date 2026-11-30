@@ -1,10 +1,5 @@
 {
  "__enrich__": {
-  "https://bijutsutecho.com/magazine/news/exhibition/33333": {
-   "desc": "横浜・日本大通りの横浜ユーラシア文化館で、莫高窟世界遺産登録40周年「敦煌・シルクロードの風が立つー平山郁夫と江上波夫の足跡」が開催。資料展示のほか、日本画家の平山郁夫、作家の井上…",
-   "img": "https://bt.imgix.net/magazine/33333/main/1794551755636_0d3d064a9dd4a8aa72c7cecb664937f9.jpg?v=5&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/exhibition/33334": {
    "desc": "東京・大森の大田区立龍子記念館で、現代美術コレクター・高橋龍太郎のコレクションとの連携企画「川端龍子プラスワン（後期）」として、アーティスト・近藤亜樹を招聘した「近藤亜樹 吾は、わ…",
    "img": "https://bt.imgix.net/magazine/33334/main/1794552961569_a36da1b58b14affba0c1e5fb7a594b05.jpg?v=5&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -45,9 +40,19 @@
    "img": "https://bt.imgix.net/magazine/33363/main/1795580452632_9b882203644d06a98ac66c4218465135.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
+  "https://bijutsutecho.com/magazine/news/exhibition/33364": {
+   "desc": "今週閉幕する／開幕した展覧会のなかから、とくに注目したいものをピックアップしてお届け。なお、最新情報は各館公式サイトを参照してほしい。",
+   "img": "https://bt.imgix.net/magazine/33364/main/1795074195108_4f333e0b01da55b0a80184954b99674c.jpg?v=25&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
   "https://bijutsutecho.com/magazine/news/exhibition/33376": {
    "desc": "東京・恵比寿の東京都写真美術館で、映像文化とアートの現在を横断的に紹介する国際フェスティバル「恵比寿映像祭2027」が開催される。会期は2027年2月5日〜21日。",
    "img": "https://bt.imgix.net/magazine/33376/main/1795503110409_e317d8c2b21e4110c3675c274b905b58.jpg?v=11&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/exhibition/33382": {
+   "desc": "京都・大山崎のアサヒグループ大山崎山荘美術館で、同館の開館30周年を記念した企画展「萩尾望都展 ―欧州への憧憬」が開催される。会期は12月19日〜2027年4月11日。",
+   "img": "https://bt.imgix.net/magazine/33382/main/1795619862926_67cf3f6aae0cd155528a51e3c7c2fc84.jpg?v=10&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/exhibition/33385": {
@@ -145,9 +150,9 @@
    "img": "https://bt.imgix.net/magazine/33302/main/1793953042910_e8cb295c53feb0c0b614754ac9744a4f.jpg?v=12&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/report/33332": {
-   "desc": "東京・上野の東京都美術館で、「東京都美術館開館100周年記念 オルセー美術館所蔵 いまを生きる歓び」が開幕した。開館40周年を迎えたパリのオルセー美術館との共同企画となる本展の見ど…",
-   "img": "https://bt.imgix.net/magazine/33332/main/1794547863527_399ffba1647f74c50bd10e5c446b8a82.jpg?v=5&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+  "https://bijutsutecho.com/magazine/news/report/33328": {
+   "desc": "宮城県仙台市のせんだいメディアテークで、津野青嵐と二藤建人の展覧会「ボディ、大丈夫です Body, I’m Fine」が開催されている。会期は1月11日まで。会場の様子をレポートす…",
+   "img": "https://bt.imgix.net/magazine/33328/main/1795566126454_814645a1f6eccfbd7b5980fb3115822e.jpg?v=31&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/report/33358": {
@@ -158,11 +163,6 @@
   "https://bijutsutecho.com/magazine/news/report/33359": {
    "desc": "東京・虎ノ門の菊池寛実記念 智美術館で、植物素材でバスケタリー作品を制作する関島寿子の展覧会「関島寿子 かごについてのかご」が開幕した。会期は2027年3月22日まで。会場の様子を…",
    "img": "https://bt.imgix.net/magazine/33359/main/1794966728580_92930847a1c4fe0ed26062de724e73dc.jpg?v=29&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/report/33366": {
-   "desc": "広島・宮島の大聖院を舞台とするアートプロジェクト「MAFIN 2026（Miyajima Art Festival in the Narrative 2026）」が11月20日に開…",
-   "img": "https://bt.imgix.net/magazine/33366/main/1795078546526_c29693781c2324035ec15b139d9b5035.jpg?v=2&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/report/33368": {
@@ -350,6 +350,16 @@
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/26124152/Poster-BOI-Japan_vertical-3x4-HD.jpg",
    "tries": 0
   },
+  "https://fashionpost.jp/news/408705": {
+   "desc": "JW ANDERSON (JW アンダーソン) が、UGG (アグ) とのコラボレーションコレクションのキャンペーンを公開。Tanya & Zhenya Posternak (ターニャ＆ジェーニャ・ポステルナク) が撮影を手がけ、モデルの Kaia Gerber (カイア・ガーバー) と音楽家 Dev Hynes (デヴ・ハインズ) が出演した。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/26125010/DIGITAL_ONLINE_ONLY_sRGB_3234_IMAGINE_260717_JWANDERSON_UGG_KG_01_121_F1.jpg",
+   "tries": 0
+  },
+  "https://fashionpost.jp/news/408723": {
+   "desc": "STAR JEWELRY (スタージュエリー) が、「Beyond the Stars」をキーワードに掲げたホリディコレクションを展開。無限に広がる宇宙や夜空に瞬く星々をモチーフに、ブランド創立80周年を締めくくるジュエリーの数々が登場。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/26135137/ASTRAL-SKY-e1796006734115.jpg",
+   "tries": 0
+  },
   "https://fashionpost.jp/news/408728": {
    "desc": "LE LABO (ル ラボ) のクラシックキャンドルコレクションに、新たな香り「PAPYRUS 20 (パピリュス 20)」が仲間入り。記憶を留めるという人類の普遍的な営みから生まれた、温もりと奥行きを感じさせる香り。ホリデーシーズンのギフトとしても注目してほしい逸品だ。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/26144940/FY26-Q4_Home_P20_Candle_Lighting_3072x2396.jpg",
@@ -368,6 +378,16 @@
   "https://fashionpost.jp/news/408836": {
    "desc": "PUMA (プーマ) と Jil Sander (ジル サンダー) によるコラボレーション第3弾が展開中。今回は、両ブランドのパートナーシップにおいて初となるアパレルに加え、PUMA を代表するシューズ「SPEEDCAT (スピードキャット)」と「SUEDE (スウェード)」がラインナップ。スポーツウェアの機能性と研ぎ澄まされた美意識が融合したコレクションに注目したい。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/26171100/29d3bc99193cb0b837fb8cc53f050ae5.jpg",
+   "tries": 0
+  },
+  "https://fashionpost.jp/news/408845": {
+   "desc": "SPERRY (スペリー) と Colbo (コルボ) の新作コラボレーションモデル「Sperry x Colbo Sirah Loafer」が発表された。クラシックなシルエットと柔らかな履き心地のレザーシューズが2色展開で発売。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/26180314/106208_LBE_ColboxSperryPocketbook_004_06.jpg",
+   "tries": 0
+  },
+  "https://fashionpost.jp/news/408899": {
+   "desc": "CHANEL (シャネル) が、12月3日(木)から12月16日(水)の間、Warehouse TERRADA D HALL (寺田倉庫 D ホール) にてホリデー特別イベントを開催。今年はウィンター ヴィレッジの住人たちに招かれて、魔法のような冬の世界で心踊るひとときを。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/26185851/1920x1080_LOGO.jpg",
    "tries": 0
   },
   "https://fashionpost.jp/news/408951": {
@@ -400,6 +420,11 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
+  "https://monoque.jp/news/10b12113594586e3c662bfc74efd418ba191480d/": {
+   "desc": "鎌倉製作所は 11 月 12 日、コンテナ型データセンター向け空調ブランド「 AirX 」の新モデルとして、地下水を利用しない顕熱交換方式の「 AirX CROSS 」（ = 写真）を開発したと発表した。冷却能力は 40 ㌔ワットを超え、一般の空調機比で年間の消費電力を約 50% 削減できる見込み。",
+   "img": "https://monoque.jp/assets/images/favicon.png",
+   "tries": 0
+  },
   "https://monoque.jp/news/1c3f57cb44a289f1624826e14d58dd5f52e0a204/": {
    "desc": "ロボット SIer のティーエス（静岡県浜松市）は 3D と 2D カメラを組み合わせたロボットピッキングシステムの提案を強化している。 10 月 16 日までの 2 日間、浜松市で開かれた「ハマロボ展」で、 3D ビジョンによるワークの位置・姿勢認識と 2D カメラによる刻印の読取りを組み合わせ、ピッキングから表裏判別、組付けまでの自動化を主に中小企業などに向けて実演した。",
    "img": "https://monoque.jp/assets/images/favicon.png",
@@ -407,6 +432,16 @@
   },
   "https://monoque.jp/news/23687f01ae210d3dfc3f98d691496f1de596563c/": {
    "desc": "マックスはこのほど、群馬県玉村町の玉村工場敷地内に、独自技術の研究とオープンイノベーションの中核拠点となる「技術研究センター（仮称）」（＝写真）を新設すると発表した。投資額は 70 億円。鉄骨造の地上 2 階建てで、延べ床面積は 5312.51 ㎡。竣工は 2028 年度の予定で、名称や稼働時期は今後改めて公表する。",
+   "img": "https://monoque.jp/assets/images/favicon.png",
+   "tries": 0
+  },
+  "https://monoque.jp/news/2e3a2fd9cfe674c0e767482a794228018e864a35/": {
+   "desc": "クリーンバブル研究所は、水道の蛇口に直結する浄水器型の自己発電式ウイルス除菌装置「バプテスター」について、ポストコロナ時代を見据えた業務用・法人向け市場の開拓を本格化させている。 2022 年に発売した同製品は、水流による自己発電のみで電源を一切使わずにオゾン水を生成するのが特徴だ。新型コロナウイルスを 99% 不活化するほか、インフルエンザウイルスや、アルコール（エタノール）消毒が効かないノロウイルスも除菌するという。コロナ禍の終息に伴い一服した家庭用需要に代わり、飲食店や食品加工場、企業の衛生管理インフラとしての普及を狙う。",
+   "img": "https://monoque.jp/assets/images/favicon.png",
+   "tries": 0
+  },
+  "https://monoque.jp/news/301b077fa690e32259fee9acf83b915c8c5b7d83/": {
+   "desc": "（一社）日本ロボット工業会は 11 月 2 日、小川昌寛前会長（安川電機副社長）の逝去に伴い新会長に小笠原浩氏（安川電機会長兼社長）を選んだ。同日開いた臨時総会後の臨時理事会で決議した。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
@@ -430,13 +465,13 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://monoque.jp/news/5de33210dc8d24ecc2cfe8fc73cbf526804e0ddf/": {
-   "desc": "京都府京田辺市の「南田辺西地区」において、フードテック関連の先端企業や研究機関を集積する約 43 ・ 7 ヘクタールの大規模開発が進んでいる。事業主体及び造成工事を担う準大手ゼネコンのフジタは、すでに現場実装している遠隔操作式バックホーの技術を基盤に、バックホーとダンプトラックを自動連動させる「群管理システム」を導入し、建機自動化による無人化施工による造成に挑む。同社はその先進的な取り組みをアピールするため、従来は手作業で製作していた完成予想模型をフルカラー AM （積層造形・ Additive Manufacturing ）技術によって造形。 10 月 27 ・ 28 日の「京都フードテック…",
+  "https://monoque.jp/news/4ea4cab25959c5d0be9b65134da2d6ffecda0ca3/": {
+   "desc": "建築・船舶用金物や物流機器を手掛ける港製器工業（大阪府高槻市）は、京都市で開かれた「中信ビジネスフェア 2026 」に出展し、新規事業として展開するリチウムフリーの全固体電池「 TNO-S （ティノス）」を披露した。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://monoque.jp/news/6012dc910b9bbe918c4fd474f5c1cd287bbce89c/": {
-   "desc": "安川電機はトヨタ自動車が手がける GAZOO Racing （モータースポーツ活動およびスポーツカーブランド）と共同で、 AI を活用した自律化ロボット生産技術を開発し、 9 月に「蒲郡 GR KART 工房」（愛知県蒲郡市）に導入した。この技術は両社が共同開発したアーク溶接技術「 SFA 工法（ Sequence Freezing Arc Welding ）」の知見を発展させたもので、ロボットが溶接条件の認識・判断から品質確認、補正までを自律的に行う。",
+  "https://monoque.jp/news/5de33210dc8d24ecc2cfe8fc73cbf526804e0ddf/": {
+   "desc": "京都府京田辺市の「南田辺西地区」において、フードテック関連の先端企業や研究機関を集積する約 43 ・ 7 ヘクタールの大規模開発が進んでいる。事業主体及び造成工事を担う準大手ゼネコンのフジタは、すでに現場実装している遠隔操作式バックホーの技術を基盤に、バックホーとダンプトラックを自動連動させる「群管理システム」を導入し、建機自動化による無人化施工による造成に挑む。同社はその先進的な取り組みをアピールするため、従来は手作業で製作していた完成予想模型をフルカラー AM （積層造形・ Additive Manufacturing ）技術によって造形。 10 月 27 ・ 28 日の「京都フードテック…",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
@@ -460,16 +495,6 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://monoque.jp/news/8b0d66ca73d3eb885c8975a70bdea63d665f6a13/": {
-   "desc": "ヤマザキマザックはクラウドサービス「 Mazak iCONNECT 」に、自社開発の AI エージェントを活用したチャットボット機能を 11 月に追加する。機械のアラームへの対処方法や操作方法を AI エージェントがチャット形式で回答し、問題解決までの時間短縮を図る狙い。なお同機能は Mazak iCONNECT の WEB サービスを通じ無償で利用できる。",
-   "img": "https://monoque.jp/assets/images/favicon.png",
-   "tries": 0
-  },
-  "https://monoque.jp/news/98e03f28d9b1cae8bd66cd9a389239b856d7948f/": {
-   "desc": "中国の 3D カメラメーカーの Mech-Mind Robotics は 10 月 29 日、設立 10 周年および香港証券取引所上場を記念したイベントを東京・大田区の展示ショールーム兼トレーニングセンター「 Mech-Lab 」で実施した。日本法人（ Mech-Mind ）設立 5 周年にもあたる節目を迎え、ロボット関連メーカーや SIer 、報道関係者らが多数詰めかけた。",
-   "img": "https://monoque.jp/assets/images/favicon.png",
-   "tries": 0
-  },
   "https://monoque.jp/news/9905a1f1196eafd8d0ea6b8463dabbf836855f6c/": {
    "desc": "長谷川工業は 10 月 29 、 30 日の両日、心斎橋 PARCO で「 Hasegawa FES2026 」を開催した。今年 12 月に迎える創業 70 周年にちなみ、テーマは「 70 祭（さい）」。来年発売の新製品や主力製品に加え、往年の名作や歴代広告を展示し同社の歩みと未来を一挙に発信した。",
    "img": "https://monoque.jp/assets/images/favicon.png",
@@ -482,11 +507,6 @@
   },
   "https://monoque.jp/news/bf17f554f74ee9ef493f86740d2f8954af50d753/": {
    "desc": "物流関連サービスを展開する OTW （東京都北区）は 10 月、荷主と運送事業者をつなぐ配車マッチングプラットフォーム「 TORAX 」を開設した。",
-   "img": "https://monoque.jp/assets/images/favicon.png",
-   "tries": 0
-  },
-  "https://monoque.jp/news/cf2206a68f9b59c915b601642c4a20e950a9e06c/": {
-   "desc": "老舗工具メーカー、ロブテックスが 2023 年に立ち上げた上質工具ブランド「 J-CRAFT 99 」が、目下急拡大している。意欲的なペースで続々と新たな工具を投入。しかもその顔触れの多くを、「 LED ワークライト」「マグネットトレイ」「エアコンバルブツールプラス」など、従来の同社のラインナップからすると異色の工具が占めているのだ。「エビ印がなぜライトを？」と疑問に思うかもしれない。だが開発陣に話を聞いてみると、同社が J-CRAFT99 シリーズに込めた想いや使い手の困りごとを先回りした細かな配慮、ならではのこだわりポイントまで、 1 丁の工具に秘められた奥深い背景が見えてきた。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
@@ -508,11 +528,6 @@
   "https://monoque.jp/news/fd3e622a11c0b813e66a5543699f7f482822b31f/": {
    "desc": "愛知産業は 11 月 9 日から 11 日までの 3 日間（ 9 日は関係者のみ）、相模原事業所で「第 8 回 AS テクノフェア」を開いた。海外メーカー 17 社などが出展し、金属接合を中心とした最新技術の実演展示に加え、国内外のトップランナーによるセミナーなどを行った。",
    "img": "https://monoque.jp/assets/images/favicon.png",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/50897": {
-   "desc": "日本半導体製造装置協会（ＳＥＡＪ）がまとめた１０月の日本製半導体製造装置の販売高（速報値、８―１０月の３カ月移動平均ベース、輸出含む）によると、総額は前年同月比４４・６％増の５９８４億２１００万円だっ...",
-   "img": "https://images.newswitch.jp/images/9a4a5275-954f-4ce3-9e2d-f9a5ceb87743.jpg",
    "tries": 0
   },
   "https://newswitch.jp/p/50898": {
@@ -543,11 +558,6 @@
   "https://newswitch.jp/p/50903": {
    "desc": "デル・テクノロジーズ（東京都千代田区、ジョン・ロボトム社長）は、個人向けノートパソコン（ＰＣ）「Ｄｅｌｌ １４Ｓ＝写真」を発売した。６月発売の個人向けハイエンド機種「ＸＰＳ１３」と同様に、軽量・薄型を...",
    "img": "https://images.newswitch.jp/images/ea18eec7-9a51-4c8d-a452-e3d1172d98a0.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/50904": {
-   "desc": "日本郵船はジャパンマリンユナイテッド（横浜市西区）の有明事業所（熊本県長洲町）で建造されたアンモニア燃料アンモニア輸送船を「いざなみ＝写真」と命名した。同船は主機・補機ともにアンモニア燃料エンジンを採...",
-   "img": "https://images.newswitch.jp/images/38056f93-83ff-40c7-9ec7-e4a483ce44f1.jpg",
    "tries": 0
   },
   "https://newswitch.jp/p/50905": {
@@ -725,6 +735,11 @@
    "img": "https://images.newswitch.jp/images/df1e068a-b5e8-41f5-8a2a-bce0ae50070a.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/50940": {
+   "desc": "経済産業省は２６日、経済安全保障推進法に基づき、スズキとエリーパワー（東京都品川区）による定置用リチウムイオン電池（ＬｉＢ）のセル、モジュールの開発・量産計画を認定し、最大約１８７億円を補助すると発表...",
+   "img": "https://images.newswitch.jp/images/88892329-801e-4a25-877d-3fba80ba2e0b.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/50941": {
    "desc": "開発費見通し6500億円 京セラは２６日、２０２７年３月期―３１年３月期の５年間で設備投資に計９０００億円を充てると発表した。２６年３月期までの５年間の実績との比較で１５・６％増となる。主にＡＩ（人工知能...",
    "img": "https://images.newswitch.jp/images/1bc96dcc-6d32-45b1-85b2-2ff8381e5692.jpg",
@@ -750,6 +765,11 @@
    "img": "https://images.newswitch.jp/images/7a00b9f0-2501-4be0-8bbf-4fb794c41de3.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/50947": {
+   "desc": "ＡＮＡホールディングス（ＨＤ）はジャパンジェネラルアヴィエイションサービス（ＪＧＡＳ、東京都港区）と協力し、基礎訓練課程の操縦士養成を目的とした新会社ＡＮＡ Ｎｅｘｔ Ａｖｉａｔｉｏｎ（東京都大田区）...",
+   "img": "https://images.newswitch.jp/images/8fa3647d-206f-4e51-a23c-c1f648181312.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/50948": {
    "desc": "官民で供給網・防災推進 環境省、農林水産省、国土交通省、経済産業省の４省は２０２７年１月、企業や研究機関、農林漁業者、ＮＰＯなどが連携し、自然再生型事業を創出する「日本ネイチャーポジティブコンソーシ...",
    "img": "https://images.newswitch.jp/images/5ebf6b55-b2ed-4df4-94b8-ba3814dcede7.jpg",
@@ -765,14 +785,12 @@
  "fashionpost": {},
  "monoque": {},
  "newswitch": {
-  "https://newswitch.jp/p/50897": "2026-11-26T08:53:48.706201+09:00",
   "https://newswitch.jp/p/50898": "2026-11-26T08:53:48.706201+09:00",
   "https://newswitch.jp/p/50899": "2026-11-26T08:53:48.706201+09:00",
   "https://newswitch.jp/p/50900": "2026-11-26T08:53:48.706201+09:00",
   "https://newswitch.jp/p/50901": "2026-11-26T08:53:48.706201+09:00",
   "https://newswitch.jp/p/50902": "2026-11-26T08:53:48.706201+09:00",
   "https://newswitch.jp/p/50903": "2026-11-26T08:53:48.706201+09:00",
-  "https://newswitch.jp/p/50904": "2026-11-26T08:53:48.706201+09:00",
   "https://newswitch.jp/p/50905": "2026-11-26T08:53:48.706201+09:00",
   "https://newswitch.jp/p/50906": "2026-11-26T12:07:58.935094+09:00",
   "https://newswitch.jp/p/50907": "2026-11-26T08:53:48.706201+09:00",
@@ -808,11 +826,13 @@
   "https://newswitch.jp/p/50937": "2026-11-29T06:56:50.077256+09:00",
   "https://newswitch.jp/p/50938": "2026-11-29T06:56:50.077256+09:00",
   "https://newswitch.jp/p/50939": "2026-11-29T06:56:50.077256+09:00",
+  "https://newswitch.jp/p/50940": "2026-11-30T12:16:24.727322+09:00",
   "https://newswitch.jp/p/50941": "2026-11-30T06:58:42.593864+09:00",
   "https://newswitch.jp/p/50942": "2026-11-30T06:00:21.949573+09:00",
   "https://newswitch.jp/p/50943": "2026-11-30T06:00:21.949573+09:00",
   "https://newswitch.jp/p/50944": "2026-11-30T06:00:21.949573+09:00",
   "https://newswitch.jp/p/50945": "2026-11-30T06:00:21.949573+09:00",
+  "https://newswitch.jp/p/50947": "2026-11-30T12:16:24.727322+09:00",
   "https://newswitch.jp/p/50948": "2026-11-30T06:58:42.593864+09:00",
   "https://newswitch.jp/p/50949": "2026-11-30T06:00:21.949573+09:00"
  },

@@ -45,11 +45,6 @@
    "img": "https://bt.imgix.net/magazine/33363/main/1795580452632_9b882203644d06a98ac66c4218465135.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/exhibition/33364": {
-   "desc": "今週閉幕する／開幕した展覧会のなかから、とくに注目したいものをピックアップしてお届け。なお、最新情報は各館公式サイトを参照してほしい。",
-   "img": "https://bt.imgix.net/magazine/33364/main/1795074195108_4f333e0b01da55b0a80184954b99674c.jpg?v=25&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/exhibition/33376": {
    "desc": "東京・恵比寿の東京都写真美術館で、映像文化とアートの現在を横断的に紹介する国際フェスティバル「恵比寿映像祭2027」が開催される。会期は2027年2月5日〜21日。",
    "img": "https://bt.imgix.net/magazine/33376/main/1795503110409_e317d8c2b21e4110c3675c274b905b58.jpg?v=11&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -65,9 +60,9 @@
    "img": "https://bt.imgix.net/magazine/33390/main/1795747352086_55c06f9550675ff445941ada43cfa951.jpg?v=11&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/headline/33320": {
-   "desc": "ナショナル・ポートレート・ギャラリーとCHANEL Culture Fund（シャネル文化基金）が、写真専門のキュレーター職を新設する。2021年から続く両者の協働の新たな取り組み…",
-   "img": "https://bt.imgix.net/magazine/33320/main/1794546077200_53e514764fd69db26f90b673e1051d50.jpg?v=10&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+  "https://bijutsutecho.com/magazine/news/exhibition/33391": {
+   "desc": "神奈川県箱根町のポーラ美術館で、開館25周年記念企画展の第3弾「オリヴァー・ビア：The Cave」が開催される。会期は2027年12月11日〜2028年5月（予定）。",
+   "img": "https://bt.imgix.net/magazine/33391/main/1795749713333_91d8743897e0237c007a015efd9e26b7.jpg?v=12&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/headline/33345": {
@@ -138,6 +133,11 @@
   "https://bijutsutecho.com/magazine/news/promotion/33357": {
    "desc": "作品の展示・販売にとどまらず、若手アーティストの育成や国際交流にも力を注ぐ、台湾発の「WHATZ International Contemporary Art Fair」。今年は金…",
    "img": "https://bt.imgix.net/magazine/33357/main/1794901322596_fc862829c134e59a7648fcc2fb235b0e.jpg?v=14&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/report/33200": {
+   "desc": "千葉県佐倉市にある国立歴史民俗博物館で、企画展示「アイヌ民族と博覧会 ―150年の経験―」が11月29日まで開催されている。会場の様子をレポートする。",
+   "img": "https://bt.imgix.net/magazine/33200/main/1792626497063_817f5bc4c6b9dc0ca257d21bbbe5a453.jpg?v=65&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/report/33302": {

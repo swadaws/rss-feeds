@@ -110,11 +110,6 @@
    "img": "https://bt.imgix.net/magazine/33159/main/1794482256124_5a3c4aeaf8c96d7500feb8f32cc86aa7.jpg?v=23&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/promotion/33290": {
-   "desc": "東京・墨田区内各所で、初開催となる「すみだ五彩の芸術祭」が開催されている。会期は9月4日〜12月20日。「すみだの五彩」をテーマに、古民家や工場、大学キャンパスなどを舞台として、街…",
-   "img": "https://bt.imgix.net/magazine/33290/main/1793856232283_13a17462c9019d30282c6509d7965559.jpg?v=36&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/promotion/33353": {
    "desc": "大阪・梅田のグラングリーン大阪内のVS.で、韓国のフォトグラファー・キム・ヨンジュンと日本のアートディレクター・吉田ユニによるコラボレーション写真展「KIM YEONG JUN ×…",
    "img": "https://bt.imgix.net/magazine/33353/main/1794886934071_4385dc5d190e694860eaa16435e0e954.jpg?v=23&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -170,6 +165,11 @@
    "img": "https://bt.imgix.net/magazine/33368/main/1795140552703_2e2eaca20ef99956d537d1926922881a.jpg?v=31&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
+  "https://bijutsutecho.com/magazine/news/report/33370": {
+   "desc": "ニューヨークのニュー・ミュージアムで、アーサー・ジャファの過去最大規模となる個展「私はトニーだ（I Am Tony）」が開催されている。会期は2027年1月4日まで。約40年にわた…",
+   "img": "https://bt.imgix.net/magazine/33370/main/1795335584299_f711f33406ca4f17c6cc9e7126472d25.jpg?v=10&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
   "https://bijutsutecho.com/magazine/news/report/33371": {
    "desc": "ノルウェーを代表する画家のひとり、ニコライ・アストルップ（1880〜1928）の日本初となる大規模回顧展「ニコライ・アストルップ 創造する庭」が、東京・丸の内の東京ステーションギャ…",
    "img": "https://bt.imgix.net/magazine/33371/main/1795156331111_cf09343eeb448a983762ddaaf67d22c9.jpg?v=2&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -178,11 +178,6 @@
   "https://bijutsutecho.com/magazine/news/report/33372": {
    "desc": "現代アートチーム・目［mé］によるプロジェクト《まさゆめ》が、東京・奥多摩町に登場した。2021年の代々木公園でのお披露目から、じつに5年ぶりの再展示となる。",
    "img": "https://bt.imgix.net/magazine/33372/main/1795247580425_b294b793c412faf0148f344a0611e513.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/report/33374": {
-   "desc": "近代日本画の巨匠・川端龍子と現代アーティスト・近藤亜樹の作品をともに紹介する「近藤亜樹 吾は、わたしは、」が、東京・大田区の龍子記念館で開幕した。高橋龍太郎コレクションからの出品作…",
-   "img": "https://bt.imgix.net/magazine/33374/main/1795483438151_589860e1cbece6903b92058cc51a7b67.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/report/33379": {
@@ -560,41 +555,6 @@
    "img": "https://images.newswitch.jp/images/75d16a2d-45b4-4639-8707-fc3fff4532c8.jpg",
    "tries": 0
   },
-  "https://newswitch.jp/p/50898": {
-   "desc": "ドライバー待遇改善 供給網全体で仕組みを 国内物流の要であるトラック輸送の担い手が減る中、ドライバーの待遇改善は喫緊の課題だ。国土交通省は改正貨物自動車運送事業法（トラック新法）に...",
-   "img": "https://images.newswitch.jp/images/3fa43e2d-32e6-427d-a2aa-2fbab7331264.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/50899": {
-   "desc": "東北大学は半導体の後工程の高度化を目指し、先端パッケージングや、異なる種類の半導体チップを積むヘテロ集積化に関する研究開発コンソーシアムを立ち上げた。東北大の研究拠点や次世代放射光施設「ナノテラス」を...",
-   "img": "https://images.newswitch.jp/images/bea7c43c-ebcc-4405-be2f-3ec4f7122ae6.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/50900": {
-   "desc": "エアロネクスト（東京都渋谷区、田路圭輔社長）は、子会社のネクストデリバリー（山梨県小菅村）とともに、ドローンを活用した新たなスマート物流サービスを全国各地で展開している。現在、展開する自治体は小菅村な...",
-   "img": "https://images.newswitch.jp/images/29c9fc96-a863-4e02-8b59-4f3e09708dfd.png",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/50901": {
-   "desc": "「再興計画」着々、稼ぐ力強化 東芝の業績回復が続く。ＡＩ（人工知能）・データセンター（ＤＣ）の普及などを背景に主力の電力機器やインフラ関連が伸びる。ＡＩ・ＤＣ市場の拡大傾向は続く見込みで、東芝の商機は...",
-   "img": "https://images.newswitch.jp/images/3236184f-95e2-4b72-9723-2319c9421e54.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/50902": {
-   "desc": "ワーク供給回収を題材に フィジカルＡＩ（人工知能）の実装が進んでいる。フィジカルＡＩではロボットを遠隔操作してデータを集め、ＡＩに学習させて作業を自動化する。ただロボット自身が持つカメラやセンサーだけ...",
-   "img": "https://images.newswitch.jp/images/ca37e9a1-26dd-4e27-8f5d-44c171de28c2.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/50903": {
-   "desc": "デル・テクノロジーズ（東京都千代田区、ジョン・ロボトム社長）は、個人向けノートパソコン（ＰＣ）「Ｄｅｌｌ １４Ｓ＝写真」を発売した。６月発売の個人向けハイエンド機種「ＸＰＳ１３」と同様に、軽量・薄型を...",
-   "img": "https://images.newswitch.jp/images/ea18eec7-9a51-4c8d-a452-e3d1172d98a0.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/50905": {
-   "desc": "徳島県が蓄電池産業を地域経済の柱に育てようとしている。２０２４年７月に策定した「徳島バッテリーバレイ構想」を軸に、県内に集積する電池材料や部材、製造設備などの強みを生かしながら、企業誘致と県内企業の育...",
-   "img": "https://images.newswitch.jp/images/2ee235f0-510a-442c-b292-3ac82d37d1ea.jpg",
-   "tries": 0
-  },
   "https://newswitch.jp/p/50906": {
    "desc": "西松建設はクボタ、極東興和（広島市東区）と共同で、道路橋の床版取替工事におけるプレキャスト・プレストレストコンクリート（ＰＣ）床版の新接合技術「ボルト接合式継手（ボルトグリップジョイント）」を開発した...",
    "img": "https://images.newswitch.jp/images/4292024d-a3cb-47d8-8f27-8507f2b74514.jpg",
@@ -809,6 +769,41 @@
    "desc": "ジェイフロンティア（東京都渋谷区、中村篤弘社長）は、小中高生が修学旅行中に急な発熱などで体調不良となった時にオンライン診療でサポートする取り組みで、９月の申し込み対象人数が６月に比べて４・５倍超に増え...",
    "img": "https://images.newswitch.jp/images/291c0b9a-5380-4462-9ae7-da430e635c08.jpg",
    "tries": 0
+  },
+  "https://newswitch.jp/p/50950": {
+   "desc": "乗用車メーカー８社がまとめた１０月の生産実績によると、８社合計の世界生産は前年同月比５・２％減の２１１万１３５４台となり、３カ月連続で前年同月を下回った。世界生産で前年同月を上回ったのは、インドで生産...",
+   "img": "https://images.newswitch.jp/images/b83b40f5-a7d8-48d2-85b4-c5f24c54c8fe.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/50951": {
+   "desc": "トヨタ自動車は福岡県苅田町で計画する車載電池を含めた新工場の建設を再度延期した。当初、電気自動車（ＥＶ）向け電池工場を新設する計画だったが、２０２５年１１月にＥＶの普及には時間がかかるとして延期を決め...",
+   "img": "https://images.newswitch.jp/images/9d45a915-33e0-4c8d-aa13-01c83026c4a4.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/50952": {
+   "desc": "光岡自動車（富山市、大野貢社長）は、新型のカスタムカー「ＬＡ１＝写真」を発売した。２０２８年までに計２００台の生産・出荷を計画するが、部品などの調達状況に応じて調整する。職人の手作業で生産するバンパー...",
+   "img": "https://images.newswitch.jp/images/3e7da760-feb1-4b90-9f2f-3da8f781a951.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/50953": {
+   "desc": "ＪＲ東日本は品川駅にフィルム型ペロブスカイト太陽電池（写真）を導入し、２０２７年度上期に使用開始を目指す。鉄道施設での発電性能や施工性、設置環境への適用性などを検証し、将来的に駅ホーム屋根などへの鉄道...",
+   "img": "https://images.newswitch.jp/images/f6e731db-4b6e-478c-8064-0e1cac02320b.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/50954": {
+   "desc": "【第一製品開発本部 第一製品開発部部長 一野健人氏】 開発チームの思いやこだわりを詰めた。大切な人たちとの遠出を楽しめる「プレミアムグランドツーリング」をテーマに、最高のミニバン...",
+   "img": "https://images.newswitch.jp/images/d533372e-39f7-4c4f-8736-2d441f1d582e.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/50955": {
+   "desc": "白州の愛鳥活動50年 自然を回復軌道に転じさせる「ネイチャーポジティブ（ＮＰ）」を目指す世界目標ができて４年。産業界で生物多様性が事業の基盤であるという認識が広がった。また、生態系の劣化が災害の一因にな...",
+   "img": "https://images.newswitch.jp/images/0b465349-898d-4333-8127-30cdb8ae0eb1.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/50956": {
+   "desc": "中性原子方式の量子コンピューターが世界で注目をされている。量子計算機は現在の計算機の性能を超え、新薬や革新素材の開発に貢献するとされるが、実用化にはハードルがある。中性原子方式は実用化に必須の大規模化...",
+   "img": "https://images.newswitch.jp/images/9bd3188e-aa45-47d5-9528-f1cafedcd21c.jpg",
+   "tries": 0
   }
  },
  "bijutsutecho": {},
@@ -816,13 +811,6 @@
  "monoque": {},
  "newswitch": {
   "https://newswitch.jp/p/50774": "2026-12-01T01:18:16.127914+09:00",
-  "https://newswitch.jp/p/50898": "2026-11-26T08:53:48.706201+09:00",
-  "https://newswitch.jp/p/50899": "2026-11-26T08:53:48.706201+09:00",
-  "https://newswitch.jp/p/50900": "2026-11-26T08:53:48.706201+09:00",
-  "https://newswitch.jp/p/50901": "2026-11-26T08:53:48.706201+09:00",
-  "https://newswitch.jp/p/50902": "2026-11-26T08:53:48.706201+09:00",
-  "https://newswitch.jp/p/50903": "2026-11-26T08:53:48.706201+09:00",
-  "https://newswitch.jp/p/50905": "2026-11-26T08:53:48.706201+09:00",
   "https://newswitch.jp/p/50906": "2026-11-26T12:07:58.935094+09:00",
   "https://newswitch.jp/p/50907": "2026-11-26T08:53:48.706201+09:00",
   "https://newswitch.jp/p/50908": "2026-11-26T08:53:48.706201+09:00",
@@ -865,7 +853,14 @@
   "https://newswitch.jp/p/50946": "2026-11-30T17:56:20.811733+09:00",
   "https://newswitch.jp/p/50947": "2026-11-30T12:16:24.727322+09:00",
   "https://newswitch.jp/p/50948": "2026-11-30T06:58:42.593864+09:00",
-  "https://newswitch.jp/p/50949": "2026-11-30T06:00:21.949573+09:00"
+  "https://newswitch.jp/p/50949": "2026-11-30T06:00:21.949573+09:00",
+  "https://newswitch.jp/p/50950": "2026-12-01T07:13:52.743169+09:00",
+  "https://newswitch.jp/p/50951": "2026-12-01T07:13:52.743169+09:00",
+  "https://newswitch.jp/p/50952": "2026-12-01T07:13:52.743169+09:00",
+  "https://newswitch.jp/p/50953": "2026-12-01T07:13:52.743169+09:00",
+  "https://newswitch.jp/p/50954": "2026-12-01T07:13:52.743169+09:00",
+  "https://newswitch.jp/p/50955": "2026-12-01T07:13:52.743169+09:00",
+  "https://newswitch.jp/p/50956": "2026-12-01T07:13:52.743169+09:00"
  },
  "uomo": {}
 }

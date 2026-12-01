@@ -100,16 +100,6 @@
    "img": "https://bt.imgix.net/magazine/33367/main/1795136597483_9391a27670b7519d17fd8aeb75149251.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/market/33375": {
-   "desc": "2027年3月25日〜27日に開催されるアート・バーゼル香港の概要が発表された。40以上の国と地域から232軒のギャラリーが参加し、うち31軒が初出展。会場のレイアウトも刷新し、キ…",
-   "img": "https://bt.imgix.net/magazine/33375/main/1795485583823_c83d60048b23c96adbb12481f0edf254.jpg?v=10&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/promotion/33159": {
-   "desc": "福岡市美術館で、企画展×福岡現代作家ファイル 2026「山内光枝展 潮ノ記」が開催されている。会期は12月20日まで。",
-   "img": "https://bt.imgix.net/magazine/33159/main/1794482256124_5a3c4aeaf8c96d7500feb8f32cc86aa7.jpg?v=23&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/promotion/33353": {
    "desc": "大阪・梅田のグラングリーン大阪内のVS.で、韓国のフォトグラファー・キム・ヨンジュンと日本のアートディレクター・吉田ユニによるコラボレーション写真展「KIM YEONG JUN ×…",
    "img": "https://bt.imgix.net/magazine/33353/main/1794886934071_4385dc5d190e694860eaa16435e0e954.jpg?v=23&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -178,6 +168,11 @@
   "https://bijutsutecho.com/magazine/news/report/33372": {
    "desc": "現代アートチーム・目［mé］によるプロジェクト《まさゆめ》が、東京・奥多摩町に登場した。2021年の代々木公園でのお披露目から、じつに5年ぶりの再展示となる。",
    "img": "https://bt.imgix.net/magazine/33372/main/1795247580425_b294b793c412faf0148f344a0611e513.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/report/33374": {
+   "desc": "近代日本画の巨匠・川端龍子と現代アーティスト・近藤亜樹の作品をともに紹介する「近藤亜樹 吾は、わたしは、」が、東京・大田区の龍子記念館で開幕した。高橋龍太郎コレクションからの出品作…",
+   "img": "https://bt.imgix.net/magazine/33374/main/1795483438151_589860e1cbece6903b92058cc51a7b67.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/report/33379": {
@@ -445,11 +440,6 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://monoque.jp/news/1c3f57cb44a289f1624826e14d58dd5f52e0a204/": {
-   "desc": "ロボット SIer のティーエス（静岡県浜松市）は 3D と 2D カメラを組み合わせたロボットピッキングシステムの提案を強化している。 10 月 16 日までの 2 日間、浜松市で開かれた「ハマロボ展」で、 3D ビジョンによるワークの位置・姿勢認識と 2D カメラによる刻印の読取りを組み合わせ、ピッキングから表裏判別、組付けまでの自動化を主に中小企業などに向けて実演した。",
-   "img": "https://monoque.jp/assets/images/favicon.png",
-   "tries": 0
-  },
   "https://monoque.jp/news/23687f01ae210d3dfc3f98d691496f1de596563c/": {
    "desc": "マックスはこのほど、群馬県玉村町の玉村工場敷地内に、独自技術の研究とオープンイノベーションの中核拠点となる「技術研究センター（仮称）」（＝写真）を新設すると発表した。投資額は 70 億円。鉄骨造の地上 2 階建てで、延べ床面積は 5312.51 ㎡。竣工は 2028 年度の予定で、名称や稼働時期は今後改めて公表する。",
    "img": "https://monoque.jp/assets/images/favicon.png",
@@ -462,11 +452,6 @@
   },
   "https://monoque.jp/news/301b077fa690e32259fee9acf83b915c8c5b7d83/": {
    "desc": "（一社）日本ロボット工業会は 11 月 2 日、小川昌寛前会長（安川電機副社長）の逝去に伴い新会長に小笠原浩氏（安川電機会長兼社長）を選んだ。同日開いた臨時総会後の臨時理事会で決議した。",
-   "img": "https://monoque.jp/assets/images/favicon.png",
-   "tries": 0
-  },
-  "https://monoque.jp/news/35a9f4f3549502034a2fdd68551e63907a21f197/": {
-   "desc": "山善は 10 月 14 日、生産財事業の海外向け主力メーカーで組織する山善海外メーカー顧問会の第 5 回総会を神戸市内で開いた。海外の支社長・現法長らが参加し、メーカー各社の経営層らを前に海外事業の戦略を語った。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
@@ -515,18 +500,28 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
+  "https://monoque.jp/news/92a7cbcb74fbdea81adaba48b92e5fbbb84b1435/": {
+   "desc": "川崎重工は 11 月 5 日、サイバー攻撃対策を強化した産業用ロボット向けコントローラ「 F シリーズコントローラ S-type 」（＝写真）の発売を開始した。ハンドリング用途から順次展開する。",
+   "img": "https://monoque.jp/assets/images/favicon.png",
+   "tries": 0
+  },
   "https://monoque.jp/news/9905a1f1196eafd8d0ea6b8463dabbf836855f6c/": {
    "desc": "長谷川工業は 10 月 29 、 30 日の両日、心斎橋 PARCO で「 Hasegawa FES2026 」を開催した。今年 12 月に迎える創業 70 周年にちなみ、テーマは「 70 祭（さい）」。来年発売の新製品や主力製品に加え、往年の名作や歴代広告を展示し同社の歩みと未来を一挙に発信した。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://monoque.jp/news/b8050dfe03e89bc22c119aa94da25fb1ffda100a/": {
-   "desc": "新富士バーナーは 11 月 14 日、アウトドアブランド SOTO の体験型イベント「炙りびより」を都内で開いた。公式インスタグラムの人気連載「炙り紀行」をリアルに持ち込んだ初のイベントで、料理体験教室、製品の展示即売、ファン交流を通じて「つくる、食べる、触れる、買う」を一日で味わえる内容とした。",
+  "https://monoque.jp/news/9d92c171c3bb9f588a8071cce4cf9dc692ef5cb0/": {
+   "desc": "2004 年に奈良県立医科大学の細井裕司教授（当時）が発見した「軟骨伝導」。従来の気導（空気振動）や骨伝導（頭蓋骨の振動）とも異なる「第 3 の音伝導経路」として、ヘッドホンやスマートグラス、スマートフォンへの応用が急速に進んでいる。この先端音響技術を社会インフラとして昇華させたのが、モバイルバッテリーや電子機器を手掛けるティ・アール・エイ（大阪市）だ。同社が開発した「窓口用軟骨伝導イヤホン」は、自治体や金融機関、医療機関の受付・相談窓口において、加齢性難聴などで聞き取りに不安を抱える来訪者と窓口職員との円滑な対話を支援。自治体だけでも全国 567 カ所、 3524 台（ 2026 年 11…",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://monoque.jp/news/bf17f554f74ee9ef493f86740d2f8954af50d753/": {
-   "desc": "物流関連サービスを展開する OTW （東京都北区）は 10 月、荷主と運送事業者をつなぐ配車マッチングプラットフォーム「 TORAX 」を開設した。",
+  "https://monoque.jp/news/b66e8d662e8c67f3c481065ca6fed3f09468d408/": {
+   "desc": "約 15 年にわたり活動する「金属光造形複合加工医療フォーラム」が、大阪で初となる専門シンポジウムを 11 月 7 日、大阪歯科大学で開いた。歯科医療の研究者など 60 人余が、計 6 つの講演を聞き入った。",
+   "img": "https://monoque.jp/assets/images/favicon.png",
+   "tries": 0
+  },
+  "https://monoque.jp/news/b8050dfe03e89bc22c119aa94da25fb1ffda100a/": {
+   "desc": "新富士バーナーは 11 月 14 日、アウトドアブランド SOTO の体験型イベント「炙りびより」を都内で開いた。公式インスタグラムの人気連載「炙り紀行」をリアルに持ち込んだ初のイベントで、料理体験教室、製品の展示即売、ファン交流を通じて「つくる、食べる、触れる、買う」を一日で味わえる内容とした。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
@@ -558,11 +553,6 @@
   "https://newswitch.jp/p/50906": {
    "desc": "西松建設はクボタ、極東興和（広島市東区）と共同で、道路橋の床版取替工事におけるプレキャスト・プレストレストコンクリート（ＰＣ）床版の新接合技術「ボルト接合式継手（ボルトグリップジョイント）」を開発した...",
    "img": "https://images.newswitch.jp/images/4292024d-a3cb-47d8-8f27-8507f2b74514.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/50907": {
-   "desc": "新年会・忘年会を実施する企業の割合はコロナ禍前に比べて１０ポイント以上低下―。帝国データバンクがまとめた「社内イベントに関する企業の動向アンケート」で、こうした状況が浮き彫りとなった。新年会・忘年会を...",
-   "img": "https://images.newswitch.jp/images/3e178108-a037-4138-9776-7d79a4b251cd.jpg",
    "tries": 0
   },
   "https://newswitch.jp/p/50908": {
@@ -804,6 +794,11 @@
    "desc": "中性原子方式の量子コンピューターが世界で注目をされている。量子計算機は現在の計算機の性能を超え、新薬や革新素材の開発に貢献するとされるが、実用化にはハードルがある。中性原子方式は実用化に必須の大規模化...",
    "img": "https://images.newswitch.jp/images/9bd3188e-aa45-47d5-9528-f1cafedcd21c.jpg",
    "tries": 0
+  },
+  "https://newswitch.jp/p/50961": {
+   "desc": "営業網生かし健康啓発 保育士不足への対応から地域住民の健康増進、先端医療技術の事業化まで－。日本生命保険は「安心の多面体」の実現に向け、保険以外の領域で取り組みを加速する。共通するのは自治体や企業、...",
+   "img": "https://images.newswitch.jp/images/1e10b8f9-b7b9-4bd9-befc-98e1cc410513.jpg",
+   "tries": 0
   }
  },
  "bijutsutecho": {},
@@ -812,7 +807,6 @@
  "newswitch": {
   "https://newswitch.jp/p/50774": "2026-12-01T01:18:16.127914+09:00",
   "https://newswitch.jp/p/50906": "2026-11-26T12:07:58.935094+09:00",
-  "https://newswitch.jp/p/50907": "2026-11-26T08:53:48.706201+09:00",
   "https://newswitch.jp/p/50908": "2026-11-26T08:53:48.706201+09:00",
   "https://newswitch.jp/p/50909": "2026-11-26T08:53:48.706201+09:00",
   "https://newswitch.jp/p/50911": "2026-11-26T08:53:48.706201+09:00",
@@ -860,7 +854,8 @@
   "https://newswitch.jp/p/50953": "2026-12-01T07:13:52.743169+09:00",
   "https://newswitch.jp/p/50954": "2026-12-01T07:13:52.743169+09:00",
   "https://newswitch.jp/p/50955": "2026-12-01T07:13:52.743169+09:00",
-  "https://newswitch.jp/p/50956": "2026-12-01T07:13:52.743169+09:00"
+  "https://newswitch.jp/p/50956": "2026-12-01T07:13:52.743169+09:00",
+  "https://newswitch.jp/p/50961": "2026-12-01T11:02:21.976208+09:00"
  },
  "uomo": {}
 }

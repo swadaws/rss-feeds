@@ -1,10 +1,5 @@
 {
  "__enrich__": {
-  "https://bijutsutecho.com/magazine/news/exhibition/33352": {
-   "desc": "HOMME PLISSÉ ISSEY MIYAKEによる特別展「OPEN STUDIO: The Snail」が、東京・銀座のISSEY MIYAKE GINZA｜CUBEで開催さ…",
-   "img": "https://bt.imgix.net/magazine/33352/main/1794879171973_18fc2b2ec3a577f2f73120c4424d4aaf.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/exhibition/33355": {
    "desc": "長野県立美術館で、リニューアル・オープン5周年記念展として「辰野登恵子 多次元の絵画」が開催される。会期は2027年1月16日〜3月22日。",
    "img": "https://bt.imgix.net/magazine/33355/main/1795134791580_1aefa862e9043b776c894e11b78421ad.jpg?v=10&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -23,6 +18,11 @@
   "https://bijutsutecho.com/magazine/news/exhibition/33364": {
    "desc": "今週閉幕する／開幕した展覧会のなかから、とくに注目したいものをピックアップしてお届け。なお、最新情報は各館公式サイトを参照してほしい。",
    "img": "https://bt.imgix.net/magazine/33364/main/1795074195108_4f333e0b01da55b0a80184954b99674c.jpg?v=25&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/exhibition/33376": {
+   "desc": "東京・恵比寿の東京都写真美術館で、映像文化とアートの現在を横断的に紹介する国際フェスティバル「恵比寿映像祭2027」が開催される。会期は2027年2月5日〜21日。",
+   "img": "https://bt.imgix.net/magazine/33376/main/1795503110409_e317d8c2b21e4110c3675c274b905b58.jpg?v=12&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/exhibition/33382": {
@@ -93,11 +93,6 @@
   "https://bijutsutecho.com/magazine/news/promotion/33353": {
    "desc": "大阪・梅田のグラングリーン大阪内のVS.で、韓国のフォトグラファー・キム・ヨンジュンと日本のアートディレクター・吉田ユニによるコラボレーション写真展「KIM YEONG JUN ×…",
    "img": "https://bt.imgix.net/magazine/33353/main/1794886934071_4385dc5d190e694860eaa16435e0e954.jpg?v=23&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/promotion/33357": {
-   "desc": "作品の展示・販売にとどまらず、若手アーティストの育成や国際交流にも力を注ぐ、台湾発の「WHATZ International Contemporary Art Fair」。今年は金…",
-   "img": "https://bt.imgix.net/magazine/33357/main/1794901322596_fc862829c134e59a7648fcc2fb235b0e.jpg?v=14&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/report/33200": {
@@ -550,11 +545,6 @@
    "img": "https://images.newswitch.jp/images/5724c811-f81d-431f-8bfb-f3513d90a295.jpg",
    "tries": 0
   },
-  "https://newswitch.jp/p/50911": {
-   "desc": "東海理化、アルプスアルパイン、日本精機の３社は２４日、サプライチェーン（供給網）の強靱（きょうじん）化に向け、共同購買に関する基本合意書を締結したと発表した。早ければ２０２７年春以降に半導体や基板材、...",
-   "img": "https://images.newswitch.jp/images/c16bb7e7-82b5-44b8-96a6-a0e014941f0e.jpg",
-   "tries": 0
-  },
   "https://newswitch.jp/p/50912": {
    "desc": "国内主要生命保険各社の２０２７年３月期業績見通しが２４日、出そろった。金利上昇を追い風に貯蓄性商品の販売が好調に推移するほか、高利回りの国内債券への入れ替えなどによる資産運用収益の拡大が利益を押し上げ...",
    "img": "https://images.newswitch.jp/images/569d35a2-e788-449a-8e62-13ba50b82cf9.jpg",
@@ -563,11 +553,6 @@
   "https://newswitch.jp/p/50913": {
    "desc": "機械・工具商社８社の２０２７年３月期連結業績は、全社が増収・営業増益を見込む。半導体やＡＩ（人工知能）、データセンター（ＤＣ）関連の設備投資がけん引する。国内の人手不足を背景としたロボットや省人化設備...",
    "img": "https://images.newswitch.jp/images/c8bcb0fa-05ed-45ce-9e23-6ef49d7dedb9.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/50914": {
-   "desc": "シチズン時計はチタニウムウオッチの「ＣＩＴＩＺＥＮ ＡＴＴＥＳＡ（シチズン アテッサ）」シリーズから、朝霧や夜霧をイメージした腕時計２モデルを１２月３日に発売する。夜霧を表現した「Ｈａｚｙ Ｂｌａｃｋ...",
-   "img": "https://images.newswitch.jp/images/7a92de3d-8019-42dc-9dd1-d448fd19abe9.jpg",
    "tries": 0
   },
   "https://newswitch.jp/p/50915": {
@@ -785,6 +770,16 @@
    "img": "https://images.newswitch.jp/images/aca037d2-f52c-465d-bccf-9e6da0f610da.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/50958": {
+   "desc": "イオンは携帯会社を問わずスマートフォンに関する１０分以内の相談に無料で応じるサービスを店舗で始めた。スマホを用いたサービスや手続きが増えている一方、特に格安スマホにおいてはネットを用いて手続きをする必...",
+   "img": "https://images.newswitch.jp/images/71686533-66f1-4f83-b561-5cd5b1335f8c.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/50959": {
+   "desc": "戸田建設と大栄工機（滋賀県長浜市、古礒万頼社長）は、覆工コンクリートの自動打設システム「セントルフューチャーズ」について、表面品質を向上させることに成功した。１台の駆動部から２本の振動体が分かれた新開...",
+   "img": "https://images.newswitch.jp/images/22090f47-15a7-47eb-a6dc-6441d2686131.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/50961": {
    "desc": "営業網生かし健康啓発 保育士不足への対応から地域住民の健康増進、先端医療技術の事業化まで－。日本生命保険は「安心の多面体」の実現に向け、保険以外の領域で取り組みを加速する。共通するのは自治体や企業、...",
    "img": "https://images.newswitch.jp/images/1e10b8f9-b7b9-4bd9-befc-98e1cc410513.jpg",
@@ -798,10 +793,8 @@
   "https://newswitch.jp/p/50774": "2026-12-01T01:18:16.127914+09:00",
   "https://newswitch.jp/p/50906": "2026-11-26T12:07:58.935094+09:00",
   "https://newswitch.jp/p/50908": "2026-11-26T08:53:48.706201+09:00",
-  "https://newswitch.jp/p/50911": "2026-11-26T08:53:48.706201+09:00",
   "https://newswitch.jp/p/50912": "2026-11-26T12:07:58.935094+09:00",
   "https://newswitch.jp/p/50913": "2026-11-26T08:53:48.706201+09:00",
-  "https://newswitch.jp/p/50914": "2026-11-26T08:53:48.706201+09:00",
   "https://newswitch.jp/p/50915": "2026-11-26T08:53:48.706201+09:00",
   "https://newswitch.jp/p/50916": "2026-11-26T16:35:58.559665+09:00",
   "https://newswitch.jp/p/50917": "2026-11-28T14:13:45.809344+09:00",
@@ -845,6 +838,8 @@
   "https://newswitch.jp/p/50955": "2026-12-01T07:13:52.743169+09:00",
   "https://newswitch.jp/p/50956": "2026-12-01T07:13:52.743169+09:00",
   "https://newswitch.jp/p/50957": "2026-12-01T13:16:11.786384+09:00",
+  "https://newswitch.jp/p/50958": "2026-12-01T18:56:28.513595+09:00",
+  "https://newswitch.jp/p/50959": "2026-12-01T18:56:28.513595+09:00",
   "https://newswitch.jp/p/50961": "2026-12-01T11:02:21.976208+09:00"
  },
  "uomo": {}

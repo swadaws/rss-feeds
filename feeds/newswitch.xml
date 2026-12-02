@@ -5,7 +5,17 @@
 <link>https://newswitch.jp/articles/latest</link>
 <description>ニュースイッチの新着記事一覧（非公式RSS、日付は初回検出時刻で代用）</description>
 <language>ja</language>
-<lastBuildDate>Wed, 02 Dec 2026 14:21:12 +0900</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 17:41:13 +0900</lastBuildDate>
+<item>
+<title>業界最速…東レエンジニアリング系がウエハー検査装置、近赤外線で処理速度2倍</title>
+<link>https://newswitch.jp/p/50971</link>
+<guid isPermaLink="true">https://newswitch.jp/p/50971</guid>
+<pubDate>Wed, 02 Dec 2026 17:41:12 +0900</pubDate>
+<category>半導体装置</category>
+<description>&lt;img src="https://images.newswitch.jp/images/ba2097ea-466c-4a49-80ff-acff452132aa.jpg" alt=""&gt;&lt;p&gt;東レエンジニアリング先端半導体ＭＩテクノロジー（ＴＡＳＭＩＴ、横浜市港北区、小川正弘社長）は、近赤外線では業界最速の検査速度を実現したウエハー検査装置「インスペクトラＩＲ―Ｘ」を１２月に発売する。量産...&lt;/p&gt;&lt;p&gt;半導体装置&lt;/p&gt;</description>
+<media:content url="https://images.newswitch.jp/images/ba2097ea-466c-4a49-80ff-acff452132aa.jpg" medium="image"/>
+<media:thumbnail url="https://images.newswitch.jp/images/ba2097ea-466c-4a49-80ff-acff452132aa.jpg"/>
+</item>
 <item>
 <title>住友化学、既存の半導体材料の売上高3倍に…「AI半導体の伸びが想定よりも加速している」</title>
 <link>https://newswitch.jp/p/50968</link>
@@ -295,16 +305,6 @@
 <description>&lt;img src="https://images.newswitch.jp/images/7a00b9f0-2501-4be0-8bbf-4fb794c41de3.jpg" alt=""&gt;&lt;p&gt;第一交通産業は薄膜太陽電池の一つであるカルコパイライト太陽電池を使った実証事業を１２月末に始める。国内のタクシー営業所で初めて車庫屋根に設置し、照明器具や空調などの利用を検証する。まず福岡県大野城市と...&lt;/p&gt;&lt;p&gt;カルコパイライト太陽電池&lt;/p&gt;</description>
 <media:content url="https://images.newswitch.jp/images/7a00b9f0-2501-4be0-8bbf-4fb794c41de3.jpg" medium="image"/>
 <media:thumbnail url="https://images.newswitch.jp/images/7a00b9f0-2501-4be0-8bbf-4fb794c41de3.jpg"/>
-</item>
-<item>
-<title>ホンダ、米製「インテグラ」250台限定発売…6速MT・排気量2000ccターボ搭載</title>
-<link>https://newswitch.jp/p/50944</link>
-<guid isPermaLink="true">https://newswitch.jp/p/50944</guid>
-<pubDate>Mon, 30 Nov 2026 06:00:21 +0900</pubDate>
-<category>ホンダ</category>
-<description>&lt;img src="https://images.newswitch.jp/images/7d700c4d-6517-4639-bd99-ba3374c80307.jpg" alt=""&gt;&lt;p&gt;ホンダは２６日、米国メアリズビル４輪車工場（オハイオ州）で生産する高級車ブランド「アキュラ」のスポーツセダン「インテグラタイプＳ＝写真」を１２月１８日に日本で発売すると発表した。６速手動変速機（ＭＴ）...&lt;/p&gt;&lt;p&gt;ホンダ&lt;/p&gt;</description>
-<media:content url="https://images.newswitch.jp/images/7d700c4d-6517-4639-bd99-ba3374c80307.jpg" medium="image"/>
-<media:thumbnail url="https://images.newswitch.jp/images/7d700c4d-6517-4639-bd99-ba3374c80307.jpg"/>
 </item>
 </channel>
 </rss>

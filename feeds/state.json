@@ -20,11 +20,6 @@
    "img": "https://bt.imgix.net/magazine/33364/main/1795074195108_4f333e0b01da55b0a80184954b99674c.jpg?v=25&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/exhibition/33376": {
-   "desc": "東京・恵比寿の東京都写真美術館で、映像文化とアートの現在を横断的に紹介する国際フェスティバル「恵比寿映像祭2027」が開催される。会期は2027年2月5日〜21日。",
-   "img": "https://bt.imgix.net/magazine/33376/main/1795503110409_e317d8c2b21e4110c3675c274b905b58.jpg?v=12&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/exhibition/33382": {
    "desc": "京都・大山崎のアサヒグループ大山崎山荘美術館で、同館の開館30周年を記念した企画展「萩尾望都展 ―欧州への憧憬」が開催される。会期は12月19日〜2027年4月11日。",
    "img": "https://bt.imgix.net/magazine/33382/main/1795619862926_67cf3f6aae0cd155528a51e3c7c2fc84.jpg?v=10&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -83,6 +78,11 @@
   "https://bijutsutecho.com/magazine/news/promotion/33353": {
    "desc": "大阪・梅田のグラングリーン大阪内のVS.で、韓国のフォトグラファー・キム・ヨンジュンと日本のアートディレクター・吉田ユニによるコラボレーション写真展「KIM YEONG JUN ×…",
    "img": "https://bt.imgix.net/magazine/33353/main/1794886934071_4385dc5d190e694860eaa16435e0e954.jpg?v=23&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/promotion/33357": {
+   "desc": "作品の展示・販売にとどまらず、若手アーティストの育成や国際交流にも力を注ぐ、台湾発の「WHATZ International Contemporary Art Fair」。今年は金…",
+   "img": "https://bt.imgix.net/magazine/33357/main/1794901322596_fc862829c134e59a7648fcc2fb235b0e.jpg?v=14&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/report/33200": {
@@ -440,6 +440,11 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
+  "https://monoque.jp/news/4fbf1bd3d36540014b48989b7b259b5a5c58fb40/": {
+   "desc": "（一社）日本電機工業会（JEMA、楠見雄規会長）は11月19日、電気機器の2026年度上期実績と下期の見通しを発表した。省エネ法の目標年度を控えるルームエアコンが市場をけん引し、白物家電機器の上期国内出荷額が上期としては過去最高の1兆5234億円（前年同期比9・5%増）となった。下期も前年同期を上回る見通しである。",
+   "img": "https://monoque.jp/assets/images/favicon.png",
+   "tries": 0
+  },
   "https://monoque.jp/news/5de33210dc8d24ecc2cfe8fc73cbf526804e0ddf/": {
    "desc": "京都府京田辺市の「南田辺西地区」において、フードテック関連の先端企業や研究機関を集積する約 43 ・ 7 ヘクタールの大規模開発が進んでいる。事業主体及び造成工事を担う準大手ゼネコンのフジタは、すでに現場実装している遠隔操作式バックホーの技術を基盤に、バックホーとダンプトラックを自動連動させる「群管理システム」を導入し、建機自動化による無人化施工による造成に挑む。同社はその先進的な取り組みをアピールするため、従来は手作業で製作していた完成予想模型をフルカラー AM （積層造形・ Additive Manufacturing ）技術によって造形。 10 月 27 ・ 28 日の「京都フードテック…",
    "img": "https://monoque.jp/assets/images/favicon.png",
@@ -497,11 +502,6 @@
   },
   "https://monoque.jp/news/d7846fd36fb0c8f3a644e48544ac558506cc2715/": {
    "desc": "日東工器は11月6日、創立70周年の記念式典とパーティーを都内のホテルで開き、同社の特約店・代理店などから約470人が出席した。記念式典で小形明誠社長は70年間にわたり支援を受けた出席者らに感謝の意を伝えた。来賓として訪れた山善の岸田貢司社長、YUASAの田村博之会長は祝辞を述べた。",
-   "img": "https://monoque.jp/assets/images/favicon.png",
-   "tries": 0
-  },
-  "https://monoque.jp/news/f026a79c8174d1a0d1f0b5daf8c7256b6b5f5986/": {
-   "desc": "クリナップは商品見積りとイメージ画像を作成するプレゼンテーションシステム「ぷらん館」のシステムバスルーム版と洗面化粧台版を刷新し、11月2日からホームページで公開している。完成後の水まわり空間を具体的にイメージできるようにするとともに、提案から見積り提出までのプロセスを効率化する。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
@@ -588,11 +588,6 @@
   "https://newswitch.jp/p/50935": {
    "desc": "成果文書の採択断念 トルコで開かれた国連気候変動枠組み条約第３１回締約国会議（ＣＯＰ３１）は２２日、成果文書の採択を断念して閉幕した。会期を２日延長したが、化石燃料や資金をめぐる対立が先鋭化し、意見の...",
    "img": "https://images.newswitch.jp/images/fd7e6224-aca9-4141-a5d1-c7d9d640ad0a.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/50936": {
-   "desc": "保険を提供するだけでなく、健康や医療、介護、子育てまで、人々の暮らしを幅広く支える－。日本生命保険が掲げる「安心の多面体」は、社会課題の解決と事業基盤の強化を両立させる成長戦略だ。これまで個別に展開し...",
-   "img": "https://images.newswitch.jp/images/925b5373-cb7c-46a0-a9f3-62f7dc44d6d6.jpg",
    "tries": 0
   },
   "https://newswitch.jp/p/50937": {
@@ -765,6 +760,11 @@
    "img": "https://images.newswitch.jp/images/2dab321a-f98d-4dc8-8fdd-06c01b3d496b.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/50971": {
+   "desc": "東レエンジニアリング先端半導体ＭＩテクノロジー（ＴＡＳＭＩＴ、横浜市港北区、小川正弘社長）は、近赤外線では業界最速の検査速度を実現したウエハー検査装置「インスペクトラＩＲ―Ｘ」を１２月に発売する。量産...",
+   "img": "https://images.newswitch.jp/images/ba2097ea-466c-4a49-80ff-acff452132aa.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/50972": {
    "desc": "米社買収 再保険を成長分野に 人口減少による国内市場の縮小を見据え、日本生命保険が海外事業の拡大を加速している。米国の保険会社に大型投資を相次いで実施し、海外を国内に次ぐ収益の柱に育てる戦略だ。海外事...",
    "img": "https://images.newswitch.jp/images/8ac94156-d6fe-4a67-960c-34fa9f9f7c80.jpg",
@@ -790,7 +790,6 @@
   "https://newswitch.jp/p/50932": "2026-11-29T06:56:50.077256+09:00",
   "https://newswitch.jp/p/50933": "2026-11-29T06:56:50.077256+09:00",
   "https://newswitch.jp/p/50935": "2026-11-27T07:06:50.999277+09:00",
-  "https://newswitch.jp/p/50936": "2026-11-27T07:06:50.999277+09:00",
   "https://newswitch.jp/p/50937": "2026-11-29T06:56:50.077256+09:00",
   "https://newswitch.jp/p/50938": "2026-11-29T06:56:50.077256+09:00",
   "https://newswitch.jp/p/50939": "2026-11-29T06:56:50.077256+09:00",
@@ -825,6 +824,7 @@
   "https://newswitch.jp/p/50968": "2026-12-02T14:21:11.025357+09:00",
   "https://newswitch.jp/p/50969": "2026-12-02T14:21:11.025357+09:00",
   "https://newswitch.jp/p/50970": "2026-12-02T07:09:25.679330+09:00",
+  "https://newswitch.jp/p/50971": "2026-12-02T17:41:12.514214+09:00",
   "https://newswitch.jp/p/50972": "2026-12-02T08:55:39.415246+09:00"
  },
  "uomo": {}

@@ -1,168 +1,93 @@
 {
  "__enrich__": {
-  "https://bijutsutecho.com/magazine/news/exhibition/33355": {
-   "desc": "長野県立美術館で、リニューアル・オープン5周年記念展として「辰野登恵子 多次元の絵画」が開催される。会期は2027年1月16日〜3月22日。",
-   "img": "https://bt.imgix.net/magazine/33355/main/1795134791580_1aefa862e9043b776c894e11b78421ad.jpg?v=10&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+  "https://bijutsutecho.com/magazine/news/exhibition/29357": {
+   "desc": "ポーラ美術館で、9月6日に特別なイベント「Wilderness - Night at Pola Museum of Art」が開催される。大自然に囲まれた美術館で、音楽とアートが融…",
+   "img": "https://bt.imgix.net/magazine/29357/main/1722923956712_9079a3849cc34e0f7b906f42e2a63ddb.png?v=5&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/exhibition/33362": {
-   "desc": "東京の多様な建築を舞台にした大規模な建築体験イベント「東京建築祭2027」が、2027年5月15日〜23日の9日間にわたり開催される。",
-   "img": "https://bt.imgix.net/magazine/33362/main/1794980293959_058bc06773a8d38f593a77185394a25c.jpg?v=4&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+  "https://bijutsutecho.com/magazine/news/exhibition/29358": {
+   "desc": "熱海のMOA美術館で、尾形光琳の国宝《紅白梅図屏風》と重要文化財《風神雷神図屏風》を一堂に展示する企画展が開催される。会期は11月1日〜26日。",
+   "img": "https://bt.imgix.net/magazine/29358/main/1723102951692_7114383349794f450ca612b1bbbe11d4.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/exhibition/33363": {
-   "desc": "東京・南青山の根津美術館で、漆工技法のなかでも「彫る」表現に焦点を当てた企画展「彫る漆」が開催される。会期は12月5日〜2027年1月17日。",
-   "img": "https://bt.imgix.net/magazine/33363/main/1795580452632_9b882203644d06a98ac66c4218465135.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+  "https://bijutsutecho.com/magazine/news/exhibition/29362": {
+   "desc": "東京都美術館は特別展「ミロ展」を2025年3月1日～7月6日の会期で開催する。",
+   "img": "https://bt.imgix.net/magazine/29362/main/1722933770724_7cb6df3b28c9430dab8f0cc6068b5346.png?v=3&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/exhibition/33364": {
-   "desc": "今週閉幕する／開幕した展覧会のなかから、とくに注目したいものをピックアップしてお届け。なお、最新情報は各館公式サイトを参照してほしい。",
-   "img": "https://bt.imgix.net/magazine/33364/main/1795074195108_4f333e0b01da55b0a80184954b99674c.jpg?v=25&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+  "https://bijutsutecho.com/magazine/news/exhibition/29364": {
+   "desc": "国立新美術館で、パフォーマンス・アートを発表してきた米国在住のアーティスト・荒川ナッシュ医による国内初の美術館個展「ペインティングス・アー・ポップスターズ」が開催される。会期は10…",
+   "img": "https://bt.imgix.net/magazine/29364/main/1722991632048_d478ebdee8ea3636e54837eb88cd983c.jpg?v=8&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/exhibition/33376": {
-   "desc": "東京・恵比寿の東京都写真美術館で、映像文化とアートの現在を横断的に紹介する国際フェスティバル「恵比寿映像祭2027」が開催される。会期は2027年2月5日〜21日。",
-   "img": "https://bt.imgix.net/magazine/33376/main/1795503110409_e317d8c2b21e4110c3675c274b905b58.jpg?v=12&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+  "https://bijutsutecho.com/magazine/news/exhibition/29367": {
+   "desc": "国立歴史民俗博物館で、歴史資料を未来へつなぐための営みについて紐解く企画展示「歴史の未来―過去を伝えるひと・もの・データ―」が開催される。会期は10月8日～12月8日。",
+   "img": "https://bt.imgix.net/magazine/29367/main/1723096299538_136aafe649427f43c7f948663c1b0c97.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/exhibition/33382": {
-   "desc": "京都・大山崎のアサヒグループ大山崎山荘美術館で、同館の開館30周年を記念した企画展「萩尾望都展 ―欧州への憧憬」が開催される。会期は12月19日〜2027年4月11日。",
-   "img": "https://bt.imgix.net/magazine/33382/main/1795619862926_67cf3f6aae0cd155528a51e3c7c2fc84.jpg?v=10&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+  "https://bijutsutecho.com/magazine/news/exhibition/29371": {
+   "desc": "銀座メゾンエルメス フォーラムで、「内藤礼 生まれておいで 生きておいで」が開催される。現在東京国立博物館で開催中の展覧会（〜9月23日）との連携企画だ。会期は9月7日～2025年…",
+   "img": "https://bt.imgix.net/magazine/29371/main/1723080923748_336191518581ee5a364371e1adfb99af.jpg?v=12&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/exhibition/33385": {
-   "desc": "今週閉幕する／開幕した展覧会のなかから、とくに注目したいものをピックアップしてお届け。なお、最新情報は各館公式サイトを参照してほしい。",
-   "img": "https://bt.imgix.net/magazine/33385/main/1795670995599_104236116e4af34d224d709c8a9324e1.jpg?v=13&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+  "https://bijutsutecho.com/magazine/news/exhibition/29373": {
+   "desc": "大阪中之島美術館で、スイスを代表するグラフィックデザイナー、タイポグラファーであるヨゼフ・ミューラー＝ブロックマンと、そのパートナーであり日本人芸術家の吉川静子の活動の軌跡をたどる…",
+   "img": "https://bt.imgix.net/magazine/29373/main/1723095996125_6f295a5f1f27768256c0047464e257ea.jpg?v=7&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/exhibition/33390": {
-   "desc": "神奈川県箱根町のポーラ美術館で、開館25周年記念企画展の第2弾「リフレクション―アートは世界を映しだす：印象派から現代美術」が開催される。会期は2027年4月27日〜11月25日。",
-   "img": "https://bt.imgix.net/magazine/33390/main/1795747352086_55c06f9550675ff445941ada43cfa951.jpg?v=11&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+  "https://bijutsutecho.com/magazine/news/exhibition/29374": {
+   "desc": "今週開幕・閉幕する展覧会から、とくに注目したいものをピックアップしてお届け。",
+   "img": "https://bt.imgix.net/magazine/29374/main/1723093344594_d9f2fa78f85ac67f822821fb16bf36d2.jpg?v=19&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/exhibition/33391": {
-   "desc": "神奈川県箱根町のポーラ美術館で、開館25周年記念企画展の第3弾「オリヴァー・ビア：The Cave」が開催される。会期は2027年12月11日〜2028年5月（予定）。",
-   "img": "https://bt.imgix.net/magazine/33391/main/1795749713333_91d8743897e0237c007a015efd9e26b7.jpg?v=12&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+  "https://bijutsutecho.com/magazine/news/headline/29347": {
+   "desc": "8月7日より国立新美術館で開催される田名網敬一の大規模回顧展「田名網敬一 記憶の冒険」にあわせ、4冊のアーティストブックが同時リリースされる。さらに、銀座、代官山、京都などの蔦屋書…",
+   "img": "https://bt.imgix.net/magazine/29347/main/1722830406020_d736037bcc7a7fcba04a28b2d05037fa.jpg?v=4&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/headline/33354": {
-   "desc": "神奈川県・箱根町のポーラ美術館が、フェリックス・ゴンザレス＝トレスの代表作《「無題」（パーフェクト・ラヴァーズ）》（1987〜90）を新たに収蔵したことを発表した。同作は、現在開催…",
-   "img": "https://bt.imgix.net/magazine/33354/main/1794892013322_014f7a0781775424eaf91c25ed63b225.jpg?v=3&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+  "https://bijutsutecho.com/magazine/news/headline/29360": {
+   "desc": "HIPHOPアーティストのDANNY JIN（ダニー・ジン）と美術家・映像作家の藤井光が手を組み、新曲『history』のミュージックビデオを制作。戦争と歴史の記憶をテーマにしたこ…",
+   "img": "https://bt.imgix.net/magazine/29360/main/1722931232851_3b13230da6ddba7f919da8d40bfdff57.jpg?v=4&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/headline/33373": {
-   "desc": "東京・清澄白河の東京都現代美術館で、国内最大規模のアートブックフェア「TOKYO ART BOOK FAIR」が開催される。第16回となる今回は、1月21日〜24日、1月29日〜3…",
-   "img": "https://bt.imgix.net/magazine/33373/main/1795681227405_35322643a5cec621a6f8a754f3899152.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+  "https://bijutsutecho.com/magazine/news/headline/29365": {
+   "desc": "四ツ谷駅前に新たなアートスペース「Mikke Gallery/Studio/Window」がオープンする。次世代のキュレーターとアーティストを支援し、斬新なアート表現を創出すること…",
+   "img": "https://bt.imgix.net/magazine/29365/main/1722992102167_44f45f6a8b951467fee0adbf29e5822e.png?v=5&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/headline/33380": {
-   "desc": "2027年9月3日〜11月21日に開催される第2回ブハラ・ビエンナーレのテーマと第1弾参加アーティストが発表された。「The Long Welcome」をテーマに、アニッシュ・カプ…",
-   "img": "https://bt.imgix.net/magazine/33380/main/1795589080433_5c2cbb85712f9b03ad5d861e0e0ff5c5.jpg?v=8&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+  "https://bijutsutecho.com/magazine/news/headline/29372": {
+   "desc": "ユニクロが、アンディ・ウォーホルとKAWSによる新たなコレクションを8月23日にオンラインおよび全店舗で発売する。",
+   "img": "https://bt.imgix.net/magazine/29372/main/1723081753440_b91661e133f63e4600be4628555be223.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/headline/33384": {
-   "desc": "第61回ヴェネチア・ビエンナーレ国際美術展の観客投票による「ヴィジターズ・ライオン賞」が発表され、ニック・ケイヴとインド館が受賞した。国際審査員団の辞任を受けて設けられた同賞をめぐ…",
-   "img": "https://bt.imgix.net/magazine/33384/main/1795655735628_e44de3cb2ee5b26ced6bbea0ea22df64.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+  "https://bijutsutecho.com/magazine/news/market/29370": {
+   "desc": "アートフォト専門のアートフェア「T3 PHOTO ASIA」が初開催。「T3 PHOTO FESTIVAL TOKYO」とともに10月18日〜21日（18日はプレビュー）に東京ミッ…",
+   "img": "https://bt.imgix.net/magazine/29370/main/1723021703352_04a407c3a4810586c857339d583af2fe.png?v=7&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/headline/33388": {
-   "desc": "2028年に開催される第62回ヴェネチア・ビエンナーレ国際美術展の芸術監督に、フール・アル・カシミが就任することが発表された。シャルジャ・ビエンナーレを長年牽引し、国際芸術祭「あい…",
-   "img": "https://bt.imgix.net/magazine/33388/main/1795740922697_cd342a7b337987e345b1971888a46623.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+  "https://bijutsutecho.com/magazine/news/promotion/29330": {
+   "desc": "栃木・宇都宮の宇都宮美術館で「コスチュームジュエリー―美の変革者たち― シャネル、ディオール、スキャパレッリ 小瀧千佐子コレクションより」が開催。会期は9月8日〜12月15日。",
+   "img": "https://bt.imgix.net/magazine/29330/main/1722414797699_84c6c219523e58abf98eb4853b63e95c.png?v=15&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/market/33360": {
-   "desc": "ニューヨークのサザビーズで開催された現代美術のイブニングセールで、草間彌生の《No. 3P.B.》が1510万ドル（約24億円）で落札され、草間のオークション最高落札記録を更新した…",
-   "img": "https://bt.imgix.net/magazine/33360/main/1794963415469_69f74a8cf6372771e7c0a9bb3bc501d9.jpg?v=8&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+  "https://bijutsutecho.com/magazine/news/promotion/29342": {
+   "desc": "ベルリンを拠点に活躍するアーティスト・Ryu Itadaniの展覧会「Everyday Life “HERE & THERE”」が東京・銀座と恵比寿で開催される。街や旅先の風景、日…",
+   "img": "https://bt.imgix.net/magazine/29342/main/1722573678032_a3c6f3f1957065a47d76232286e87294.jpg?v=7&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/market/33361": {
-   "desc": "かつて世界のアート関係者が集まり、中国のアート市場の急成長を象徴する都市だった上海。しかし、中国経済の減速や国際的なアートイベントの増加を背景に、その存在感は変わりつつある。上海の…",
-   "img": "https://bt.imgix.net/magazine/33361/main/1794978019319_a42963a08ef74cff2bcdf772ace9132e.jpg?v=30&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+  "https://bijutsutecho.com/magazine/news/promotion/29356": {
+   "desc": "南青山のGARDE Galleryで、日々の暮らしやそこにある幸福に目を向けるアーティスト・渡邊一翔による個展「Atomic Love - Transience of Life -…",
+   "img": "https://bt.imgix.net/magazine/29356/main/1722913119718_7255411158955b891a36343d2e0082cd.jpg?v=7&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/market/33367": {
-   "desc": "ニューヨークのサザビーズで11月18日、フィンセント・ファン・ゴッホの最晩年の風景画《Châtaigniers en fleurs》（1890）が1億9040万ドル（約303億75…",
-   "img": "https://bt.imgix.net/magazine/33367/main/1795136597483_9391a27670b7519d17fd8aeb75149251.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+  "https://bijutsutecho.com/magazine/news/report/29354": {
+   "desc": "彫刻の森美術館が開館55周年を記念して、今年3月に逝去した彫刻家・舟越桂の展覧会「舟越桂 森へ行く日」を開催している。舟越の遺志を継ぎ、日常の美しさや人間の存在を考察する本展をレポ…",
+   "img": "https://bt.imgix.net/magazine/29354/main/1722908139500_31422898d7aaa84971c72e79f023d5ea.jpg?v=10&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/market/33375": {
-   "desc": "2027年3月25日〜27日に開催されるアート・バーゼル香港の概要が発表された。40以上の国と地域から232軒のギャラリーが参加し、うち31軒が初出展。会場のレイアウトも刷新し、キ…",
-   "img": "https://bt.imgix.net/magazine/33375/main/1795485583823_c83d60048b23c96adbb12481f0edf254.jpg?v=10&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/promotion/33353": {
-   "desc": "大阪・梅田のグラングリーン大阪内のVS.で、韓国のフォトグラファー・キム・ヨンジュンと日本のアートディレクター・吉田ユニによるコラボレーション写真展「KIM YEONG JUN ×…",
-   "img": "https://bt.imgix.net/magazine/33353/main/1794886934071_4385dc5d190e694860eaa16435e0e954.jpg?v=23&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/report/33200": {
-   "desc": "千葉県佐倉市にある国立歴史民俗博物館で、企画展示「アイヌ民族と博覧会 ―150年の経験―」が11月29日まで開催されている。会場の様子をレポートする。",
-   "img": "https://bt.imgix.net/magazine/33200/main/1792626497063_817f5bc4c6b9dc0ca257d21bbbe5a453.jpg?v=65&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/report/33293": {
-   "desc": "台湾・台中にある国立台湾美術館（NTMoFA）で、第10回アジア・アート・ビエンナーレが開催されている。会期は2027年2月28日まで。",
-   "img": "https://bt.imgix.net/magazine/33293/main/1795692317425_f8fce16dbb1aba0ee274a1fe911575d3.jpg?v=34&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/report/33302": {
-   "desc": "台湾を代表する国際アートフェアの第33回「ART TAIPEI 2026」が、台北世界貿易センターで開催された。会期は10月30日〜11月2日。国内外から127のギャラリーが集結し…",
-   "img": "https://bt.imgix.net/magazine/33302/main/1793953042910_e8cb295c53feb0c0b614754ac9744a4f.jpg?v=12&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/report/33328": {
-   "desc": "宮城県仙台市のせんだいメディアテークで、津野青嵐と二藤建人の展覧会「ボディ、大丈夫です Body, I’m Fine」が開催されている。会期は1月11日まで。会場の様子をレポートす…",
-   "img": "https://bt.imgix.net/magazine/33328/main/1795566126454_814645a1f6eccfbd7b5980fb3115822e.jpg?v=31&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/report/33358": {
-   "desc": "東京・上野の東京都美術館で、開館100周年記念事業の締め括りとなる企画展「東京都美術館開館100周年記念 あなたが世界を読むために」が開幕した。会期は2027年1月11日まで。会場…",
-   "img": "https://bt.imgix.net/magazine/33358/main/1795001214282_42c4b2b3d29673fe3c1c85d30fff253c.jpg?v=30&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/report/33359": {
-   "desc": "東京・虎ノ門の菊池寛実記念 智美術館で、植物素材でバスケタリー作品を制作する関島寿子の展覧会「関島寿子 かごについてのかご」が開幕した。会期は2027年3月22日まで。会場の様子を…",
-   "img": "https://bt.imgix.net/magazine/33359/main/1794966728580_92930847a1c4fe0ed26062de724e73dc.jpg?v=29&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/report/33365": {
-   "desc": "東京・高輪ゲートウェイのMoN Takanawa: The Museum of Narratives（Box1500）で、「Feel the Sound」展が開幕した。会期は202…",
-   "img": "https://bt.imgix.net/magazine/33365/main/1795095608372_a63c33f5860ae7a16763cd18e47aa1a5.jpg?v=32&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/report/33366": {
-   "desc": "広島・宮島の大聖院を舞台とするアートプロジェクト「MAFIN 2026（Miyajima Art Festival in the Narrative 2026）」が11月20日に開…",
-   "img": "https://bt.imgix.net/magazine/33366/main/1795078546526_c29693781c2324035ec15b139d9b5035.jpg?v=2&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/report/33368": {
-   "desc": "東京・恵比寿の東京都写真美術館で、「ふたたびくみたてる 日本の新進作家 vol. 23」展が2027年1月17日まで開催されている。会場の様子をレポートする。",
-   "img": "https://bt.imgix.net/magazine/33368/main/1795140552703_2e2eaca20ef99956d537d1926922881a.jpg?v=31&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/report/33370": {
-   "desc": "ニューヨークのニュー・ミュージアムで、アーサー・ジャファの過去最大規模となる個展「私はトニーだ（I Am Tony）」が開催されている。会期は2027年1月4日まで。約40年にわた…",
-   "img": "https://bt.imgix.net/magazine/33370/main/1795335584299_f711f33406ca4f17c6cc9e7126472d25.jpg?v=10&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/report/33371": {
-   "desc": "ノルウェーを代表する画家のひとり、ニコライ・アストルップ（1880〜1928）の日本初となる大規模回顧展「ニコライ・アストルップ 創造する庭」が、東京・丸の内の東京ステーションギャ…",
-   "img": "https://bt.imgix.net/magazine/33371/main/1795156331111_cf09343eeb448a983762ddaaf67d22c9.jpg?v=2&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/report/33372": {
-   "desc": "現代アートチーム・目［mé］によるプロジェクト《まさゆめ》が、東京・奥多摩町に登場した。2021年の代々木公園でのお披露目から、じつに5年ぶりの再展示となる。",
-   "img": "https://bt.imgix.net/magazine/33372/main/1795247580425_b294b793c412faf0148f344a0611e513.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/report/33374": {
-   "desc": "近代日本画の巨匠・川端龍子と現代アーティスト・近藤亜樹の作品をともに紹介する「近藤亜樹 吾は、わたしは、」が、東京・大田区の龍子記念館で開幕した。高橋龍太郎コレクションからの出品作…",
-   "img": "https://bt.imgix.net/magazine/33374/main/1795483438151_589860e1cbece6903b92058cc51a7b67.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/report/33379": {
-   "desc": "インドネシア・ジャカルタにあるインドネシア国立美術館で、2026年8月に逝去したインドネシア出身のアーティスト・ナジルンの回顧展「Nasirun（1965–2026）: Sitti…",
-   "img": "https://bt.imgix.net/magazine/33379/main/1795582517750_8de26900328b7b7aef216dd336e2040b.jpg?v=23&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+  "https://bijutsutecho.com/magazine/news/report/29359": {
+   "desc": "国立新美術館で、国際的にも高い評価を得る日本人アーティスト・田名網敬一の世界初となる大規模回顧展が始まった。会期は11月11日まで。",
+   "img": "https://bt.imgix.net/magazine/29359/main/1722925014573_be6afb3163292c991bb181105a50eb78.jpg?v=8&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://fashionpost.jp/news/404863": {
@@ -410,11 +335,6 @@
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/30181158/SACAI_27SS_CLASSICS_01.jpg",
    "tries": 0
   },
-  "https://monoque.jp/news/00d2d3d4985678e03b7ba4cb92a24a8dea5041b6/": {
-   "desc": "THK （東京都港区芝浦 2-12-10 、応用技術統括部 AE 部 =TEL.03-5730-3865 ）は 10 月 21 日、低発熱のボールねじ「 BPFP 」の受注を始めると発表し、 10 月 31 日まで東京で開かれた JIMTOF に出品した。",
-   "img": "https://monoque.jp/assets/images/favicon.png",
-   "tries": 0
-  },
   "https://monoque.jp/news/0dfaca510ac92daf08086fa704421a4ab5ce11e8/": {
    "desc": "プレスはじめ各種鍛造機械の共通点はおよそ「丈夫で長持ち」だが、ゆえに消耗部品の生産終了や、メーカー廃業などで「使えるけど十分なメンテができない」という声が聞かれる。",
    "img": "https://monoque.jp/assets/images/favicon.png",
@@ -450,8 +370,8 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://monoque.jp/news/45f75a56fd118322baeb2f0979839595ee3d61f3/": {
-   "desc": "東京機械製作所（ TKS ）は 10 月 20 日、都内で FA 事業の取引先を招いた「感謝の集い」を開催した。昨年に続く 2 回目で、商社を中心に 32 社 71 人が参加した（前回 25 社 47 人）。仕入れ先や金融機関、報道関係者も顔をそろえた。",
+  "https://monoque.jp/news/4aa68dbba5f6e764cde02c6af6515c841f5f01b5/": {
+   "desc": "コンクリート床の施工を手掛けるフロアエージェントは 11 月 11 日、床面の高低差を測る床の不陸（凹凸やうねり）調査サービスの本格展開に向け、説明会を開いた。人手不足が厳しい物流倉庫や工場では、 AGV/AMR や自動倉庫の活用が広がっており、精度の高い床が求められている。一方で、従来の一点一点を測量していく方法では、時間も精度も確保できない場面が少なくなかった。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
@@ -480,8 +400,8 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://monoque.jp/news/8557e65239e4e9258bfe3df5049f84920075d53e/": {
-   "desc": "中村留精密工業は、対向 2 主軸の ATC 型複合加工機「 RX-50 」を 2027 年 1 月に発売する。機械構造を追求し加工精度を高め、時計、医療、ジュエリーなど付加価値が高いワークで追い込み加工をなくし、一発で完成品を目指す。目標販売台数は月間 20 台。",
+  "https://monoque.jp/news/7f9eaf91de3b1e43cefa83e03a5b373b603b2678/": {
+   "desc": "eve autonomy とブリヂストンは、レベル４の無人自動搬送車に空気を使わない次世代タイヤ「 AirFree 」を装着し、ブリヂストン那須工場で価値検証を進めている。 10 月 29 日に公表した。空気圧管理が不要でパンクの心配がない特性を、搬送現場の安定稼働に生かす。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
@@ -497,6 +417,11 @@
   },
   "https://monoque.jp/news/9d92c171c3bb9f588a8071cce4cf9dc692ef5cb0/": {
    "desc": "2004 年に奈良県立医科大学の細井裕司教授（当時）が発見した「軟骨伝導」。従来の気導（空気振動）や骨伝導（頭蓋骨の振動）とも異なる「第 3 の音伝導経路」として、ヘッドホンやスマートグラス、スマートフォンへの応用が急速に進んでいる。この先端音響技術を社会インフラとして昇華させたのが、モバイルバッテリーや電子機器を手掛けるティ・アール・エイ（大阪市）だ。同社が開発した「窓口用軟骨伝導イヤホン」は、自治体や金融機関、医療機関の受付・相談窓口において、加齢性難聴などで聞き取りに不安を抱える来訪者と窓口職員との円滑な対話を支援。自治体だけでも全国 567 カ所、 3524 台（ 2026 年 11…",
+   "img": "https://monoque.jp/assets/images/favicon.png",
+   "tries": 0
+  },
+  "https://monoque.jp/news/a6cf2cf8ac7818a2daee20e8e3f33349314060fa/": {
+   "desc": "山善は 11 月 9 日、同社が設立した「公益信託山本猛夫記念奨学基金」に今年度認定された 4 人の新規奨学生に対し認定書の授与を大阪本社で行った。この基金は経済的な理由等で修学困難な学生をサポートすることを目的として 1992 年に設立した。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },

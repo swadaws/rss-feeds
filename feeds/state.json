@@ -10,6 +10,11 @@
    "img": "https://bt.imgix.net/magazine/33362/main/1794980293959_058bc06773a8d38f593a77185394a25c.jpg?v=5&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
+  "https://bijutsutecho.com/magazine/news/exhibition/33363": {
+   "desc": "東京・南青山の根津美術館で、漆工技法のなかでも「彫る」表現に焦点を当てた企画展「彫る漆」が開催される。会期は12月5日〜2027年1月17日。",
+   "img": "https://bt.imgix.net/magazine/33363/main/1795580452632_9b882203644d06a98ac66c4218465135.jpg?v=10&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
   "https://bijutsutecho.com/magazine/news/exhibition/33364": {
    "desc": "今週閉幕する／開幕した展覧会のなかから、とくに注目したいものをピックアップしてお届け。なお、最新情報は各館公式サイトを参照してほしい。",
    "img": "https://bt.imgix.net/magazine/33364/main/1795074195108_4f333e0b01da55b0a80184954b99674c.jpg?v=25&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -43,11 +48,6 @@
   "https://bijutsutecho.com/magazine/news/headline/33373": {
    "desc": "東京・清澄白河の東京都現代美術館で、国内最大規模のアートブックフェア「TOKYO ART BOOK FAIR」が開催される。第16回となる今回は、1月21日〜24日、1月29日〜3…",
    "img": "https://bt.imgix.net/magazine/33373/main/1795681227405_35322643a5cec621a6f8a754f3899152.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/headline/33380": {
-   "desc": "2027年9月3日〜11月21日に開催される第2回ブハラ・ビエンナーレのテーマと第1弾参加アーティストが発表された。「The Long Welcome」をテーマに、アニッシュ・カプ…",
-   "img": "https://bt.imgix.net/magazine/33380/main/1795589080433_5c2cbb85712f9b03ad5d861e0e0ff5c5.jpg?v=8&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/headline/33384": {
@@ -530,36 +530,6 @@
    "img": "https://images.newswitch.jp/images/75d16a2d-45b4-4639-8707-fc3fff4532c8.jpg",
    "tries": 0
   },
-  "https://newswitch.jp/p/50929": {
-   "desc": "広島大学の沖一仁准教授、国立遺伝学研究所の小出剛准教授らの研究チームは、新型コロナウイルスの増殖に必要な酵素Ｎｓｐ１２が新型コロナ後遺症の発症に関わる機能を持つ可能性を発見した。体内でＮｓｐ１２を作り...",
-   "img": "https://images.newswitch.jp/images/14449ec6-d92e-450f-abf4-2bd08824ee02.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/50932": {
-   "desc": "大東建託は出産後の母親を対象に心身や育児のサポートなどを行う「産後ケア事業」を拡大する。妊娠や出産、育児に関する支援事業を展開するＷｉｔｈ Ｍｉｄｗｉｆｅ（大阪市都島区）と連携し、２０２７年２月に自社...",
-   "img": "https://images.newswitch.jp/images/995bf82b-f862-4db9-aabc-dd1f986e1acf.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/50933": {
-   "desc": "島津製作所は半導体製造装置向けターボ分子ポンプ（ＴＭＰ）の生産体制を強化する。２０２７年夏までに、本社三条工場（京都市中京区）のメッキ工程の処理能力を従来比で約２・５倍に引き上げる。生成ＡＩ（人工知能...",
-   "img": "https://images.newswitch.jp/images/e5c88f7a-191f-4217-9f05-8e548fe7e6c4.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/50937": {
-   "desc": "農業機械メーカーのスズテック（宇都宮市、鈴木直人社長）は、１１月で創業８０周年を迎えた。中小メーカーが強みとする小回りのきく経営で、「農家の痒いところに手が届く製品」（鈴木社長）を開発する。 スズテ...",
-   "img": "https://images.newswitch.jp/images/a62eaa97-ab87-48c3-8116-68ca9e35d73c.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/50938": {
-   "desc": "アマダは２６日、日立製作所とＡＩ（人工知能）エージェントとフィジカルＡＩの活用で協業すると発表した。アマダの板金機械の顧客の工場に日立のノウハウを活用したＡＩエージェントなどを実装し、工場運営の自律化...",
-   "img": "https://images.newswitch.jp/images/153ee211-1883-437d-8f53-213c7276f5d3.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/50939": {
-   "desc": "日立建機は標準仕様の油圧ショベルに後付けで３次元（３Ｄ）マシンガイダンス機能を提供できるキット「ソリューションリンケージＭＧ」で３０トン級の油圧ショベルを対象機種に追加した。同級のショベルが使われる大...",
-   "img": "https://images.newswitch.jp/images/df1e068a-b5e8-41f5-8a2a-bce0ae50070a.jpg",
-   "tries": 0
-  },
   "https://newswitch.jp/p/50940": {
    "desc": "経済産業省は２６日、経済安全保障推進法に基づき、スズキとエリーパワー（東京都品川区）による定置用リチウムイオン電池（ＬｉＢ）のセル、モジュールの開発・量産計画を認定し、最大約１８７億円を補助すると発表...",
    "img": "https://images.newswitch.jp/images/88892329-801e-4a25-877d-3fba80ba2e0b.jpg",
@@ -568,16 +538,6 @@
   "https://newswitch.jp/p/50941": {
    "desc": "開発費見通し6500億円 京セラは２６日、２０２７年３月期―３１年３月期の５年間で設備投資に計９０００億円を充てると発表した。２６年３月期までの５年間の実績との比較で１５・６％増となる。主にＡＩ（人工知能...",
    "img": "https://images.newswitch.jp/images/1bc96dcc-6d32-45b1-85b2-2ff8381e5692.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/50942": {
-   "desc": "キオクシアは２６日、高速処理により広帯域メモリー（ＨＢＭ）の拡張を目指すソリッド・ステート・ドライブ（ＳＳＤ）の新製品「ＧＰ２シリーズ」を開発したと発表した。読み出し速度を前世代品比約２倍の１８００万...",
-   "img": "https://images.newswitch.jp/images/5b89fd5b-1313-47bd-992f-620202d43349.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/50943": {
-   "desc": "トヨタ自動車は２６日、高級車ブランド「レクサス」のスポーツ多目的車（ＳＵＶ）「ＮＸ」の新型モデルを１２月７日に発売すると発表した。新たなハイブリッドシステムとプラットフォーム（車台）を採用し、スポーテ...",
-   "img": "https://images.newswitch.jp/images/402bd15b-74be-4161-92c5-096bcf6b2834.png",
    "tries": 0
   },
   "https://newswitch.jp/p/50944": {
@@ -603,11 +563,6 @@
   "https://newswitch.jp/p/50948": {
    "desc": "官民で供給網・防災推進 環境省、農林水産省、国土交通省、経済産業省の４省は２０２７年１月、企業や研究機関、農林漁業者、ＮＰＯなどが連携し、自然再生型事業を創出する「日本ネイチャーポジティブコンソーシ...",
    "img": "https://images.newswitch.jp/images/5ebf6b55-b2ed-4df4-94b8-ba3814dcede7.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/50949": {
-   "desc": "ジェイフロンティア（東京都渋谷区、中村篤弘社長）は、小中高生が修学旅行中に急な発熱などで体調不良となった時にオンライン診療でサポートする取り組みで、９月の申し込み対象人数が６月に比べて４・５倍超に増え...",
-   "img": "https://images.newswitch.jp/images/291c0b9a-5380-4462-9ae7-da430e635c08.jpg",
    "tries": 0
   },
   "https://newswitch.jp/p/50950": {
@@ -779,6 +734,51 @@
    "desc": "人口増加と経済成長が続くインドで、日本生命保険が事業基盤の強化に乗り出している。長期的な成長を見据えて、生命保険と資産運用の両事業を育ててきた。近年は現地での経営管理体制を強化するとともに、販売経路の...",
    "img": "https://images.newswitch.jp/images/72c93f27-48f2-45b4-9403-e14124494210.jpg",
    "tries": 0
+  },
+  "https://newswitch.jp/p/50985": {
+   "desc": "経済産業省はラピダス（東京都千代田区）の資金調達をめぐる不測の事態に備え、２０２７年度に５５００億円の政府保証枠を設ける検討に入った。同社が同年度に見込む民間融資約４０００億円と政府出資１５００億円の...",
+   "img": "https://images.newswitch.jp/images/67cacac6-6485-40bf-b85a-7824ab814ff8.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/50986": {
+   "desc": "ホンダは２日、日本を含むグローバルに展開する電気自動車（ＥＶ）スポーツ多目的車（ＳＵＶ）「アルファ＝写真」を、生産国のインドで世界初公開した。インド市場で同日、受注を始め、２０２７年１月から納車を予定...",
+   "img": "https://images.newswitch.jp/images/89175066-2831-444b-851c-bd30a23dc41f.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/50988": {
+   "desc": "省エネ・安全性向上 小型・軽量化に工夫 ヒューマノイド（ヒト型）ロボットの需要拡大に伴い、腕や脚、手指の動きを支える要素部品の重要性が高まっている。限られた空間に部品などを搭載する必要があるほか、省...",
+   "img": "https://images.newswitch.jp/images/41298f40-b582-4b8f-b1ea-3f3cef83e22d.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/50989": {
+   "desc": "ＡＩ関連、産機に波及 世界の半導体市場が成長を続けている。世界半導体市場統計（ＷＳＴＳ）によると、２０２６年の市場規模は前年比２・３倍の１兆８０３２億ドル（約２８９兆円）となる見...",
+   "img": "https://images.newswitch.jp/images/9a4a5275-954f-4ce3-9e2d-f9a5ceb87743.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/50990": {
+   "desc": "ＵＤトラックスはスウェーデンのボルボ・トラックから輸入する大型トラック「ＦＨ１６」を２０２７年初から２月をめどに日本市場に投入する。排気量１７リットルエンジンを搭載し、連結車両総重量（ＧＣＷ）１００ト...",
+   "img": "https://images.newswitch.jp/images/fae28edd-de0b-427f-8a67-e923972a8bf4.png",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/50992": {
+   "desc": "ＪＲ東日本やＪＲ東海、ＪＲ西日本などＪＲ６社は２０３１年春から、旅客販売総合システム「マルス」を用いて駅の窓口や指定席券売機で販売している現行の乗車券類「磁気きっぷ」を、ＱＲコード（２次元コード）付き...",
+   "img": "https://images.newswitch.jp/images/d42ee55e-5969-470f-8cb2-80ea77f9cae3.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51004": {
+   "desc": "ＪｅｔＢ（東京都新宿区、竹内勇人代表取締役）は、自社が展開するアバター型ＡＩ（人工知能）面接サービス「Ｏｕｒ ＡＩ面接」について、ＨＲクラウド（同千代田区）の採用ＡＩエージェント「採用一括かんりくん」...",
+   "img": "https://images.newswitch.jp/images/f30960fe-31d8-4aa2-8d02-6e3061ee30a2.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51007": {
+   "desc": "物流を支える倉庫、モノづくりの土台となる素材、そして日々の暮らしを守る金融や保険。いずれも社会に不可欠なインフラでありながら、日常生活の中でその存在や役割が意識される機会は決して多くない。三菱グループ...",
+   "img": "https://images.newswitch.jp/images/133d454d-6ffe-4778-a20c-875fe42e3690.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51008": {
+   "desc": "資産運用で日本を元気に 資産運用を通じて企業や地域社会の成長を後押しし、その果実を契約者に還元する－。日本生命保険は約８５兆円に上る国内最大規模の資産を生かし、社会の成長と運用収益の拡大の好循環を生...",
+   "img": "https://images.newswitch.jp/images/6fa95c9e-6852-4872-abb4-3252ccc68f80.jpg",
+   "tries": 0
   }
  },
  "bijutsutecho": {},
@@ -786,22 +786,13 @@
  "monoque": {},
  "newswitch": {
   "https://newswitch.jp/p/50774": "2026-12-01T01:18:16.127914+09:00",
-  "https://newswitch.jp/p/50929": "2026-11-29T14:17:44.851935+09:00",
-  "https://newswitch.jp/p/50932": "2026-11-29T06:56:50.077256+09:00",
-  "https://newswitch.jp/p/50933": "2026-11-29T06:56:50.077256+09:00",
-  "https://newswitch.jp/p/50937": "2026-11-29T06:56:50.077256+09:00",
-  "https://newswitch.jp/p/50938": "2026-11-29T06:56:50.077256+09:00",
-  "https://newswitch.jp/p/50939": "2026-11-29T06:56:50.077256+09:00",
   "https://newswitch.jp/p/50940": "2026-11-30T12:16:24.727322+09:00",
   "https://newswitch.jp/p/50941": "2026-11-30T06:58:42.593864+09:00",
-  "https://newswitch.jp/p/50942": "2026-11-30T06:00:21.949573+09:00",
-  "https://newswitch.jp/p/50943": "2026-11-30T06:00:21.949573+09:00",
   "https://newswitch.jp/p/50944": "2026-11-30T06:00:21.949573+09:00",
   "https://newswitch.jp/p/50945": "2026-11-30T06:00:21.949573+09:00",
   "https://newswitch.jp/p/50946": "2026-11-30T17:56:20.811733+09:00",
   "https://newswitch.jp/p/50947": "2026-11-30T12:16:24.727322+09:00",
   "https://newswitch.jp/p/50948": "2026-11-30T06:58:42.593864+09:00",
-  "https://newswitch.jp/p/50949": "2026-11-30T06:00:21.949573+09:00",
   "https://newswitch.jp/p/50950": "2026-12-01T07:13:52.743169+09:00",
   "https://newswitch.jp/p/50951": "2026-12-01T07:13:52.743169+09:00",
   "https://newswitch.jp/p/50952": "2026-12-01T07:13:52.743169+09:00",
@@ -835,7 +826,16 @@
   "https://newswitch.jp/p/50980": "2026-12-03T06:19:28.554426+09:00",
   "https://newswitch.jp/p/50981": "2026-12-03T14:24:50.884967+09:00",
   "https://newswitch.jp/p/50982": "2026-12-03T17:46:23.790708+09:00",
-  "https://newswitch.jp/p/50983": "2026-12-03T06:19:28.554426+09:00"
+  "https://newswitch.jp/p/50983": "2026-12-03T06:19:28.554426+09:00",
+  "https://newswitch.jp/p/50985": "2026-12-04T06:14:51.965354+09:00",
+  "https://newswitch.jp/p/50986": "2026-12-04T06:14:51.965354+09:00",
+  "https://newswitch.jp/p/50988": "2026-12-04T06:14:51.965354+09:00",
+  "https://newswitch.jp/p/50989": "2026-12-04T06:14:51.965354+09:00",
+  "https://newswitch.jp/p/50990": "2026-12-04T06:14:51.965354+09:00",
+  "https://newswitch.jp/p/50992": "2026-12-04T06:14:51.965354+09:00",
+  "https://newswitch.jp/p/51004": "2026-12-04T06:14:51.965354+09:00",
+  "https://newswitch.jp/p/51007": "2026-12-04T06:14:51.965354+09:00",
+  "https://newswitch.jp/p/51008": "2026-12-04T06:14:51.965354+09:00"
  },
  "uomo": {}
 }

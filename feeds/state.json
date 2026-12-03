@@ -20,6 +20,11 @@
    "img": "https://bt.imgix.net/magazine/33364/main/1795074195108_4f333e0b01da55b0a80184954b99674c.jpg?v=25&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
+  "https://bijutsutecho.com/magazine/news/exhibition/33376": {
+   "desc": "東京・恵比寿の東京都写真美術館で、映像文化とアートの現在を横断的に紹介する国際フェスティバル「恵比寿映像祭2027」が開催される。会期は2027年2月5日〜21日。",
+   "img": "https://bt.imgix.net/magazine/33376/main/1795503110409_e317d8c2b21e4110c3675c274b905b58.jpg?v=12&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
   "https://bijutsutecho.com/magazine/news/exhibition/33382": {
    "desc": "京都・大山崎のアサヒグループ大山崎山荘美術館で、同館の開館30周年を記念した企画展「萩尾望都展 ―欧州への憧憬」が開催される。会期は12月19日〜2027年4月11日。",
    "img": "https://bt.imgix.net/magazine/33382/main/1795619862926_67cf3f6aae0cd155528a51e3c7c2fc84.jpg?v=10&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -78,11 +83,6 @@
   "https://bijutsutecho.com/magazine/news/promotion/33353": {
    "desc": "大阪・梅田のグラングリーン大阪内のVS.で、韓国のフォトグラファー・キム・ヨンジュンと日本のアートディレクター・吉田ユニによるコラボレーション写真展「KIM YEONG JUN ×…",
    "img": "https://bt.imgix.net/magazine/33353/main/1794886934071_4385dc5d190e694860eaa16435e0e954.jpg?v=23&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/promotion/33357": {
-   "desc": "作品の展示・販売にとどまらず、若手アーティストの育成や国際交流にも力を注ぐ、台湾発の「WHATZ International Contemporary Art Fair」。今年は金…",
-   "img": "https://bt.imgix.net/magazine/33357/main/1794901322596_fc862829c134e59a7648fcc2fb235b0e.jpg?v=14&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/report/33200": {
@@ -388,6 +388,11 @@
   "https://fashionpost.jp/news/409214": {
    "desc": "JW ANDERSON (JW アンダーソン) が、スコットランドの老舗テキスタイルメーカー Johnstons of Elgin (ジョンストンズ オブ エルガン) とのコラボレーションを発表。スコットランドに受け継がれる伝統的なテキスタイル技術と JW ANDERSON ならではのユニークなグラフィックが融合した、コート、ニット、スカーフの全3型が登場した。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/30172429/260522_HK_JWAnderson_LB_SS27_L58_0014__R1-e1796029283401.jpg",
+   "tries": 0
+  },
+  "https://fashionpost.jp/news/409232": {
+   "desc": "Cartier (カルティエ) が、ジュエリーバッグ コレクションから7つの新作を発表。輝きを放つストーンがふんだんに散りばめられた華やかなイブニングバッグが、数量限定で発売される。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/30175141/PULE1435_WORN_CABOCHON_BURGUNDY_PRESSE-30x24-1.jpg",
    "tries": 0
   },
   "https://fashionpost.jp/news/409265": {

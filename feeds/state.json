@@ -420,11 +420,6 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://monoque.jp/news/4452b8b57b9fd92965fff71eccc74f593c38f563/": {
-   "desc": "スター精機は射出成形機の取出ロボット「 LM シリーズ」を発表した。シリーズ刷新は 24 年ぶり。軸や部品を共通化し、必要箇所を交換できるモジュール式の採用で、導入後に可搬質量やリーチを柔軟に変更できるようにした。成形品の多様化や生産条件の変化に対応し、設備の長期活用を促す。",
-   "img": "https://monoque.jp/assets/images/favicon.png",
-   "tries": 0
-  },
   "https://monoque.jp/news/456f98b15c7d00042c7cf95e1d2e334f4125ee21/": {
    "desc": "量産による高い稼働率が求められる一方、多品種な原料や金型の管理など細かな段取りが欠かせないプラスチック成形の現場。数分の設備停止や材料切れが大きなロスに直結するなか、ムラテックフロンティアの成形工場生産管理システム「 MICS7 」は、生産・進捗管理のデジタル化で 30 年以上の歴史を持ち、累計 400 社を超える導入実績を築いてきた。",
    "img": "https://monoque.jp/assets/images/favicon.png",
@@ -475,8 +470,8 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://monoque.jp/news/9905a1f1196eafd8d0ea6b8463dabbf836855f6c/": {
-   "desc": "長谷川工業は 10 月 29 、 30 日の両日、心斎橋 PARCO で「 Hasegawa FES2026 」を開催した。今年 12 月に迎える創業 70 周年にちなみ、テーマは「 70 祭（さい）」。来年発売の新製品や主力製品に加え、往年の名作や歴代広告を展示し同社の歩みと未来を一挙に発信した。",
+  "https://monoque.jp/news/9432233be866c0806a2c96f4a25fe7b688338b7d/": {
+   "desc": "ノーリツは 12 月、ヘルスケアおよびホーム IoT プラットフォームの開発・提供するリンクジャパン（東京都港区）と連携し、ノーリツの見守り機能付き給湯機器が使用されている浴室の状況を、リンクジャパンの統合アプリ「 eMamo （イーマモ）」から確認できる連携サービスを 12 月から開始する。サービス付き高齢者向け住宅やシニア向け分譲マンション、介護施設、在宅介護の現場に向けて、浴室の安全を見守る新しい仕組みを提案する。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
@@ -500,8 +495,13 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://monoque.jp/news/d7846fd36fb0c8f3a644e48544ac558506cc2715/": {
-   "desc": "日東工器は11月6日、創立70周年の記念式典とパーティーを都内のホテルで開き、同社の特約店・代理店などから約470人が出席した。記念式典で小形明誠社長は70年間にわたり支援を受けた出席者らに感謝の意を伝えた。来賓として訪れた山善の岸田貢司社長、YUASAの田村博之会長は祝辞を述べた。",
+  "https://monoque.jp/news/ccccaab584b916325367326bf88ee7472f379f26/": {
+   "desc": "リンナイは、ガス衣類乾燥機「乾太くん」のデラックスタイプをモデルチェンジし、新色のソリッドブラックを加える。ピュアホワイトは 2027 年 1 月 13 日、ソリッドブラックは同年１月下旬に発売する。同社製ガス衣類乾燥機の本体色として黒を採用するのは初めて。",
+   "img": "https://monoque.jp/assets/images/favicon.png",
+   "tries": 0
+  },
+  "https://monoque.jp/news/fafd9f1c9bde89eff82a3b2e6d0f55c30f671dc1/": {
+   "desc": "三菱電機は 10 月 22 日、今年 1 月に完全子会社化した米 Nozomi Networks が有するグローバルトップクラスの OT （ Operational Technology ）セキュリティー技術を活用し、産業機器上で OT セキュリティーを実現する新しいソリューションを開発したと発表した。これにより産業機器メーカーのセキュリティー対策を支援するとともに、それらの機器を使用するユーザーの安全で信頼性の高い設備運用に貢献するという。このソリューションは「 Nozomi Arc （ノゾミ・アーク）」の拡張機能として 2027 年度中の提供を始める予定。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },

@@ -530,19 +530,9 @@
    "img": "https://images.newswitch.jp/images/82c53407-a2a3-4ba3-b4be-63864aa5256e.png",
    "tries": 0
   },
-  "https://newswitch.jp/p/50918": {
-   "desc": "豊田鉄工（愛知県豊田市、坂元康彦社長）は２４日、額田工場（同岡崎市）の隣接地に新工場を建設すると発表した。自動車部品の溶接・組み立てを手がけ、三河地区の生産体制の最適化や既存工場の老朽化対応につなげる...",
-   "img": "https://images.newswitch.jp/images/7a60286e-fae3-4a2e-b642-76be37bda12f.jpg",
-   "tries": 0
-  },
   "https://newswitch.jp/p/50929": {
    "desc": "広島大学の沖一仁准教授、国立遺伝学研究所の小出剛准教授らの研究チームは、新型コロナウイルスの増殖に必要な酵素Ｎｓｐ１２が新型コロナ後遺症の発症に関わる機能を持つ可能性を発見した。体内でＮｓｐ１２を作り...",
    "img": "https://images.newswitch.jp/images/14449ec6-d92e-450f-abf4-2bd08824ee02.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/50931": {
-   "desc": "レゾナックは２５日、パネルレベルパッケージ（ＰＬＰ）向け感光性絶縁フィルムを開発し、２０２７年をめどに量産すると発表した。先端半導体パッケージ用途で先駆けとなる、アルカリ水溶液現像に対応したフィルムタ...",
-   "img": "https://images.newswitch.jp/images/0b359774-4661-422a-95a7-661da51ff620.jpg",
    "tries": 0
   },
   "https://newswitch.jp/p/50932": {
@@ -755,6 +745,11 @@
    "img": "https://images.newswitch.jp/images/ec462ee1-5687-47dd-869a-9efb07f68a70.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/50977": {
+   "desc": "積水化学工業の連結子会社である積水ソーラーフィルム（大阪市北区）は１日、東京電力ホールディングス（ＨＤ）、テプコカスタマーサービス（ＴＣＳ、東京都港区）と共同で、主に自治体や法人の顧客向けのフィルム型...",
+   "img": "https://images.newswitch.jp/images/8bdfbb76-0d51-4548-aff9-c0ff224d3484.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/50978": {
    "desc": "日本自動車販売協会連合会（自販連）と全国軽自動車協会連合会（全軽自協）が１日発表した１１月の新車販売台数は前年同月比３・６％減の３５万６２４７台となり、２カ月連続で前年の実績を下回った。好調が続いてい...",
    "img": "https://images.newswitch.jp/images/a5a06e67-a81a-4fd5-8385-fe3b3d400d1f.jpg",
@@ -770,6 +765,11 @@
    "img": "https://images.newswitch.jp/images/33fc083a-ed9d-4839-bab2-8338ac85799c.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/50981": {
+   "desc": "三井化学は１日、石油化学関連にモビリティ事業を加えた事業体を、２０２８年４月に分社化すると発表した。原料のオレフィンからモビリティー向けなどの機能性ポリマー群まで一貫で担い、自立化を図る。 当初は石化...",
+   "img": "https://images.newswitch.jp/images/3b4a34ee-d8ca-4f76-af51-bc86fde5c9f7.png",
+   "tries": 0
+  },
   "https://newswitch.jp/p/50983": {
    "desc": "人口増加と経済成長が続くインドで、日本生命保険が事業基盤の強化に乗り出している。長期的な成長を見据えて、生命保険と資産運用の両事業を育ててきた。近年は現地での経営管理体制を強化するとともに、販売経路の...",
    "img": "https://images.newswitch.jp/images/72c93f27-48f2-45b4-9403-e14124494210.jpg",
@@ -782,9 +782,7 @@
  "newswitch": {
   "https://newswitch.jp/p/50774": "2026-12-01T01:18:16.127914+09:00",
   "https://newswitch.jp/p/50917": "2026-11-28T14:13:45.809344+09:00",
-  "https://newswitch.jp/p/50918": "2026-11-28T06:08:27.042288+09:00",
   "https://newswitch.jp/p/50929": "2026-11-29T14:17:44.851935+09:00",
-  "https://newswitch.jp/p/50931": "2026-11-28T06:08:27.042288+09:00",
   "https://newswitch.jp/p/50932": "2026-11-29T06:56:50.077256+09:00",
   "https://newswitch.jp/p/50933": "2026-11-29T06:56:50.077256+09:00",
   "https://newswitch.jp/p/50937": "2026-11-29T06:56:50.077256+09:00",
@@ -827,9 +825,11 @@
   "https://newswitch.jp/p/50974": "2026-12-03T06:19:28.554426+09:00",
   "https://newswitch.jp/p/50975": "2026-12-03T06:19:28.554426+09:00",
   "https://newswitch.jp/p/50976": "2026-12-03T06:19:28.554426+09:00",
+  "https://newswitch.jp/p/50977": "2026-12-03T14:24:50.884967+09:00",
   "https://newswitch.jp/p/50978": "2026-12-03T06:19:28.554426+09:00",
   "https://newswitch.jp/p/50979": "2026-12-03T06:19:28.554426+09:00",
   "https://newswitch.jp/p/50980": "2026-12-03T06:19:28.554426+09:00",
+  "https://newswitch.jp/p/50981": "2026-12-03T14:24:50.884967+09:00",
   "https://newswitch.jp/p/50983": "2026-12-03T06:19:28.554426+09:00"
  },
  "uomo": {}

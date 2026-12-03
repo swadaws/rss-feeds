@@ -400,6 +400,11 @@
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/30181158/SACAI_27SS_CLASSICS_01.jpg",
    "tries": 0
   },
+  "https://fashionpost.jp/news/409421": {
+   "desc": "Valentino (ヴァレンティノ) が、2027年のクルーズホリデーコレクションのキャンペーンを公開した。ビジュアルにはメゾンのアンバサダーを務めるタイの俳優 Freen Sarocha (フリーン・サローチャ) が登場し、パーティーの余韻に宿る美しさを描き出す。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/03152507/Cruise_Holiday27_DPS10.jpg",
+   "tries": 0
+  },
   "https://monoque.jp/news/0dfaca510ac92daf08086fa704421a4ab5ce11e8/": {
    "desc": "プレスはじめ各種鍛造機械の共通点はおよそ「丈夫で長持ち」だが、ゆえに消耗部品の生産終了や、メーカー廃業などで「使えるけど十分なメンテができない」という声が聞かれる。",
    "img": "https://monoque.jp/assets/images/favicon.png",
@@ -523,11 +528,6 @@
   "https://newswitch.jp/p/50774": {
    "desc": "石油やガスといった国内で消費される一次エネルギーは、その4割しか目的のために利用されず、残る6割は熱として捨てられているのをご存じだろうか。「ヒートポンプ」はそのような熱を大気や水などから汲み上げ、駆動...",
    "img": "https://images.newswitch.jp/images/75d16a2d-45b4-4639-8707-fc3fff4532c8.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/50917": {
-   "desc": "三菱マテリアルは超硬原料であるタングステンの調達難に対応し、顧客に超硬工具リサイクルでの適切な分別を呼びかける。インサート（刃先交換式の刃）や軸物系、サーメット・ハイス系と種類ごとに回収箱を用意し、研...",
-   "img": "https://images.newswitch.jp/images/82c53407-a2a3-4ba3-b4be-63864aa5256e.png",
    "tries": 0
   },
   "https://newswitch.jp/p/50929": {
@@ -770,6 +770,11 @@
    "img": "https://images.newswitch.jp/images/3b4a34ee-d8ca-4f76-af51-bc86fde5c9f7.png",
    "tries": 0
   },
+  "https://newswitch.jp/p/50982": {
+   "desc": "ヒューマノイド（ヒト型）ロボットと日本語の音声ＡＩ（人工知能）の国産技術の組み合わせによる即興ラップが実現した。ヒューマノイド開発企業のＨｉｇｈｌａｎｄｅｒｓ（ハイランダーズ、東京都豊島区）と、ＡＩ開...",
+   "img": "https://images.newswitch.jp/images/a4d223d0-37ba-4057-b86f-3d44c084e240.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/50983": {
    "desc": "人口増加と経済成長が続くインドで、日本生命保険が事業基盤の強化に乗り出している。長期的な成長を見据えて、生命保険と資産運用の両事業を育ててきた。近年は現地での経営管理体制を強化するとともに、販売経路の...",
    "img": "https://images.newswitch.jp/images/72c93f27-48f2-45b4-9403-e14124494210.jpg",
@@ -781,7 +786,6 @@
  "monoque": {},
  "newswitch": {
   "https://newswitch.jp/p/50774": "2026-12-01T01:18:16.127914+09:00",
-  "https://newswitch.jp/p/50917": "2026-11-28T14:13:45.809344+09:00",
   "https://newswitch.jp/p/50929": "2026-11-29T14:17:44.851935+09:00",
   "https://newswitch.jp/p/50932": "2026-11-29T06:56:50.077256+09:00",
   "https://newswitch.jp/p/50933": "2026-11-29T06:56:50.077256+09:00",
@@ -830,6 +834,7 @@
   "https://newswitch.jp/p/50979": "2026-12-03T06:19:28.554426+09:00",
   "https://newswitch.jp/p/50980": "2026-12-03T06:19:28.554426+09:00",
   "https://newswitch.jp/p/50981": "2026-12-03T14:24:50.884967+09:00",
+  "https://newswitch.jp/p/50982": "2026-12-03T17:46:23.790708+09:00",
   "https://newswitch.jp/p/50983": "2026-12-03T06:19:28.554426+09:00"
  },
  "uomo": {}

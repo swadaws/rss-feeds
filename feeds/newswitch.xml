@@ -5,7 +5,17 @@
 <link>https://newswitch.jp/articles/latest</link>
 <description>ニュースイッチの新着記事一覧（非公式RSS、日付は初回検出時刻で代用）</description>
 <language>ja</language>
-<lastBuildDate>Fri, 04 Dec 2026 10:24:10 +0900</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 12:46:22 +0900</lastBuildDate>
+<item>
+<title>物流施設にAIロボット、三菱地所が「ヒト型」重点的に実証</title>
+<link>https://newswitch.jp/p/50993</link>
+<guid isPermaLink="true">https://newswitch.jp/p/50993</guid>
+<pubDate>Fri, 04 Dec 2026 12:46:22 +0900</pubDate>
+<category>ヒューマノイド</category>
+<description>&lt;img src="https://images.newswitch.jp/images/9241d98f-e8c7-42a1-8793-8642dcdef82c.jpg" alt=""&gt;&lt;p&gt;三菱地所は２日、物流施設でのフィジカルＡＩ（人工知能）ロボットの活用を想定した実証実験を始めると発表した。荷積みや荷下ろし、搬送などの「荷役」領域の自動化・省人化を進めることで人手不足の解消に役立てる...&lt;/p&gt;&lt;p&gt;ヒューマノイド&lt;/p&gt;</description>
+<media:content url="https://images.newswitch.jp/images/9241d98f-e8c7-42a1-8793-8642dcdef82c.jpg" medium="image"/>
+<media:thumbnail url="https://images.newswitch.jp/images/9241d98f-e8c7-42a1-8793-8642dcdef82c.jpg"/>
+</item>
 <item>
 <title>拡大するヒト型ロボット需要を狙え。THK・日本精工・ミスミ…部品各社が凝らす工夫</title>
 <link>https://newswitch.jp/p/50988</link>
@@ -294,16 +304,6 @@
 <description>&lt;img src="https://images.newswitch.jp/images/99a9a743-6671-445d-aafb-591e597a61c3.jpg" alt=""&gt;&lt;p&gt;正興電機製作所は北九州市若松区で新拠点「ひびきの研究開発センター」の運用を始めた。電力システムの研究開発のほか、新規事業を含めた幅広い試作や実証を手がける。グループの研究開発機能を集約し、技術力を高め...&lt;/p&gt;&lt;p&gt;全固体電池&lt;/p&gt;</description>
 <media:content url="https://images.newswitch.jp/images/99a9a743-6671-445d-aafb-591e597a61c3.jpg" medium="image"/>
 <media:thumbnail url="https://images.newswitch.jp/images/99a9a743-6671-445d-aafb-591e597a61c3.jpg"/>
-</item>
-<item>
-<title>核融合発電で連携組織､スターライトエンジンが57社と協業…実証炉稼働へ｢日本がインテグレーターになることが最重要｣</title>
-<link>https://newswitch.jp/p/50965</link>
-<guid isPermaLink="true">https://newswitch.jp/p/50965</guid>
-<pubDate>Wed, 02 Dec 2026 07:09:25 +0900</pubDate>
-<category>核融合</category>
-<description>&lt;img src="https://images.newswitch.jp/images/40b07ec3-3dab-42e8-88d5-8ab67ff4633a.jpg" alt=""&gt;&lt;p&gt;86億円調達 スターライトエンジン（東京都大田区、菊地清貴社長）は３０日、製造業や情報通信、商社、金融・投資会社など５７社と核融合発電関連の協業組織「ＦＡＳＴアライアンス（ＦＡＳＴＡ...&lt;/p&gt;&lt;p&gt;核融合&lt;/p&gt;</description>
-<media:content url="https://images.newswitch.jp/images/40b07ec3-3dab-42e8-88d5-8ab67ff4633a.jpg" medium="image"/>
-<media:thumbnail url="https://images.newswitch.jp/images/40b07ec3-3dab-42e8-88d5-8ab67ff4633a.jpg"/>
 </item>
 </channel>
 </rss>

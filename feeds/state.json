@@ -60,11 +60,6 @@
    "img": "https://bt.imgix.net/magazine/33384/main/1795655735628_e44de3cb2ee5b26ced6bbea0ea22df64.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/headline/33388": {
-   "desc": "2028年に開催される第62回ヴェネチア・ビエンナーレ国際美術展の芸術監督に、フール・アル・カシミが就任することが発表された。シャルジャ・ビエンナーレを長年牽引し、国際芸術祭「あい…",
-   "img": "https://bt.imgix.net/magazine/33388/main/1795740922697_cd342a7b337987e345b1971888a46623.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/market/33367": {
    "desc": "ニューヨークのサザビーズで11月18日、フィンセント・ファン・ゴッホの最晩年の風景画《Châtaigniers en fleurs》（1890）が1億9040万ドル（約303億75…",
    "img": "https://bt.imgix.net/magazine/33367/main/1795136597483_9391a27670b7519d17fd8aeb75149251.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -73,11 +68,6 @@
   "https://bijutsutecho.com/magazine/news/market/33375": {
    "desc": "2027年3月25日〜27日に開催されるアート・バーゼル香港の概要が発表された。40以上の国と地域から232軒のギャラリーが参加し、うち31軒が初出展。会場のレイアウトも刷新し、キ…",
    "img": "https://bt.imgix.net/magazine/33375/main/1795485583823_c83d60048b23c96adbb12481f0edf254.jpg?v=10&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/promotion/33353": {
-   "desc": "大阪・梅田のグラングリーン大阪内のVS.で、韓国のフォトグラファー・キム・ヨンジュンと日本のアートディレクター・吉田ユニによるコラボレーション写真展「KIM YEONG JUN ×…",
-   "img": "https://bt.imgix.net/magazine/33353/main/1794886934071_4385dc5d190e694860eaa16435e0e954.jpg?v=23&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/promotion/33357": {
@@ -113,6 +103,11 @@
   "https://bijutsutecho.com/magazine/news/report/33366": {
    "desc": "広島・宮島の大聖院を舞台とするアートプロジェクト「MAFIN 2026（Miyajima Art Festival in the Narrative 2026）」が11月20日に開…",
    "img": "https://bt.imgix.net/magazine/33366/main/1795078546526_c29693781c2324035ec15b139d9b5035.jpg?v=2&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/report/33368": {
+   "desc": "東京・恵比寿の東京都写真美術館で、「ふたたびくみたてる 日本の新進作家 vol. 23」展が2027年1月17日まで開催されている。会場の様子をレポートする。",
+   "img": "https://bt.imgix.net/magazine/33368/main/1795140552703_2e2eaca20ef99956d537d1926922881a.jpg?v=31&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/report/33370": {
@@ -530,11 +525,6 @@
    "img": "https://images.newswitch.jp/images/1bc96dcc-6d32-45b1-85b2-2ff8381e5692.jpg",
    "tries": 0
   },
-  "https://newswitch.jp/p/50944": {
-   "desc": "ホンダは２６日、米国メアリズビル４輪車工場（オハイオ州）で生産する高級車ブランド「アキュラ」のスポーツセダン「インテグラタイプＳ＝写真」を１２月１８日に日本で発売すると発表した。６速手動変速機（ＭＴ）...",
-   "img": "https://images.newswitch.jp/images/7d700c4d-6517-4639-bd99-ba3374c80307.jpg",
-   "tries": 0
-  },
   "https://newswitch.jp/p/50945": {
    "desc": "第一交通産業は薄膜太陽電池の一つであるカルコパイライト太陽電池を使った実証事業を１２月末に始める。国内のタクシー営業所で初めて車庫屋根に設置し、照明器具や空調などの利用を検証する。まず福岡県大野城市と...",
    "img": "https://images.newswitch.jp/images/7a00b9f0-2501-4be0-8bbf-4fb794c41de3.jpg",
@@ -755,6 +745,11 @@
    "img": "https://images.newswitch.jp/images/d42ee55e-5969-470f-8cb2-80ea77f9cae3.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/50993": {
+   "desc": "三菱地所は２日、物流施設でのフィジカルＡＩ（人工知能）ロボットの活用を想定した実証実験を始めると発表した。荷積みや荷下ろし、搬送などの「荷役」領域の自動化・省人化を進めることで人手不足の解消に役立てる...",
+   "img": "https://images.newswitch.jp/images/9241d98f-e8c7-42a1-8793-8642dcdef82c.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/51004": {
    "desc": "ＪｅｔＢ（東京都新宿区、竹内勇人代表取締役）は、自社が展開するアバター型ＡＩ（人工知能）面接サービス「Ｏｕｒ ＡＩ面接」について、ＨＲクラウド（同千代田区）の採用ＡＩエージェント「採用一括かんりくん」...",
    "img": "https://images.newswitch.jp/images/f30960fe-31d8-4aa2-8d02-6e3061ee30a2.jpg",
@@ -778,7 +773,6 @@
   "https://newswitch.jp/p/50774": "2026-12-01T01:18:16.127914+09:00",
   "https://newswitch.jp/p/50940": "2026-11-30T12:16:24.727322+09:00",
   "https://newswitch.jp/p/50941": "2026-11-30T06:58:42.593864+09:00",
-  "https://newswitch.jp/p/50944": "2026-11-30T06:00:21.949573+09:00",
   "https://newswitch.jp/p/50945": "2026-11-30T06:00:21.949573+09:00",
   "https://newswitch.jp/p/50946": "2026-11-30T17:56:20.811733+09:00",
   "https://newswitch.jp/p/50947": "2026-11-30T12:16:24.727322+09:00",
@@ -823,6 +817,7 @@
   "https://newswitch.jp/p/50989": "2026-12-04T06:14:51.965354+09:00",
   "https://newswitch.jp/p/50990": "2026-12-04T06:14:51.965354+09:00",
   "https://newswitch.jp/p/50992": "2026-12-04T06:14:51.965354+09:00",
+  "https://newswitch.jp/p/50993": "2026-12-04T12:46:22.495976+09:00",
   "https://newswitch.jp/p/51004": "2026-12-04T06:14:51.965354+09:00",
   "https://newswitch.jp/p/51007": "2026-12-04T06:14:51.965354+09:00",
   "https://newswitch.jp/p/51008": "2026-12-04T06:14:51.965354+09:00"

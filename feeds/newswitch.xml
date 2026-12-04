@@ -5,7 +5,17 @@
 <link>https://newswitch.jp/articles/latest</link>
 <description>ニュースイッチの新着記事一覧（非公式RSS、日付は初回検出時刻で代用）</description>
 <language>ja</language>
-<lastBuildDate>Sat, 05 Dec 2026 06:01:49 +0900</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 07:02:14 +0900</lastBuildDate>
+<item>
+<title>半導体・車産業集積の岩手・奥州、新工業団地30年度に分譲</title>
+<link>https://newswitch.jp/p/50994</link>
+<guid isPermaLink="true">https://newswitch.jp/p/50994</guid>
+<pubDate>Sat, 05 Dec 2026 07:02:14 +0900</pubDate>
+<category>岩手県</category>
+<description>&lt;img src="https://images.newswitch.jp/images/fd4aca8e-4ad4-457e-aa3e-4669b0d11950.jpg" alt=""&gt;&lt;p&gt;岩手県奥州市が新しい工業団地を開発することが明らかになった。２０３０年度の分譲開始を予定する。整備面積は９万２０００平方メートルになる。同市や周辺地域には東京エレクトロンやトヨタ自動車、キオクシアとい...&lt;/p&gt;&lt;p&gt;岩手県&lt;/p&gt;</description>
+<media:content url="https://images.newswitch.jp/images/fd4aca8e-4ad4-457e-aa3e-4669b0d11950.jpg" medium="image"/>
+<media:thumbnail url="https://images.newswitch.jp/images/fd4aca8e-4ad4-457e-aa3e-4669b0d11950.jpg"/>
+</item>
 <item>
 <title>車内スイッチ柔らか触感に…東海理化と豊田鉄工が新仕様、内装への適用狙う</title>
 <link>https://newswitch.jp/p/50999</link>
@@ -294,16 +304,6 @@
 <description>&lt;img src="https://images.newswitch.jp/images/a704d678-bf63-49b9-b704-ec3dfca21123.jpg" alt=""&gt;&lt;p&gt;住友化学は３０日、フォトレジストや高純度ケミカルといった既存の半導体材料の売上高を、２０３０年代前半に現状比約３倍となる３０００億円以上に引き上げる方針を示した。先行投資した能力増強が大きく寄与するほ...&lt;/p&gt;&lt;p&gt;半導体&lt;/p&gt;</description>
 <media:content url="https://images.newswitch.jp/images/a704d678-bf63-49b9-b704-ec3dfca21123.jpg" medium="image"/>
 <media:thumbnail url="https://images.newswitch.jp/images/a704d678-bf63-49b9-b704-ec3dfca21123.jpg"/>
-</item>
-<item>
-<title>建設現場巡回を支援・代替…4足歩行ロボット､清水建設が年内導入</title>
-<link>https://newswitch.jp/p/50969</link>
-<guid isPermaLink="true">https://newswitch.jp/p/50969</guid>
-<pubDate>Wed, 02 Dec 2026 14:21:11 +0900</pubDate>
-<category>ロボット</category>
-<description>&lt;img src="https://images.newswitch.jp/images/b33f1dda-96f6-4343-b2a7-299671e4251a.jpg" alt=""&gt;&lt;p&gt;清水建設は京都大学発のスタートアップのＸＮＯＶＡ（京都市上京区）の協力を得て、建設現場の巡回業務を支援・代替する４足歩行の自律型巡回ロボット「Ｒｏｂｏ Ｂｕｄｄｙ Ｃｒｅｗ＝写真」を開発した。現場技術...&lt;/p&gt;&lt;p&gt;ロボット&lt;/p&gt;</description>
-<media:content url="https://images.newswitch.jp/images/b33f1dda-96f6-4343-b2a7-299671e4251a.jpg" medium="image"/>
-<media:thumbnail url="https://images.newswitch.jp/images/b33f1dda-96f6-4343-b2a7-299671e4251a.jpg"/>
 </item>
 </channel>
 </rss>

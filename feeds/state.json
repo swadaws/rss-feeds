@@ -5,11 +5,6 @@
    "img": "https://bt.imgix.net/magazine/33355/main/1795134791580_1aefa862e9043b776c894e11b78421ad.jpg?v=11&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/exhibition/33362": {
-   "desc": "東京の多様な建築を舞台にした大規模な建築体験イベント「東京建築祭2027」が、2027年5月15日〜23日の9日間にわたり開催される。",
-   "img": "https://bt.imgix.net/magazine/33362/main/1794980293959_058bc06773a8d38f593a77185394a25c.jpg?v=5&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/exhibition/33363": {
    "desc": "東京・南青山の根津美術館で、漆工技法のなかでも「彫る」表現に焦点を当てた企画展「彫る漆」が開催される。会期は12月5日〜2027年1月17日。",
    "img": "https://bt.imgix.net/magazine/33363/main/1795580452632_9b882203644d06a98ac66c4218465135.jpg?v=10&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -35,11 +30,6 @@
    "img": "https://bt.imgix.net/magazine/33385/main/1795670995599_104236116e4af34d224d709c8a9324e1.jpg?v=13&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/exhibition/33390": {
-   "desc": "神奈川県箱根町のポーラ美術館で、開館25周年記念企画展の第2弾「リフレクション―アートは世界を映しだす：印象派から現代美術」が開催される。会期は2027年4月27日〜11月25日。",
-   "img": "https://bt.imgix.net/magazine/33390/main/1795747352086_55c06f9550675ff445941ada43cfa951.jpg?v=11&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/exhibition/33391": {
    "desc": "神奈川県箱根町のポーラ美術館で、開館25周年記念企画展の第3弾「オリヴァー・ビア：The Cave」が開催される。会期は2027年12月11日〜2028年5月（予定）。",
    "img": "https://bt.imgix.net/magazine/33391/main/1795749713333_91d8743897e0237c007a015efd9e26b7.jpg?v=12&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -58,6 +48,11 @@
   "https://bijutsutecho.com/magazine/news/headline/33384": {
    "desc": "第61回ヴェネチア・ビエンナーレ国際美術展の観客投票による「ヴィジターズ・ライオン賞」が発表され、ニック・ケイヴとインド館が受賞した。国際審査員団の辞任を受けて設けられた同賞をめぐ…",
    "img": "https://bt.imgix.net/magazine/33384/main/1795655735628_e44de3cb2ee5b26ced6bbea0ea22df64.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/headline/33388": {
+   "desc": "2028年に開催される第62回ヴェネチア・ビエンナーレ国際美術展の芸術監督に、フール・アル・カシミが就任することが発表された。シャルジャ・ビエンナーレを長年牽引し、国際芸術祭「あい…",
+   "img": "https://bt.imgix.net/magazine/33388/main/1795740922697_cd342a7b337987e345b1971888a46623.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/market/33367": {
@@ -88,11 +83,6 @@
   "https://bijutsutecho.com/magazine/news/report/33328": {
    "desc": "宮城県仙台市のせんだいメディアテークで、津野青嵐と二藤建人の展覧会「ボディ、大丈夫です Body, I’m Fine」が開催されている。会期は1月11日まで。会場の様子をレポートす…",
    "img": "https://bt.imgix.net/magazine/33328/main/1795566126454_814645a1f6eccfbd7b5980fb3115822e.jpg?v=31&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/report/33359": {
-   "desc": "東京・虎ノ門の菊池寛実記念 智美術館で、植物素材でバスケタリー作品を制作する関島寿子の展覧会「関島寿子 かごについてのかご」が開幕した。会期は2027年3月22日まで。会場の様子を…",
-   "img": "https://bt.imgix.net/magazine/33359/main/1794966728580_92930847a1c4fe0ed26062de724e73dc.jpg?v=29&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/report/33365": {
@@ -520,11 +510,6 @@
    "img": "https://images.newswitch.jp/images/b83b40f5-a7d8-48d2-85b4-c5f24c54c8fe.jpg",
    "tries": 0
   },
-  "https://newswitch.jp/p/50951": {
-   "desc": "トヨタ自動車は福岡県苅田町で計画する車載電池を含めた新工場の建設を再度延期した。当初、電気自動車（ＥＶ）向け電池工場を新設する計画だったが、２０２５年１１月にＥＶの普及には時間がかかるとして延期を決め...",
-   "img": "https://images.newswitch.jp/images/9d45a915-33e0-4c8d-aa13-01c83026c4a4.jpg",
-   "tries": 0
-  },
   "https://newswitch.jp/p/50952": {
    "desc": "光岡自動車（富山市、大野貢社長）は、新型のカスタムカー「ＬＡ１＝写真」を発売した。２０２８年までに計２００台の生産・出荷を計画するが、部品などの調達状況に応じて調整する。職人の手作業で生産するバンパー...",
    "img": "https://images.newswitch.jp/images/3e7da760-feb1-4b90-9f2f-3da8f781a951.jpg",
@@ -730,6 +715,11 @@
    "img": "https://images.newswitch.jp/images/9241d98f-e8c7-42a1-8793-8642dcdef82c.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/50994": {
+   "desc": "岩手県奥州市が新しい工業団地を開発することが明らかになった。２０３０年度の分譲開始を予定する。整備面積は９万２０００平方メートルになる。同市や周辺地域には東京エレクトロンやトヨタ自動車、キオクシアとい...",
+   "img": "https://images.newswitch.jp/images/fd4aca8e-4ad4-457e-aa3e-4669b0d11950.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/50996": {
    "desc": "アエラホームは１９６３年４月に個人創業、８４年１２月に法人改組された。大手ハウスビルダーのフランチャイズ（ＦＣ）店からスタートし、販売戸数は８９年から１５年連続で全国１位を記録。その後独立し、オリジナ...",
    "img": "https://images.newswitch.jp/images/e300d41e-5c3e-4ef3-9384-1a844e5ea442.jpg",
@@ -772,7 +762,6 @@
  "newswitch": {
   "https://newswitch.jp/p/50774": "2026-12-01T01:18:16.127914+09:00",
   "https://newswitch.jp/p/50950": "2026-12-01T07:13:52.743169+09:00",
-  "https://newswitch.jp/p/50951": "2026-12-01T07:13:52.743169+09:00",
   "https://newswitch.jp/p/50952": "2026-12-01T07:13:52.743169+09:00",
   "https://newswitch.jp/p/50953": "2026-12-01T07:13:52.743169+09:00",
   "https://newswitch.jp/p/50954": "2026-12-01T07:13:52.743169+09:00",
@@ -814,6 +803,7 @@
   "https://newswitch.jp/p/50991": "2026-12-04T16:40:40.322239+09:00",
   "https://newswitch.jp/p/50992": "2026-12-04T06:14:51.965354+09:00",
   "https://newswitch.jp/p/50993": "2026-12-04T12:46:22.495976+09:00",
+  "https://newswitch.jp/p/50994": "2026-12-05T07:02:14.077104+09:00",
   "https://newswitch.jp/p/50996": "2026-12-05T06:01:47.559742+09:00",
   "https://newswitch.jp/p/50997": "2026-12-05T06:01:47.559742+09:00",
   "https://newswitch.jp/p/50998": "2026-12-05T06:01:47.559742+09:00",

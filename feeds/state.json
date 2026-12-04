@@ -55,14 +55,14 @@
    "img": "https://bt.imgix.net/magazine/33380/main/1795589080433_5c2cbb85712f9b03ad5d861e0e0ff5c5.jpg?v=8&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
+  "https://bijutsutecho.com/magazine/news/headline/33384": {
+   "desc": "第61回ヴェネチア・ビエンナーレ国際美術展の観客投票による「ヴィジターズ・ライオン賞」が発表され、ニック・ケイヴとインド館が受賞した。国際審査員団の辞任を受けて設けられた同賞をめぐ…",
+   "img": "https://bt.imgix.net/magazine/33384/main/1795655735628_e44de3cb2ee5b26ced6bbea0ea22df64.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
   "https://bijutsutecho.com/magazine/news/headline/33388": {
    "desc": "2028年に開催される第62回ヴェネチア・ビエンナーレ国際美術展の芸術監督に、フール・アル・カシミが就任することが発表された。シャルジャ・ビエンナーレを長年牽引し、国際芸術祭「あい…",
    "img": "https://bt.imgix.net/magazine/33388/main/1795740922697_cd342a7b337987e345b1971888a46623.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/market/33361": {
-   "desc": "かつて世界のアート関係者が集まり、中国のアート市場の急成長を象徴する都市だった上海。しかし、中国経済の減速や国際的なアートイベントの増加を背景に、その存在感は変わりつつある。上海の…",
-   "img": "https://bt.imgix.net/magazine/33361/main/1794978019319_a42963a08ef74cff2bcdf772ace9132e.jpg?v=30&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/market/33367": {
@@ -100,11 +100,6 @@
    "img": "https://bt.imgix.net/magazine/33328/main/1795566126454_814645a1f6eccfbd7b5980fb3115822e.jpg?v=31&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/report/33358": {
-   "desc": "東京・上野の東京都美術館で、開館100周年記念事業の締め括りとなる企画展「東京都美術館開館100周年記念 あなたが世界を読むために」が開幕した。会期は2027年1月11日まで。会場…",
-   "img": "https://bt.imgix.net/magazine/33358/main/1795001214282_42c4b2b3d29673fe3c1c85d30fff253c.jpg?v=30&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/report/33359": {
    "desc": "東京・虎ノ門の菊池寛実記念 智美術館で、植物素材でバスケタリー作品を制作する関島寿子の展覧会「関島寿子 かごについてのかご」が開幕した。会期は2027年3月22日まで。会場の様子を…",
    "img": "https://bt.imgix.net/magazine/33359/main/1794966728580_92930847a1c4fe0ed26062de724e73dc.jpg?v=29&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -118,11 +113,6 @@
   "https://bijutsutecho.com/magazine/news/report/33366": {
    "desc": "広島・宮島の大聖院を舞台とするアートプロジェクト「MAFIN 2026（Miyajima Art Festival in the Narrative 2026）」が11月20日に開…",
    "img": "https://bt.imgix.net/magazine/33366/main/1795078546526_c29693781c2324035ec15b139d9b5035.jpg?v=2&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/report/33368": {
-   "desc": "東京・恵比寿の東京都写真美術館で、「ふたたびくみたてる 日本の新進作家 vol. 23」展が2027年1月17日まで開催されている。会場の様子をレポートする。",
-   "img": "https://bt.imgix.net/magazine/33368/main/1795140552703_2e2eaca20ef99956d537d1926922881a.jpg?v=31&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/report/33370": {
@@ -415,6 +405,11 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
+  "https://monoque.jp/news/128e6c2137d9bb6b1351c86f443754aa83d70015/": {
+   "desc": "（公財）大澤科学技術振興財団は 11 月 6 日、 2026 年度の研究助成費贈呈式を愛知県豊橋市のホテルアソシア豊橋で開いた。 26 年度は研究開発助成が 31 件（助成額 1 億 1900 万円）、国際交流助成が 13 件（同 637 万円）で、計 44 件・総額 1 億 2537 万円を助成した。研究開発助成の 1 件あたり上限額が従来の 300 万円から 400 万円へ引き上げられたこともあり、昨年度（ 9491 万円）を大きく上回る助成規模となった。設立 36 年間の助成累計は 13 億 7867 万 7000 円に達している。",
+   "img": "https://monoque.jp/assets/images/favicon.png",
+   "tries": 0
+  },
   "https://monoque.jp/news/23687f01ae210d3dfc3f98d691496f1de596563c/": {
    "desc": "マックスはこのほど、群馬県玉村町の玉村工場敷地内に、独自技術の研究とオープンイノベーションの中核拠点となる「技術研究センター（仮称）」（＝写真）を新設すると発表した。投資額は 70 億円。鉄骨造の地上 2 階建てで、延べ床面積は 5312.51 ㎡。竣工は 2028 年度の予定で、名称や稼働時期は今後改めて公表する。",
    "img": "https://monoque.jp/assets/images/favicon.png",
@@ -427,11 +422,6 @@
   },
   "https://monoque.jp/news/301b077fa690e32259fee9acf83b915c8c5b7d83/": {
    "desc": "（一社）日本ロボット工業会は 11 月 2 日、小川昌寛前会長（安川電機副社長）の逝去に伴い新会長に小笠原浩氏（安川電機会長兼社長）を選んだ。同日開いた臨時総会後の臨時理事会で決議した。",
-   "img": "https://monoque.jp/assets/images/favicon.png",
-   "tries": 0
-  },
-  "https://monoque.jp/news/456f98b15c7d00042c7cf95e1d2e334f4125ee21/": {
-   "desc": "量産による高い稼働率が求められる一方、多品種な原料や金型の管理など細かな段取りが欠かせないプラスチック成形の現場。数分の設備停止や材料切れが大きなロスに直結するなか、ムラテックフロンティアの成形工場生産管理システム「 MICS7 」は、生産・進捗管理のデジタル化で 30 年以上の歴史を持ち、累計 400 社を超える導入実績を築いてきた。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
@@ -460,11 +450,6 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://monoque.jp/news/7d1918bb0c0b9474851bbed97b24926e11b0ae8a/": {
-   "desc": "ソディックは 11 月 24 日、ミツトヨと協業して MT フェルール専用の画像測定・クラス判定システム「 FPM-300 」（＝写真）を開発したと発表した。 2027 年１月に販売を始める。価格はオープンで、生産目標は年 20 台。 12 月１～５日に幕張メッセで開かれる「 IPF Japan 2026 （第 11 回国際プラスチックフェア）」に出展し、実機を披露する。",
-   "img": "https://monoque.jp/assets/images/favicon.png",
-   "tries": 0
-  },
   "https://monoque.jp/news/7dbdcf43351af0f4ea91b4ba6f2d94eaacaf8c96/": {
    "desc": "造船業が根付く長崎県佐世保市。その一角の広田工業団地に半世紀にわたり拠点を構える富士商工は、板金、溶接、機械加工、塗装、組立だけでなく、機械設計や据付まで一貫対応できる点に強みを持つ。クレーン下高さ11㍍を誇る工場には大型トレーラーが直接乗り入れ、手に載るような部品からプラント設備までを全国や海外へと送り出す。今年3月、レーザー加工機の更新を機に、板金CAD/CAMもキャドマック製に入れ替えた。設備更新の狙いと手応えを取材した。",
    "img": "https://monoque.jp/assets/images/favicon.png",
@@ -482,6 +467,11 @@
   },
   "https://monoque.jp/news/9432233be866c0806a2c96f4a25fe7b688338b7d/": {
    "desc": "ノーリツは 12 月、ヘルスケアおよびホーム IoT プラットフォームの開発・提供するリンクジャパン（東京都港区）と連携し、ノーリツの見守り機能付き給湯機器が使用されている浴室の状況を、リンクジャパンの統合アプリ「 eMamo （イーマモ）」から確認できる連携サービスを 12 月から開始する。サービス付き高齢者向け住宅やシニア向け分譲マンション、介護施設、在宅介護の現場に向けて、浴室の安全を見守る新しい仕組みを提案する。",
+   "img": "https://monoque.jp/assets/images/favicon.png",
+   "tries": 0
+  },
+  "https://monoque.jp/news/953786b0d3842c49bd82ae967d43d6a98beea9fd/": {
+   "desc": "ノーリツとグループ会社のハーマン、積水ハウスの 3 社は、家庭での CO2 排出削減に向け、水素ガスを燃料とする家庭用ビルトイン型コンロを用いた居住環境評価の共同研究を 11 月から開始した。「ビルトインタイプの水素コンロを使った実環境での検証は国内初の取り組み」（同社）という。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
@@ -510,13 +500,13 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://monoque.jp/news/fafd9f1c9bde89eff82a3b2e6d0f55c30f671dc1/": {
-   "desc": "三菱電機は 10 月 22 日、今年 1 月に完全子会社化した米 Nozomi Networks が有するグローバルトップクラスの OT （ Operational Technology ）セキュリティー技術を活用し、産業機器上で OT セキュリティーを実現する新しいソリューションを開発したと発表した。これにより産業機器メーカーのセキュリティー対策を支援するとともに、それらの機器を使用するユーザーの安全で信頼性の高い設備運用に貢献するという。このソリューションは「 Nozomi Arc （ノゾミ・アーク）」の拡張機能として 2027 年度中の提供を始める予定。",
+  "https://monoque.jp/news/e59ab3cf02a9df0ef440b6f251ee6a9f68cd6bc5/": {
+   "desc": "第 39 回東大阪産業展「テクノメッセ東大阪 2026 」が 11 月 4 日と 5 日、大阪市のマイドームおおさかで開催、約 9000 人が来場し賑わった。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://monoque.jp/news/fb9945bf6b2468e60b4df1ec096005839429d4cb/": {
-   "desc": "キヤノンは12月上旬、ArF（フッ化アルゴン）を光源とするドライ半導体露光装置「FPA-6300AS6」を発売する。同社が同装置における新製品を投入するのは24年ぶり。同社はi線、KrFの各半導体露光装置やナノインプリント半導体製造装置を含めた前工程向けの製品を拡充する構えだ。",
+  "https://monoque.jp/news/fafd9f1c9bde89eff82a3b2e6d0f55c30f671dc1/": {
+   "desc": "三菱電機は 10 月 22 日、今年 1 月に完全子会社化した米 Nozomi Networks が有するグローバルトップクラスの OT （ Operational Technology ）セキュリティー技術を活用し、産業機器上で OT セキュリティーを実現する新しいソリューションを開発したと発表した。これにより産業機器メーカーのセキュリティー対策を支援するとともに、それらの機器を使用するユーザーの安全で信頼性の高い設備運用に貢献するという。このソリューションは「 Nozomi Arc （ノゾミ・アーク）」の拡張機能として 2027 年度中の提供を始める予定。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },

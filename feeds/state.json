@@ -10,19 +10,9 @@
    "img": "https://bt.imgix.net/magazine/33363/main/1795580452632_9b882203644d06a98ac66c4218465135.jpg?v=10&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/exhibition/33364": {
-   "desc": "今週閉幕する／開幕した展覧会のなかから、とくに注目したいものをピックアップしてお届け。なお、最新情報は各館公式サイトを参照してほしい。",
-   "img": "https://bt.imgix.net/magazine/33364/main/1795074195108_4f333e0b01da55b0a80184954b99674c.jpg?v=25&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/exhibition/33376": {
    "desc": "東京・恵比寿の東京都写真美術館で、映像文化とアートの現在を横断的に紹介する国際フェスティバル「恵比寿映像祭2027」が開催される。会期は2027年2月5日〜21日。",
    "img": "https://bt.imgix.net/magazine/33376/main/1795503110409_e317d8c2b21e4110c3675c274b905b58.jpg?v=12&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/exhibition/33382": {
-   "desc": "京都・大山崎のアサヒグループ大山崎山荘美術館で、同館の開館30周年を記念した企画展「萩尾望都展 ―欧州への憧憬」が開催される。会期は12月19日〜2027年4月11日。",
-   "img": "https://bt.imgix.net/magazine/33382/main/1795619862926_67cf3f6aae0cd155528a51e3c7c2fc84.jpg?v=10&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/exhibition/33385": {
@@ -33,6 +23,11 @@
   "https://bijutsutecho.com/magazine/news/exhibition/33390": {
    "desc": "神奈川県箱根町のポーラ美術館で、開館25周年記念企画展の第2弾「リフレクション―アートは世界を映しだす：印象派から現代美術」が開催される。会期は2027年4月27日〜11月25日。",
    "img": "https://bt.imgix.net/magazine/33390/main/1795747352086_55c06f9550675ff445941ada43cfa951.jpg?v=11&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/exhibition/33391": {
+   "desc": "神奈川県箱根町のポーラ美術館で、開館25周年記念企画展の第3弾「オリヴァー・ビア：The Cave」が開催される。会期は2027年12月11日〜2028年5月（予定）。",
+   "img": "https://bt.imgix.net/magazine/33391/main/1795749713333_91d8743897e0237c007a015efd9e26b7.jpg?v=12&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/headline/33373": {

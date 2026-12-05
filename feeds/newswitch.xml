@@ -5,7 +5,17 @@
 <link>https://newswitch.jp/articles/latest</link>
 <description>ニュースイッチの新着記事一覧（非公式RSS、日付は初回検出時刻で代用）</description>
 <language>ja</language>
-<lastBuildDate>Sat, 05 Dec 2026 13:20:48 +0900</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 15:11:11 +0900</lastBuildDate>
+<item>
+<title>建設現場のロボット活用広げる…大成建設、専用マップを自動生成</title>
+<link>https://newswitch.jp/p/50995</link>
+<guid isPermaLink="true">https://newswitch.jp/p/50995</guid>
+<pubDate>Sat, 05 Dec 2026 15:11:10 +0900</pubDate>
+<category>建設現場</category>
+<description>&lt;img src="https://images.newswitch.jp/images/cf4acd08-a995-46df-a5de-72ff7c48f347.jpg" alt=""&gt;&lt;p&gt;生産年齢人口の減少に対応し、建設業界では大手企業が中心となって人手に頼っていた作業のロボット化に力を注いでいる。建設資材の運搬・仕分けや清掃・片付けは、現場におけるロボット活用の代表例だ。一方で、現場...&lt;/p&gt;&lt;p&gt;建設現場&lt;/p&gt;</description>
+<media:content url="https://images.newswitch.jp/images/cf4acd08-a995-46df-a5de-72ff7c48f347.jpg" medium="image"/>
+<media:thumbnail url="https://images.newswitch.jp/images/cf4acd08-a995-46df-a5de-72ff7c48f347.jpg"/>
+</item>
 <item>
 <title>半導体・車産業集積の岩手・奥州、新工業団地30年度に分譲</title>
 <link>https://newswitch.jp/p/50994</link>
@@ -294,16 +304,6 @@
 <description>&lt;img src="https://images.newswitch.jp/images/ba2097ea-466c-4a49-80ff-acff452132aa.jpg" alt=""&gt;&lt;p&gt;東レエンジニアリング先端半導体ＭＩテクノロジー（ＴＡＳＭＩＴ、横浜市港北区、小川正弘社長）は、近赤外線では業界最速の検査速度を実現したウエハー検査装置「インスペクトラＩＲ―Ｘ」を１２月に発売する。量産...&lt;/p&gt;&lt;p&gt;半導体装置&lt;/p&gt;</description>
 <media:content url="https://images.newswitch.jp/images/ba2097ea-466c-4a49-80ff-acff452132aa.jpg" medium="image"/>
 <media:thumbnail url="https://images.newswitch.jp/images/ba2097ea-466c-4a49-80ff-acff452132aa.jpg"/>
-</item>
-<item>
-<title>住友化学、既存の半導体材料の売上高3倍に…「AI半導体の伸びが想定よりも加速している」</title>
-<link>https://newswitch.jp/p/50968</link>
-<guid isPermaLink="true">https://newswitch.jp/p/50968</guid>
-<pubDate>Wed, 02 Dec 2026 14:21:11 +0900</pubDate>
-<category>半導体</category>
-<description>&lt;img src="https://images.newswitch.jp/images/a704d678-bf63-49b9-b704-ec3dfca21123.jpg" alt=""&gt;&lt;p&gt;住友化学は３０日、フォトレジストや高純度ケミカルといった既存の半導体材料の売上高を、２０３０年代前半に現状比約３倍となる３０００億円以上に引き上げる方針を示した。先行投資した能力増強が大きく寄与するほ...&lt;/p&gt;&lt;p&gt;半導体&lt;/p&gt;</description>
-<media:content url="https://images.newswitch.jp/images/a704d678-bf63-49b9-b704-ec3dfca21123.jpg" medium="image"/>
-<media:thumbnail url="https://images.newswitch.jp/images/a704d678-bf63-49b9-b704-ec3dfca21123.jpg"/>
 </item>
 </channel>
 </rss>

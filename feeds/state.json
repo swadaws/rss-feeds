@@ -500,11 +500,6 @@
    "img": "https://images.newswitch.jp/images/b83b40f5-a7d8-48d2-85b4-c5f24c54c8fe.jpg",
    "tries": 0
   },
-  "https://newswitch.jp/p/50952": {
-   "desc": "光岡自動車（富山市、大野貢社長）は、新型のカスタムカー「ＬＡ１＝写真」を発売した。２０２８年までに計２００台の生産・出荷を計画するが、部品などの調達状況に応じて調整する。職人の手作業で生産するバンパー...",
-   "img": "https://images.newswitch.jp/images/3e7da760-feb1-4b90-9f2f-3da8f781a951.jpg",
-   "tries": 0
-  },
   "https://newswitch.jp/p/50953": {
    "desc": "ＪＲ東日本は品川駅にフィルム型ペロブスカイト太陽電池（写真）を導入し、２０２７年度上期に使用開始を目指す。鉄道施設での発電性能や施工性、設置環境への適用性などを検証し、将来的に駅ホーム屋根などへの鉄道...",
    "img": "https://images.newswitch.jp/images/f6e731db-4b6e-478c-8064-0e1cac02320b.jpg",
@@ -710,6 +705,11 @@
    "img": "https://images.newswitch.jp/images/fd4aca8e-4ad4-457e-aa3e-4669b0d11950.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/50995": {
+   "desc": "生産年齢人口の減少に対応し、建設業界では大手企業が中心となって人手に頼っていた作業のロボット化に力を注いでいる。建設資材の運搬・仕分けや清掃・片付けは、現場におけるロボット活用の代表例だ。一方で、現場...",
+   "img": "https://images.newswitch.jp/images/cf4acd08-a995-46df-a5de-72ff7c48f347.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/50996": {
    "desc": "アエラホームは１９６３年４月に個人創業、８４年１２月に法人改組された。大手ハウスビルダーのフランチャイズ（ＦＣ）店からスタートし、販売戸数は８９年から１５年連続で全国１位を記録。その後独立し、オリジナ...",
    "img": "https://images.newswitch.jp/images/e300d41e-5c3e-4ef3-9384-1a844e5ea442.jpg",
@@ -752,7 +752,6 @@
  "newswitch": {
   "https://newswitch.jp/p/50774": "2026-12-01T01:18:16.127914+09:00",
   "https://newswitch.jp/p/50950": "2026-12-01T07:13:52.743169+09:00",
-  "https://newswitch.jp/p/50952": "2026-12-01T07:13:52.743169+09:00",
   "https://newswitch.jp/p/50953": "2026-12-01T07:13:52.743169+09:00",
   "https://newswitch.jp/p/50954": "2026-12-01T07:13:52.743169+09:00",
   "https://newswitch.jp/p/50955": "2026-12-01T07:13:52.743169+09:00",
@@ -794,6 +793,7 @@
   "https://newswitch.jp/p/50992": "2026-12-04T06:14:51.965354+09:00",
   "https://newswitch.jp/p/50993": "2026-12-04T12:46:22.495976+09:00",
   "https://newswitch.jp/p/50994": "2026-12-05T07:02:14.077104+09:00",
+  "https://newswitch.jp/p/50995": "2026-12-05T15:11:10.536955+09:00",
   "https://newswitch.jp/p/50996": "2026-12-05T06:01:47.559742+09:00",
   "https://newswitch.jp/p/50997": "2026-12-05T06:01:47.559742+09:00",
   "https://newswitch.jp/p/50998": "2026-12-05T06:01:47.559742+09:00",

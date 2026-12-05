@@ -70,14 +70,14 @@
    "img": "https://bt.imgix.net/magazine/33293/main/1795692317425_f8fce16dbb1aba0ee274a1fe911575d3.jpg?v=38&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
+  "https://bijutsutecho.com/magazine/news/report/33328": {
+   "desc": "宮城県仙台市のせんだいメディアテークで、津野青嵐と二藤建人の展覧会「ボディ、大丈夫です Body, I’m Fine」が開催されている。会期は1月11日まで。会場の様子をレポートす…",
+   "img": "https://bt.imgix.net/magazine/33328/main/1795566126454_814645a1f6eccfbd7b5980fb3115822e.jpg?v=31&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
   "https://bijutsutecho.com/magazine/news/report/33365": {
    "desc": "東京・高輪ゲートウェイのMoN Takanawa: The Museum of Narratives（Box1500）で、「Feel the Sound」展が開幕した。会期は202…",
    "img": "https://bt.imgix.net/magazine/33365/main/1795095608372_a63c33f5860ae7a16763cd18e47aa1a5.jpg?v=32&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/report/33366": {
-   "desc": "広島・宮島の大聖院を舞台とするアートプロジェクト「MAFIN 2026（Miyajima Art Festival in the Narrative 2026）」が11月20日に開…",
-   "img": "https://bt.imgix.net/magazine/33366/main/1795078546526_c29693781c2324035ec15b139d9b5035.jpg?v=2&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/report/33368": {
@@ -103,11 +103,6 @@
   "https://bijutsutecho.com/magazine/news/report/33374": {
    "desc": "近代日本画の巨匠・川端龍子と現代アーティスト・近藤亜樹の作品をともに紹介する「近藤亜樹 吾は、わたしは、」が、東京・大田区の龍子記念館で開幕した。高橋龍太郎コレクションからの出品作…",
    "img": "https://bt.imgix.net/magazine/33374/main/1795483438151_589860e1cbece6903b92058cc51a7b67.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/report/33379": {
-   "desc": "インドネシア・ジャカルタにあるインドネシア国立美術館で、2026年8月に逝去したインドネシア出身のアーティスト・ナジルンの回顧展「Nasirun（1965–2026）: Sitti…",
-   "img": "https://bt.imgix.net/magazine/33379/main/1795582517750_8de26900328b7b7aef216dd336e2040b.jpg?v=23&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://fashionpost.jp/news/404863": {
@@ -490,26 +485,6 @@
    "img": "https://images.newswitch.jp/images/75d16a2d-45b4-4639-8707-fc3fff4532c8.jpg",
    "tries": 0
   },
-  "https://newswitch.jp/p/50950": {
-   "desc": "乗用車メーカー８社がまとめた１０月の生産実績によると、８社合計の世界生産は前年同月比５・２％減の２１１万１３５４台となり、３カ月連続で前年同月を下回った。世界生産で前年同月を上回ったのは、インドで生産...",
-   "img": "https://images.newswitch.jp/images/b83b40f5-a7d8-48d2-85b4-c5f24c54c8fe.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/50953": {
-   "desc": "ＪＲ東日本は品川駅にフィルム型ペロブスカイト太陽電池（写真）を導入し、２０２７年度上期に使用開始を目指す。鉄道施設での発電性能や施工性、設置環境への適用性などを検証し、将来的に駅ホーム屋根などへの鉄道...",
-   "img": "https://images.newswitch.jp/images/f6e731db-4b6e-478c-8064-0e1cac02320b.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/50954": {
-   "desc": "【第一製品開発本部 第一製品開発部部長 一野健人氏】 開発チームの思いやこだわりを詰めた。大切な人たちとの遠出を楽しめる「プレミアムグランドツーリング」をテーマに、最高のミニバン...",
-   "img": "https://images.newswitch.jp/images/d533372e-39f7-4c4f-8736-2d441f1d582e.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/50955": {
-   "desc": "白州の愛鳥活動50年 自然を回復軌道に転じさせる「ネイチャーポジティブ（ＮＰ）」を目指す世界目標ができて４年。産業界で生物多様性が事業の基盤であるという認識が広がった。また、生態系の劣化が災害の一因にな...",
-   "img": "https://images.newswitch.jp/images/0b465349-898d-4333-8127-30cdb8ae0eb1.jpg",
-   "tries": 0
-  },
   "https://newswitch.jp/p/50956": {
    "desc": "中性原子方式の量子コンピューターが世界で注目をされている。量子計算機は現在の計算機の性能を超え、新薬や革新素材の開発に貢献するとされるが、実用化にはハードルがある。中性原子方式は実用化に必須の大規模化...",
    "img": "https://images.newswitch.jp/images/9bd3188e-aa45-47d5-9528-f1cafedcd21c.jpg",
@@ -533,11 +508,6 @@
   "https://newswitch.jp/p/50960": {
    "desc": "全国の高校生・高等専門学校生がビジネスプランを競う、日本政策金融公庫主催の第14回「高校生ビジネスプラン・グランプリ」で、広尾学園高校のプランがファイナリストに選ばれた。 今回、応募プラン5428件の中...",
    "img": "https://images.newswitch.jp/images/193ed9d8-753b-4679-bfba-91c5da64c21d.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/50961": {
-   "desc": "営業網生かし健康啓発 保育士不足への対応から地域住民の健康増進、先端医療技術の事業化まで－。日本生命保険は「安心の多面体」の実現に向け、保険以外の領域で取り組みを加速する。共通するのは自治体や企業、...",
-   "img": "https://images.newswitch.jp/images/1e10b8f9-b7b9-4bd9-befc-98e1cc410513.jpg",
    "tries": 0
   },
   "https://newswitch.jp/p/50962": {
@@ -725,9 +695,34 @@
    "img": "https://images.newswitch.jp/images/89ca337f-0875-40b3-a7c4-f3ec9119b469.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/51000": {
+   "desc": "AI画像解析で点検支援も視野 ＪＲ東日本は新幹線車両ベースなどでの設備検査・点検のリモート化を始めた。２０２６年度から車両ベースや変電所にドローンドックを設け、ドローンを日中帯に遠隔操作で自動飛行させ、...",
+   "img": "https://images.newswitch.jp/images/8476a250-7c5b-44d5-9ae7-6f46ce0d5633.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51002": {
+   "desc": "日本建設機械工業会（建機工）が３０日発表した１０月の建設機械出荷金額統計によると、オセアニア向けの輸出金額が前年同月比９４・５％増の１８２億円で７カ月連続の増加となった。鉱山機械だけでなく一般建機も好...",
+   "img": "https://images.newswitch.jp/images/d32bb683-0cfe-4f83-86e3-121a091bcdac.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51003": {
+   "desc": "ＡＤＥＫＡは３次元（３Ｄ）半導体向け材料と関連製品の国内生産について、半導体材料メーカーの米インテグリスと協業することで合意した。ＡＤＥＫＡの鹿島化学品工場（茨城県神栖市）に製造設備を建設中で、２０２...",
+   "img": "https://images.newswitch.jp/images/0b060388-03ae-46b0-8472-11fadd5f0d98.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/51004": {
    "desc": "ＪｅｔＢ（東京都新宿区、竹内勇人代表取締役）は、自社が展開するアバター型ＡＩ（人工知能）面接サービス「Ｏｕｒ ＡＩ面接」について、ＨＲクラウド（同千代田区）の採用ＡＩエージェント「採用一括かんりくん」...",
    "img": "https://images.newswitch.jp/images/f30960fe-31d8-4aa2-8d02-6e3061ee30a2.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51005": {
+   "desc": "ローコストの新築注文住宅「７５８（なごや）ホーム」を展開するグッドホーム（愛知県みよし市、西俣友雄代表取締役）によると、子どもの独立をきっかけに現在の住まいを見直したいという５０－６０代夫婦からの相談...",
+   "img": "https://images.newswitch.jp/images/77434ebf-7d89-4053-bb4b-3592b7fa9429.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51006": {
+   "desc": "ベトナム電気自動車（ＥＶ）メーカーのビンファストは、日産自動車と独メルセデス・ベンツが折半出資していたメキシコ・アグアスカリエンテス州の合弁工場「ＣＯＭＰＡＳ（コンパス）」の全株式を取得すると発表した...",
+   "img": "https://images.newswitch.jp/images/f8644f4a-0449-4d0c-a0ef-fcf3cf7652ed.jpg",
    "tries": 0
   },
   "https://newswitch.jp/p/51007": {
@@ -746,16 +741,11 @@
  "monoque": {},
  "newswitch": {
   "https://newswitch.jp/p/50774": "2026-12-01T01:18:16.127914+09:00",
-  "https://newswitch.jp/p/50950": "2026-12-01T07:13:52.743169+09:00",
-  "https://newswitch.jp/p/50953": "2026-12-01T07:13:52.743169+09:00",
-  "https://newswitch.jp/p/50954": "2026-12-01T07:13:52.743169+09:00",
-  "https://newswitch.jp/p/50955": "2026-12-01T07:13:52.743169+09:00",
   "https://newswitch.jp/p/50956": "2026-12-01T07:13:52.743169+09:00",
   "https://newswitch.jp/p/50957": "2026-12-01T13:16:11.786384+09:00",
   "https://newswitch.jp/p/50958": "2026-12-01T18:56:28.513595+09:00",
   "https://newswitch.jp/p/50959": "2026-12-01T18:56:28.513595+09:00",
   "https://newswitch.jp/p/50960": "2026-12-02T07:09:25.679330+09:00",
-  "https://newswitch.jp/p/50961": "2026-12-01T11:02:21.976208+09:00",
   "https://newswitch.jp/p/50962": "2026-12-02T07:09:25.679330+09:00",
   "https://newswitch.jp/p/50963": "2026-12-02T07:09:25.679330+09:00",
   "https://newswitch.jp/p/50964": "2026-12-02T07:09:25.679330+09:00",
@@ -793,7 +783,12 @@
   "https://newswitch.jp/p/50997": "2026-12-05T06:01:47.559742+09:00",
   "https://newswitch.jp/p/50998": "2026-12-05T06:01:47.559742+09:00",
   "https://newswitch.jp/p/50999": "2026-12-05T06:01:47.559742+09:00",
+  "https://newswitch.jp/p/51000": "2026-12-06T06:57:50.615419+09:00",
+  "https://newswitch.jp/p/51002": "2026-12-06T06:57:50.615419+09:00",
+  "https://newswitch.jp/p/51003": "2026-12-06T06:57:50.615419+09:00",
   "https://newswitch.jp/p/51004": "2026-12-04T06:14:51.965354+09:00",
+  "https://newswitch.jp/p/51005": "2026-12-06T06:57:50.615419+09:00",
+  "https://newswitch.jp/p/51006": "2026-12-06T06:57:50.615419+09:00",
   "https://newswitch.jp/p/51007": "2026-12-04T06:14:51.965354+09:00",
   "https://newswitch.jp/p/51008": "2026-12-04T06:14:51.965354+09:00"
  },

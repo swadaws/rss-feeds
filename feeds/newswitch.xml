@@ -5,7 +5,17 @@
 <link>https://newswitch.jp/articles/latest</link>
 <description>ニュースイッチの新着記事一覧（非公式RSS、日付は初回検出時刻で代用）</description>
 <language>ja</language>
-<lastBuildDate>Sun, 06 Dec 2026 13:10:41 +0900</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 14:17:18 +0900</lastBuildDate>
+<item>
+<title>半導体薄膜の成長可視化、QST・関西光量子科学研究所が業界での存在感を高めている</title>
+<link>https://newswitch.jp/p/51001</link>
+<guid isPermaLink="true">https://newswitch.jp/p/51001</guid>
+<pubDate>Sun, 06 Dec 2026 14:17:17 +0900</pubDate>
+<category>半導体</category>
+<description>&lt;img src="https://images.newswitch.jp/images/e84b85a2-063e-45a3-85b2-171eb429275e.jpg" alt=""&gt;&lt;p&gt;半導体薄膜の成長可視化 放射光で非破壊3D計測 量子科学技術研究開発機構（ＱＳＴ）の関西光量子科学研究所（関西研）が、先端計測の立場から半導体業界での存在感を高めている。大型放射光施設「ＳＰｒｉｎｇ－...&lt;/p&gt;&lt;p&gt;半導体&lt;/p&gt;</description>
+<media:content url="https://images.newswitch.jp/images/e84b85a2-063e-45a3-85b2-171eb429275e.jpg" medium="image"/>
+<media:thumbnail url="https://images.newswitch.jp/images/e84b85a2-063e-45a3-85b2-171eb429275e.jpg"/>
+</item>
 <item>
 <title>新幹線車両設備検査をリモート化…JR東日本、ドローンで生産性を高める</title>
 <link>https://newswitch.jp/p/51000</link>
@@ -294,16 +304,6 @@
 <description>&lt;img src="https://images.newswitch.jp/images/8e2cce20-3e17-4d28-9c41-1509584b4241.jpg" alt=""&gt;&lt;p&gt;ＮＧＫ（旧日本ガイシ）は１日、総額約２０６５億円を投じて半導体製造装置用製品の生産能力を大幅増強すると発表した。日本では成膜やエッチング時にウエハーを保持する「サセプター」、米国とマレーシアでは密閉容...&lt;/p&gt;&lt;p&gt;半導体製造装置&lt;/p&gt;</description>
 <media:content url="https://images.newswitch.jp/images/8e2cce20-3e17-4d28-9c41-1509584b4241.jpg" medium="image"/>
 <media:thumbnail url="https://images.newswitch.jp/images/8e2cce20-3e17-4d28-9c41-1509584b4241.jpg"/>
-</item>
-<item>
-<title>インド現法、成長市場に挑む【挑戦する企業・日本生命保険】</title>
-<link>https://newswitch.jp/p/50983</link>
-<guid isPermaLink="true">https://newswitch.jp/p/50983</guid>
-<pubDate>Thu, 03 Dec 2026 06:19:28 +0900</pubDate>
-<category>日本生命保険</category>
-<description>&lt;img src="https://images.newswitch.jp/images/72c93f27-48f2-45b4-9403-e14124494210.jpg" alt=""&gt;&lt;p&gt;人口増加と経済成長が続くインドで、日本生命保険が事業基盤の強化に乗り出している。長期的な成長を見据えて、生命保険と資産運用の両事業を育ててきた。近年は現地での経営管理体制を強化するとともに、販売経路の...&lt;/p&gt;&lt;p&gt;日本生命保険&lt;/p&gt;</description>
-<media:content url="https://images.newswitch.jp/images/72c93f27-48f2-45b4-9403-e14124494210.jpg" medium="image"/>
-<media:thumbnail url="https://images.newswitch.jp/images/72c93f27-48f2-45b4-9403-e14124494210.jpg"/>
 </item>
 </channel>
 </rss>

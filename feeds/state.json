@@ -485,11 +485,6 @@
    "img": "https://images.newswitch.jp/images/75d16a2d-45b4-4639-8707-fc3fff4532c8.jpg",
    "tries": 0
   },
-  "https://newswitch.jp/p/50956": {
-   "desc": "中性原子方式の量子コンピューターが世界で注目をされている。量子計算機は現在の計算機の性能を超え、新薬や革新素材の開発に貢献するとされるが、実用化にはハードルがある。中性原子方式は実用化に必須の大規模化...",
-   "img": "https://images.newswitch.jp/images/9bd3188e-aa45-47d5-9528-f1cafedcd21c.jpg",
-   "tries": 0
-  },
   "https://newswitch.jp/p/50957": {
    "desc": "複数台連携や色調整自動化 カメラ各社が複数のカメラを扱う映像制作の現場に向け、撮影や編集の手間を減らすソフトウエアの開発を強化している。番組の進行に合わせて複数台を連動させ、撮影者が少人数でも場面ごと...",
    "img": "https://images.newswitch.jp/images/aca037d2-f52c-465d-bccf-9e6da0f610da.jpg",
@@ -700,6 +695,11 @@
    "img": "https://images.newswitch.jp/images/8476a250-7c5b-44d5-9ae7-6f46ce0d5633.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/51001": {
+   "desc": "半導体薄膜の成長可視化 放射光で非破壊3D計測 量子科学技術研究開発機構（ＱＳＴ）の関西光量子科学研究所（関西研）が、先端計測の立場から半導体業界での存在感を高めている。大型放射光施設「ＳＰｒｉｎｇ－...",
+   "img": "https://images.newswitch.jp/images/e84b85a2-063e-45a3-85b2-171eb429275e.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/51002": {
    "desc": "日本建設機械工業会（建機工）が３０日発表した１０月の建設機械出荷金額統計によると、オセアニア向けの輸出金額が前年同月比９４・５％増の１８２億円で７カ月連続の増加となった。鉱山機械だけでなく一般建機も好...",
    "img": "https://images.newswitch.jp/images/d32bb683-0cfe-4f83-86e3-121a091bcdac.jpg",
@@ -741,7 +741,6 @@
  "monoque": {},
  "newswitch": {
   "https://newswitch.jp/p/50774": "2026-12-01T01:18:16.127914+09:00",
-  "https://newswitch.jp/p/50956": "2026-12-01T07:13:52.743169+09:00",
   "https://newswitch.jp/p/50957": "2026-12-01T13:16:11.786384+09:00",
   "https://newswitch.jp/p/50958": "2026-12-01T18:56:28.513595+09:00",
   "https://newswitch.jp/p/50959": "2026-12-01T18:56:28.513595+09:00",
@@ -784,6 +783,7 @@
   "https://newswitch.jp/p/50998": "2026-12-05T06:01:47.559742+09:00",
   "https://newswitch.jp/p/50999": "2026-12-05T06:01:47.559742+09:00",
   "https://newswitch.jp/p/51000": "2026-12-06T06:57:50.615419+09:00",
+  "https://newswitch.jp/p/51001": "2026-12-06T14:17:17.553393+09:00",
   "https://newswitch.jp/p/51002": "2026-12-06T06:57:50.615419+09:00",
   "https://newswitch.jp/p/51003": "2026-12-06T06:57:50.615419+09:00",
   "https://newswitch.jp/p/51004": "2026-12-04T06:14:51.965354+09:00",

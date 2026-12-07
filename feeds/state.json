@@ -65,14 +65,14 @@
    "img": "https://bt.imgix.net/magazine/33357/main/1794901322596_fc862829c134e59a7648fcc2fb235b0e.jpg?v=14&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
+  "https://bijutsutecho.com/magazine/news/report/33293": {
+   "desc": "台湾・台中にある国立台湾美術館（NTMoFA）で、第10回アジア・アート・ビエンナーレが開催されている。会期は2027年2月28日まで。",
+   "img": "https://bt.imgix.net/magazine/33293/main/1795692317425_f8fce16dbb1aba0ee274a1fe911575d3.jpg?v=38&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
   "https://bijutsutecho.com/magazine/news/report/33328": {
    "desc": "宮城県仙台市のせんだいメディアテークで、津野青嵐と二藤建人の展覧会「ボディ、大丈夫です Body, I’m Fine」が開催されている。会期は1月11日まで。会場の様子をレポートす…",
    "img": "https://bt.imgix.net/magazine/33328/main/1795566126454_814645a1f6eccfbd7b5980fb3115822e.jpg?v=31&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/report/33365": {
-   "desc": "東京・高輪ゲートウェイのMoN Takanawa: The Museum of Narratives（Box1500）で、「Feel the Sound」展が開幕した。会期は202…",
-   "img": "https://bt.imgix.net/magazine/33365/main/1795095608372_a63c33f5860ae7a16763cd18e47aa1a5.jpg?v=32&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/report/33368": {
@@ -83,11 +83,6 @@
   "https://bijutsutecho.com/magazine/news/report/33370": {
    "desc": "ニューヨークのニュー・ミュージアムで、アーサー・ジャファの過去最大規模となる個展「私はトニーだ（I Am Tony）」が開催されている。会期は2027年1月4日まで。約40年にわた…",
    "img": "https://bt.imgix.net/magazine/33370/main/1795335584299_f711f33406ca4f17c6cc9e7126472d25.jpg?v=10&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/report/33372": {
-   "desc": "現代アートチーム・目［mé］によるプロジェクト《まさゆめ》が、東京・奥多摩町に登場した。2021年の代々木公園でのお披露目から、じつに5年ぶりの再展示となる。",
-   "img": "https://bt.imgix.net/magazine/33372/main/1795247580425_b294b793c412faf0148f344a0611e513.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/report/33374": {
@@ -490,11 +485,6 @@
    "img": "https://images.newswitch.jp/images/1537dd9b-1690-4ac2-8a57-6a192d09ae42.jpg",
    "tries": 0
   },
-  "https://newswitch.jp/p/50967": {
-   "desc": "中国パワー半導体大手ヤンヂョウ・ヤンジエ・エレクトロニック・テクノロジーは、放熱効率を高めたパワー金属酸化膜半導体電界効果トランジスタ（ＭＯＳＦＥＴ）向けパッケージ「ＴＯＬＴ（トルト）」採用製品の量産...",
-   "img": "https://images.newswitch.jp/images/94669786-e0f6-43cf-a71e-482db18c8317.jpg",
-   "tries": 0
-  },
   "https://newswitch.jp/p/50968": {
    "desc": "住友化学は３０日、フォトレジストや高純度ケミカルといった既存の半導体材料の売上高を、２０３０年代前半に現状比約３倍となる３０００億円以上に引き上げる方針を示した。先行投資した能力増強が大きく寄与するほ...",
    "img": "https://images.newswitch.jp/images/a704d678-bf63-49b9-b704-ec3dfca21123.jpg",
@@ -503,11 +493,6 @@
   "https://newswitch.jp/p/50969": {
    "desc": "清水建設は京都大学発のスタートアップのＸＮＯＶＡ（京都市上京区）の協力を得て、建設現場の巡回業務を支援・代替する４足歩行の自律型巡回ロボット「Ｒｏｂｏ Ｂｕｄｄｙ Ｃｒｅｗ＝写真」を開発した。現場技術...",
    "img": "https://images.newswitch.jp/images/b33f1dda-96f6-4343-b2a7-299671e4251a.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/50970": {
-   "desc": "近鉄不動産（大阪市天王寺区）と大林新星和不動産（東京都港区）は、２０２８年夏に奈良市に住商複合大規模開発街区「学園前ヒルズ＝イメージ」を街開きする。面積約５万５００平方メートルの区域に約４００億円を投...",
-   "img": "https://images.newswitch.jp/images/2dab321a-f98d-4dc8-8fdd-06c01b3d496b.jpg",
    "tries": 0
   },
   "https://newswitch.jp/p/50971": {
@@ -700,6 +685,11 @@
    "img": "https://images.newswitch.jp/images/00f07e85-deb2-4d44-9818-cb18be5c559c.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/51010": {
+   "desc": "日東電工は３日、半導体チップ搭載用の薄型基板の事業化に向けて４２０億円投資すると発表した。薄型基板の量産に向けて、シャープから取得公表済みの津市の工場を活用。２０２７年度下期から順次稼働させ、２９年度...",
+   "img": "https://images.newswitch.jp/images/68be2df3-5075-4561-9d1c-a7c44ca3d4e1.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/51011": {
    "desc": "自動車雑誌の編集者らで構成する日本カー・オブ・ザ・イヤー実行委員会は３日、２０２５年１１月―２６年１０月に国内で発表または発売された乗用車のうち最も優れた車に日産自動車の大型ミニバン「エルグランド」を...",
    "img": "https://images.newswitch.jp/images/a49e11b0-e3a3-46e4-8b2f-ff720c981ebe.jpg",
@@ -725,6 +715,11 @@
    "img": "https://images.newswitch.jp/images/6c420d6b-b0a5-4257-bcb1-ef095f592167.png",
    "tries": 0
   },
+  "https://newswitch.jp/p/51016": {
+   "desc": "避難所兼ね遊休地活用 大東建託は移設可能なトレーラーハウスを活用した「トレーラーホテル事業」に乗り出した。建築確認が不要な車両を使うことで、通常の建築が難しい変形地や遊休地などを利用。観光需要の創出と...",
+   "img": "https://images.newswitch.jp/images/c59f51db-3679-4028-b299-67d67296d001.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/51017": {
    "desc": "トヨタ自動車は３日、同社本社（愛知県豊田市）で足元の競争環境や課題を労使で共有する協議会を開いた。例年、春季労使交渉（春闘）に向けた労使の話し合いは年明けに始まるが、約２カ月早く協議の場を設けた。中国...",
    "img": "https://images.newswitch.jp/images/a72077d7-1d96-43f3-bf47-5745e29318ed.jpg",
@@ -738,10 +733,8 @@
   "https://newswitch.jp/p/50774": "2026-12-01T01:18:16.127914+09:00",
   "https://newswitch.jp/p/50962": "2026-12-02T07:09:25.679330+09:00",
   "https://newswitch.jp/p/50963": "2026-12-02T07:09:25.679330+09:00",
-  "https://newswitch.jp/p/50967": "2026-12-02T07:09:25.679330+09:00",
   "https://newswitch.jp/p/50968": "2026-12-02T14:21:11.025357+09:00",
   "https://newswitch.jp/p/50969": "2026-12-02T14:21:11.025357+09:00",
-  "https://newswitch.jp/p/50970": "2026-12-02T07:09:25.679330+09:00",
   "https://newswitch.jp/p/50971": "2026-12-02T17:41:12.514214+09:00",
   "https://newswitch.jp/p/50972": "2026-12-02T08:55:39.415246+09:00",
   "https://newswitch.jp/p/50973": "2026-12-03T06:19:28.554426+09:00",
@@ -780,11 +773,13 @@
   "https://newswitch.jp/p/51007": "2026-12-04T06:14:51.965354+09:00",
   "https://newswitch.jp/p/51008": "2026-12-04T06:14:51.965354+09:00",
   "https://newswitch.jp/p/51009": "2026-12-07T06:59:15.398514+09:00",
+  "https://newswitch.jp/p/51010": "2026-12-07T12:13:42.087672+09:00",
   "https://newswitch.jp/p/51011": "2026-12-07T06:00:28.515294+09:00",
   "https://newswitch.jp/p/51012": "2026-12-07T06:59:15.398514+09:00",
   "https://newswitch.jp/p/51013": "2026-12-07T06:59:15.398514+09:00",
   "https://newswitch.jp/p/51014": "2026-12-07T06:00:28.515294+09:00",
   "https://newswitch.jp/p/51015": "2026-12-07T06:00:28.515294+09:00",
+  "https://newswitch.jp/p/51016": "2026-12-07T12:13:42.087672+09:00",
   "https://newswitch.jp/p/51017": "2026-12-07T06:00:28.515294+09:00"
  },
  "uomo": {}

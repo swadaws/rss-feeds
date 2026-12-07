@@ -65,11 +65,6 @@
    "img": "https://bt.imgix.net/magazine/33357/main/1794901322596_fc862829c134e59a7648fcc2fb235b0e.jpg?v=14&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/report/33293": {
-   "desc": "台湾・台中にある国立台湾美術館（NTMoFA）で、第10回アジア・アート・ビエンナーレが開催されている。会期は2027年2月28日まで。",
-   "img": "https://bt.imgix.net/magazine/33293/main/1795692317425_f8fce16dbb1aba0ee274a1fe911575d3.jpg?v=38&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/report/33328": {
    "desc": "宮城県仙台市のせんだいメディアテークで、津野青嵐と二藤建人の展覧会「ボディ、大丈夫です Body, I’m Fine」が開催されている。会期は1月11日まで。会場の様子をレポートす…",
    "img": "https://bt.imgix.net/magazine/33328/main/1795566126454_814645a1f6eccfbd7b5980fb3115822e.jpg?v=31&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -90,11 +85,6 @@
    "img": "https://bt.imgix.net/magazine/33370/main/1795335584299_f711f33406ca4f17c6cc9e7126472d25.jpg?v=10&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/report/33371": {
-   "desc": "ノルウェーを代表する画家のひとり、ニコライ・アストルップ（1880〜1928）の日本初となる大規模回顧展「ニコライ・アストルップ 創造する庭」が、東京・丸の内の東京ステーションギャ…",
-   "img": "https://bt.imgix.net/magazine/33371/main/1795156331111_cf09343eeb448a983762ddaaf67d22c9.jpg?v=2&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/report/33372": {
    "desc": "現代アートチーム・目［mé］によるプロジェクト《まさゆめ》が、東京・奥多摩町に登場した。2021年の代々木公園でのお披露目から、じつに5年ぶりの再展示となる。",
    "img": "https://bt.imgix.net/magazine/33372/main/1795247580425_b294b793c412faf0148f344a0611e513.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -103,6 +93,11 @@
   "https://bijutsutecho.com/magazine/news/report/33374": {
    "desc": "近代日本画の巨匠・川端龍子と現代アーティスト・近藤亜樹の作品をともに紹介する「近藤亜樹 吾は、わたしは、」が、東京・大田区の龍子記念館で開幕した。高橋龍太郎コレクションからの出品作…",
    "img": "https://bt.imgix.net/magazine/33374/main/1795483438151_589860e1cbece6903b92058cc51a7b67.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/report/33379": {
+   "desc": "インドネシア・ジャカルタにあるインドネシア国立美術館で、2026年8月に逝去したインドネシア出身のアーティスト・ナジルンの回顧展「Nasirun（1965–2026）: Sitti…",
+   "img": "https://bt.imgix.net/magazine/33379/main/1795582517750_8de26900328b7b7aef216dd336e2040b.jpg?v=23&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://fashionpost.jp/news/404863": {
@@ -360,11 +355,6 @@
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/03152507/Cruise_Holiday27_DPS10.jpg",
    "tries": 0
   },
-  "https://monoque.jp/news/0dfaca510ac92daf08086fa704421a4ab5ce11e8/": {
-   "desc": "プレスはじめ各種鍛造機械の共通点はおよそ「丈夫で長持ち」だが、ゆえに消耗部品の生産終了や、メーカー廃業などで「使えるけど十分なメンテができない」という声が聞かれる。",
-   "img": "https://monoque.jp/assets/images/favicon.png",
-   "tries": 0
-  },
   "https://monoque.jp/news/10b12113594586e3c662bfc74efd418ba191480d/": {
    "desc": "鎌倉製作所は 11 月 12 日、コンテナ型データセンター向け空調ブランド「 AirX 」の新モデルとして、地下水を利用しない顕熱交換方式の「 AirX CROSS 」（ = 写真）を開発したと発表した。冷却能力は 40 ㌔ワットを超え、一般の空調機比で年間の消費電力を約 50% 削減できる見込み。",
    "img": "https://monoque.jp/assets/images/favicon.png",
@@ -395,6 +385,11 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
+  "https://monoque.jp/news/4dad0c3bbe25214ae489e993f790388420f32729/": {
+   "desc": "セイコーエプソンは 10 月 29 日、昨年 6 月に開発を発表した人協働ロボット「 AX6-A901S 」（ = 写真、 6 ㌔グラム可搬、アーム長 900 ㍉メートル）と小型コントローラー「 RC-A101 」の受注をエプソンジャパンを通じて始めた。価格はオープン。",
+   "img": "https://monoque.jp/assets/images/favicon.png",
+   "tries": 0
+  },
   "https://monoque.jp/news/4ea4cab25959c5d0be9b65134da2d6ffecda0ca3/": {
    "desc": "建築・船舶用金物や物流機器を手掛ける港製器工業（大阪府高槻市）は、京都市で開かれた「中信ビジネスフェア 2026 」に出展し、新規事業として展開するリチウムフリーの全固体電池「 TNO-S （ティノス）」を披露した。",
    "img": "https://monoque.jp/assets/images/favicon.png",
@@ -410,8 +405,8 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://monoque.jp/news/7b87ea4ecb8e69411e00c2ea72e0640fe051e1a7/": {
-   "desc": "金属加工産業に特化した世界有数の国際見本市「EMO MILANO 2027」をイタリア工作機械・ロボット・オートメーション工業会（UCIMU-SISTEMI PER PRODURRE）が2027年10月4〜8日の5日間、フィエラミラノ展示会場で開催する。JIMTOF会期中に同工業会などが会見を開いて発表した。EMOはハノーバーとミラノで交互に開かれており、ミラノでの開催は6年ぶり。総展示面積20万平方㍍の全12ホールが開放される。",
+  "https://monoque.jp/news/78c2e7e8b04291a5a5efe79e4c1182e9dd3de690/": {
+   "desc": "パーパスは 10 月１日、エコジョーズ導入の大きな課題であった「ドレン排水工事」を不要にし、既存の配管のまま省エネ型給湯器へスムーズに取り替え可能な「ＥＣＯＭＡＧＩＣ（エコマジック）」（＝写真）フルオートふろ給湯器シリーズを発売した。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },

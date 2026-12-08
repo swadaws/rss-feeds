@@ -1,10 +1,5 @@
 {
  "__enrich__": {
-  "https://bijutsutecho.com/magazine/news/exhibition/33355": {
-   "desc": "長野県立美術館で、リニューアル・オープン5周年記念展として「辰野登恵子 多次元の絵画」が開催される。会期は2027年1月16日〜3月22日。",
-   "img": "https://bt.imgix.net/magazine/33355/main/1795134791580_1aefa862e9043b776c894e11b78421ad.jpg?v=11&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/exhibition/33363": {
    "desc": "東京・南青山の根津美術館で、漆工技法のなかでも「彫る」表現に焦点を当てた企画展「彫る漆」が開催される。会期は12月5日〜2027年1月17日。",
    "img": "https://bt.imgix.net/magazine/33363/main/1795580452632_9b882203644d06a98ac66c4218465135.jpg?v=10&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -343,6 +338,11 @@
   "https://fashionpost.jp/news/409421": {
    "desc": "Valentino (ヴァレンティノ) が、2027年のクルーズホリデーコレクションのキャンペーンを公開した。ビジュアルにはメゾンのアンバサダーを務めるタイの俳優 Freen Sarocha (フリーン・サローチャ) が登場し、パーティーの余韻に宿る美しさを描き出す。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/03152507/Cruise_Holiday27_DPS10.jpg",
+   "tries": 0
+  },
+  "https://fashionpost.jp/news/409658": {
+   "desc": "Acne Studios (アクネ ストゥディオズ) が、大阪・御堂筋店をリニューアルオープン。ファサードからインテリアまでピンクの天然石を大胆に取り入れた新たな空間には、ブランド独自の美学が息づく。リニューアルを記念し、アイコニックな「Camero (カメロ)」バッグの限定カラーも登場した。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/08114941/AS_OSAKA_MIDOSUJI_2560x1440_1.jpg",
    "tries": 0
   },
   "https://monoque.jp/news/10b12113594586e3c662bfc74efd418ba191480d/": {

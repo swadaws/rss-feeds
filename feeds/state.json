@@ -320,6 +320,11 @@
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/30155837/LOEWE-AND-TIM-BURTON-CAMPAIGN-IMAGES-4x5-13-1-e1796021935248.jpg",
    "tries": 0
   },
+  "https://fashionpost.jp/news/409196": {
+   "desc": "Louis Vuitton (ルイ・ヴィトン) が、20世紀を代表するアメリカのアーティスト Keith Haring (キース・ヘリング) の功績を讃える「キース・ヘリング コレクション」を発表。キース・ヘリング財団とのコラボレーションのもと、アーティストを象徴するグラフィックやモチーフをメゾンならではのサヴォアフェールで再解釈した、遊び心あふれるクリエーションが2027年1月1日(金・祝)より発売される。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/30160119/sub4-3.jpg",
+   "tries": 0
+  },
   "https://fashionpost.jp/news/409214": {
    "desc": "JW ANDERSON (JW アンダーソン) が、スコットランドの老舗テキスタイルメーカー Johnstons of Elgin (ジョンストンズ オブ エルガン) とのコラボレーションを発表。スコットランドに受け継がれる伝統的なテキスタイル技術と JW ANDERSON ならではのユニークなグラフィックが融合した、コート、ニット、スカーフの全3型が登場した。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/30172429/260522_HK_JWAnderson_LB_SS27_L58_0014__R1-e1796029283401.jpg",
@@ -470,11 +475,6 @@
    "img": "https://images.newswitch.jp/images/8e2cce20-3e17-4d28-9c41-1509584b4241.jpg",
    "tries": 0
   },
-  "https://newswitch.jp/p/50976": {
-   "desc": "ＪＲ西日本は２０２７年春に在来線の快速と新快速に設定している有料座席指定サービス「うれしート」の運転本数を従来比最大５割増となる１日約５５０本（平日、土休日とも）に増やす。琵琶湖・京都・神戸線の新快速...",
-   "img": "https://images.newswitch.jp/images/ec462ee1-5687-47dd-869a-9efb07f68a70.jpg",
-   "tries": 0
-  },
   "https://newswitch.jp/p/50977": {
    "desc": "積水化学工業の連結子会社である積水ソーラーフィルム（大阪市北区）は１日、東京電力ホールディングス（ＨＤ）、テプコカスタマーサービス（ＴＣＳ、東京都港区）と共同で、主に自治体や法人の顧客向けのフィルム型...",
    "img": "https://images.newswitch.jp/images/8bdfbb76-0d51-4548-aff9-c0ff224d3484.jpg",
@@ -483,11 +483,6 @@
   "https://newswitch.jp/p/50978": {
    "desc": "日本自動車販売協会連合会（自販連）と全国軽自動車協会連合会（全軽自協）が１日発表した１１月の新車販売台数は前年同月比３・６％減の３５万６２４７台となり、２カ月連続で前年の実績を下回った。好調が続いてい...",
    "img": "https://images.newswitch.jp/images/a5a06e67-a81a-4fd5-8385-fe3b3d400d1f.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/50979": {
-   "desc": "日産自動車は１日、ラテンアメリカ市場に中国合弁の東風日産で開発し、中国国内で生産する電気自動車（ＥＶ）２車種を投入すると発表した。同市場では２０２７年末までにシリーズハイブリッド車（ＨＶ）「第３世代ｅ...",
-   "img": "https://images.newswitch.jp/images/449ad88a-03b9-4b34-ad60-becc8f937915.jpg",
    "tries": 0
   },
   "https://newswitch.jp/p/50980": {
@@ -503,11 +498,6 @@
   "https://newswitch.jp/p/50982": {
    "desc": "ヒューマノイド（ヒト型）ロボットと日本語の音声ＡＩ（人工知能）の国産技術の組み合わせによる即興ラップが実現した。ヒューマノイド開発企業のＨｉｇｈｌａｎｄｅｒｓ（ハイランダーズ、東京都豊島区）と、ＡＩ開...",
    "img": "https://images.newswitch.jp/images/a4d223d0-37ba-4057-b86f-3d44c084e240.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/50983": {
-   "desc": "人口増加と経済成長が続くインドで、日本生命保険が事業基盤の強化に乗り出している。長期的な成長を見据えて、生命保険と資産運用の両事業を育ててきた。近年は現地での経営管理体制を強化するとともに、販売経路の...",
-   "img": "https://images.newswitch.jp/images/72c93f27-48f2-45b4-9403-e14124494210.jpg",
    "tries": 0
   },
   "https://newswitch.jp/p/50984": {
@@ -690,6 +680,11 @@
    "img": "https://images.newswitch.jp/images/aef19bd8-15a6-47aa-9660-8f76294cebbe.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/51022": {
+   "desc": "１１月の登録車（乗用車）新車販売で電気自動車（ＥＶ）が占める割合が６・４％と、前月の５・９％を０・５ポイント上回り、過去最高を更新した。クリーンエネルギー自動車導入促進補助金（ＣＥＶ補助金）受け付け終...",
+   "img": "https://images.newswitch.jp/images/7c358d92-dfcf-45da-9d6f-18d8b5d25698.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/51023": {
    "desc": "日本自動車販売協会連合会（自販連）と全国軽自動車協会連合会（全軽自協）がまとめた１１月の車名別新車販売によると、首位は２カ月連続でトヨタ自動車の小型車「ヤリス」が維持した。ヤリスは登録車のみが対象のラ...",
    "img": "https://images.newswitch.jp/images/8bae91b6-eb0d-4882-9588-987daf394df9.jpg",
@@ -700,9 +695,19 @@
    "img": "https://images.newswitch.jp/images/84203375-14af-410d-bee0-06ac9175091c.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/51025": {
+   "desc": "高付加価値品に活路 飲食料品の値上げが止まらない。帝国データバンク（ＴＤＢ）のまとめによると、２０２６年の値上げ品目数は累計で２万３６８で、２年連続で２万超となった。原材料やエネル...",
+   "img": "https://images.newswitch.jp/images/6b03dbc2-4419-4bf4-8a84-e446e8dfb0fb.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/51026": {
    "desc": "近畿日本鉄道は２０２７年３月１３日購入分から観光特急「しまかぜ」や特急「ひのとり」などに設定している特別車両料金を距離に応じて４０―１０４０円値上げする。消費税率変更を除き据え置いてきたがインフレ基調...",
    "img": "https://images.newswitch.jp/images/fd4aca8e-4ad4-457e-aa3e-4669b0d11950.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51027": {
+   "desc": "日産自動車は６日、国際自動車連盟（ＦＩＡ）主催の電気自動車（ＥＶ）レース最高峰「フォーミュラＥ世界選手権」で２０２７年シーズンに参戦する新マシン（写真）を公開した。新規定「ＧＥＮ４」では最高出力や加速...",
+   "img": "https://images.newswitch.jp/images/dbc939fa-ce1a-4a07-a138-acd43c78d4ee.jpg",
    "tries": 0
   },
   "https://newswitch.jp/p/51028": {
@@ -722,14 +727,11 @@
  "newswitch": {
   "https://newswitch.jp/p/50774": "2026-12-01T01:18:16.127914+09:00",
   "https://newswitch.jp/p/50973": "2026-12-03T06:19:28.554426+09:00",
-  "https://newswitch.jp/p/50976": "2026-12-03T06:19:28.554426+09:00",
   "https://newswitch.jp/p/50977": "2026-12-03T14:24:50.884967+09:00",
   "https://newswitch.jp/p/50978": "2026-12-03T06:19:28.554426+09:00",
-  "https://newswitch.jp/p/50979": "2026-12-03T06:19:28.554426+09:00",
   "https://newswitch.jp/p/50980": "2026-12-03T06:19:28.554426+09:00",
   "https://newswitch.jp/p/50981": "2026-12-03T14:24:50.884967+09:00",
   "https://newswitch.jp/p/50982": "2026-12-03T17:46:23.790708+09:00",
-  "https://newswitch.jp/p/50983": "2026-12-03T06:19:28.554426+09:00",
   "https://newswitch.jp/p/50984": "2026-12-04T16:40:40.322239+09:00",
   "https://newswitch.jp/p/50985": "2026-12-04T06:14:51.965354+09:00",
   "https://newswitch.jp/p/50986": "2026-12-04T06:14:51.965354+09:00",
@@ -766,9 +768,12 @@
   "https://newswitch.jp/p/51018": "2026-12-07T17:55:50.786584+09:00",
   "https://newswitch.jp/p/51019": "2026-12-08T07:16:19.072837+09:00",
   "https://newswitch.jp/p/51021": "2026-12-08T07:16:19.072837+09:00",
+  "https://newswitch.jp/p/51022": "2026-12-08T12:12:59.583450+09:00",
   "https://newswitch.jp/p/51023": "2026-12-08T07:16:19.072837+09:00",
   "https://newswitch.jp/p/51024": "2026-12-08T07:16:19.072837+09:00",
+  "https://newswitch.jp/p/51025": "2026-12-08T12:12:59.583450+09:00",
   "https://newswitch.jp/p/51026": "2026-12-08T07:16:19.072837+09:00",
+  "https://newswitch.jp/p/51027": "2026-12-08T12:12:59.583450+09:00",
   "https://newswitch.jp/p/51028": "2026-12-08T07:16:19.072837+09:00",
   "https://newswitch.jp/p/51029": "2026-12-08T08:23:19.529530+09:00"
  },

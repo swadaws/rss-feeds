@@ -5,7 +5,17 @@
 <link>https://newswitch.jp/articles/latest</link>
 <description>ニュースイッチの新着記事一覧（非公式RSS、日付は初回検出時刻で代用）</description>
 <language>ja</language>
-<lastBuildDate>Tue, 08 Dec 2026 15:13:51 +0900</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 16:39:18 +0900</lastBuildDate>
+<item>
+<title>ダイヘン、半導体搬送機に本格参入…年50式販売へ</title>
+<link>https://newswitch.jp/p/51020</link>
+<guid isPermaLink="true">https://newswitch.jp/p/51020</guid>
+<pubDate>Tue, 08 Dec 2026 16:39:18 +0900</pubDate>
+<category>半導体</category>
+<description>&lt;img src="https://images.newswitch.jp/images/0e87e613-3b16-4261-80f2-86d47c3c0776.jpg" alt=""&gt;&lt;p&gt;ダイヘンは半導体製造での先端パッケージ用基板搬送装置（ＥＦＥＭ）市場に本格参入する。可搬質量２０キログラムのパネル搬送ロボットを装置内に組み込むことで、大型・重量化が進む先端パッケージ用角形パネルに対...&lt;/p&gt;&lt;p&gt;半導体&lt;/p&gt;</description>
+<media:content url="https://images.newswitch.jp/images/0e87e613-3b16-4261-80f2-86d47c3c0776.jpg" medium="image"/>
+<media:thumbnail url="https://images.newswitch.jp/images/0e87e613-3b16-4261-80f2-86d47c3c0776.jpg"/>
+</item>
 <item>
 <title>飲食料品の値上げが止まらない、2年連続で2万品超…メーカーの声は？</title>
 <link>https://newswitch.jp/p/51025</link>
@@ -294,16 +304,6 @@
 <description>&lt;img src="https://images.newswitch.jp/images/89ca337f-0875-40b3-a7c4-f3ec9119b469.jpg" alt=""&gt;&lt;p&gt;インテリアに溶け込むデザインとソフトな触感―。東海理化と豊田鉄工（愛知県豊田市）は、車室内の加飾パネルと操作スイッチを一体化した「ヒドゥン・ライト・エフェクト」に、柔らかな触感を生み出すエストラマー製...&lt;/p&gt;&lt;p&gt;東海理化&lt;/p&gt;</description>
 <media:content url="https://images.newswitch.jp/images/89ca337f-0875-40b3-a7c4-f3ec9119b469.jpg" medium="image"/>
 <media:thumbnail url="https://images.newswitch.jp/images/89ca337f-0875-40b3-a7c4-f3ec9119b469.jpg"/>
-</item>
-<item>
-<title>富士通が試作、「未来のトイレ」の仕組み…触覚・視覚で空間把握</title>
-<link>https://newswitch.jp/p/50998</link>
-<guid isPermaLink="true">https://newswitch.jp/p/50998</guid>
-<pubDate>Sat, 05 Dec 2026 06:01:47 +0900</pubDate>
-<category>富士通</category>
-<description>&lt;img src="https://images.newswitch.jp/images/67c23d70-27b4-452a-8c08-7c41fa8d790b.jpg" alt=""&gt;&lt;p&gt;富士通はトイレ空間のレイアウトや人の移動を触覚と視覚で把握できる空間知覚装置「ＦＵＲＥＲＯＵＴＥ（フレルート）」を開発した。ＴＯＴＯと横浜市立盲特別支援学校との共創を通じて試作した。視覚障がい者をはじ...&lt;/p&gt;&lt;p&gt;富士通&lt;/p&gt;</description>
-<media:content url="https://images.newswitch.jp/images/67c23d70-27b4-452a-8c08-7c41fa8d790b.jpg" medium="image"/>
-<media:thumbnail url="https://images.newswitch.jp/images/67c23d70-27b4-452a-8c08-7c41fa8d790b.jpg"/>
 </item>
 </channel>
 </rss>

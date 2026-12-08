@@ -340,9 +340,29 @@
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/03152507/Cruise_Holiday27_DPS10.jpg",
    "tries": 0
   },
+  "https://fashionpost.jp/news/409573": {
+   "desc": "英国発のラグジュアリーブランド Burberry (バーバリー) がホリデーシーズンのムードにぴったりなフェスティブディナーを開催した。ファッション界をリードする次世代アイコン、ミチとよしあきをはじめ、北澤舞悠、大平修蔵など総勢11組・12名のインフルエンサーが、Burberry の最新コレクションを纏って集結した。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/07120330/DSCF8551-Edit-Edit-1-1920x2560.jpg",
+   "tries": 0
+  },
   "https://fashionpost.jp/news/409658": {
    "desc": "Acne Studios (アクネ ストゥディオズ) が、大阪・御堂筋店をリニューアルオープン。ファサードからインテリアまでピンクの天然石を大胆に取り入れた新たな空間には、ブランド独自の美学が息づく。リニューアルを記念し、アイコニックな「Camero (カメロ)」バッグの限定カラーも登場した。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/08114941/AS_OSAKA_MIDOSUJI_2560x1440_1.jpg",
+   "tries": 0
+  },
+  "https://fashionpost.jp/news/409663": {
+   "desc": "ISSEY MIYAKE (イッセイ ミヤケ) が、ツイストをディティールとして取り入れたシリーズ「CHIFFON TWIST 3」と「CHIFFON TWIST VIEW POINT」を発売。2027年1月4日(月)まで ISSEY MIYAKE SHINJUKUのギャラリー「SHIKAKU」にて同シリーズにまつわる展示が開催される。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/08115412/ISSEY-MIYAKE_CHIFFON-TWIST_26AW-HOLIDAY_01-1-e1796698492472.jpg",
+   "tries": 0
+  },
+  "https://fashionpost.jp/news/409671": {
+   "desc": "スイス発のスポーツブランド On (オン) が、3000m 障害の日本記録保持者である三浦龍司に着想を得た限定エディション「Aspire Pack (アスパイア パック)」を12月10日(木) に発売。夕暮れの空をイメージした3モデルのランニングシューズが登場した。また発売に先駆け、国立競技場では三浦と次世代のランナーたちをつなぐスペシャルイベント「On Sunset Chase (オン サンセット チェイス)」も開催された。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/08132719/261201_43135.jpg",
+   "tries": 0
+  },
+  "https://fashionpost.jp/news/409728": {
+   "desc": "Paul Smith (ポール・スミス) が、俳優の志尊淳と出口夏希を起用した2026年ホリデーキャンペーンを発表。余韻の残るパーティー会場を舞台に、遊び心を盛り込んだスタイリングで冬にぴったりのさまざまなアイテムが提案される。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/08153310/PS26_HolidayCampaign_Photo_JunKV_09_4x5-1-1-e1796711612353.jpg",
    "tries": 0
   },
   "https://monoque.jp/news/10b12113594586e3c662bfc74efd418ba191480d/": {
@@ -468,11 +488,6 @@
   "https://newswitch.jp/p/50774": {
    "desc": "石油やガスといった国内で消費される一次エネルギーは、その4割しか目的のために利用されず、残る6割は熱として捨てられているのをご存じだろうか。「ヒートポンプ」はそのような熱を大気や水などから汲み上げ、駆動...",
    "img": "https://images.newswitch.jp/images/75d16a2d-45b4-4639-8707-fc3fff4532c8.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/50973": {
-   "desc": "ＮＧＫ（旧日本ガイシ）は１日、総額約２０６５億円を投じて半導体製造装置用製品の生産能力を大幅増強すると発表した。日本では成膜やエッチング時にウエハーを保持する「サセプター」、米国とマレーシアでは密閉容...",
-   "img": "https://images.newswitch.jp/images/8e2cce20-3e17-4d28-9c41-1509584b4241.jpg",
    "tries": 0
   },
   "https://newswitch.jp/p/50977": {
@@ -675,6 +690,11 @@
    "img": "https://images.newswitch.jp/images/fd4aca8e-4ad4-457e-aa3e-4669b0d11950.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/51020": {
+   "desc": "ダイヘンは半導体製造での先端パッケージ用基板搬送装置（ＥＦＥＭ）市場に本格参入する。可搬質量２０キログラムのパネル搬送ロボットを装置内に組み込むことで、大型・重量化が進む先端パッケージ用角形パネルに対...",
+   "img": "https://images.newswitch.jp/images/0e87e613-3b16-4261-80f2-86d47c3c0776.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/51021": {
    "desc": "椿本チエインとｇｌａｆｉｔ（和歌山市）は、特定小型原動機付自転車「ＷＩＺＭＯ」の共同開発を始めた。２０２５年に国内生産が終了した総排気量５０ＣＣ以下の原付１種に代わる移動手段として、運転免許不要で利用...",
    "img": "https://images.newswitch.jp/images/aef19bd8-15a6-47aa-9660-8f76294cebbe.jpg",
@@ -726,7 +746,6 @@
  "monoque": {},
  "newswitch": {
   "https://newswitch.jp/p/50774": "2026-12-01T01:18:16.127914+09:00",
-  "https://newswitch.jp/p/50973": "2026-12-03T06:19:28.554426+09:00",
   "https://newswitch.jp/p/50977": "2026-12-03T14:24:50.884967+09:00",
   "https://newswitch.jp/p/50978": "2026-12-03T06:19:28.554426+09:00",
   "https://newswitch.jp/p/50980": "2026-12-03T06:19:28.554426+09:00",
@@ -767,6 +786,7 @@
   "https://newswitch.jp/p/51017": "2026-12-07T06:00:28.515294+09:00",
   "https://newswitch.jp/p/51018": "2026-12-07T17:55:50.786584+09:00",
   "https://newswitch.jp/p/51019": "2026-12-08T07:16:19.072837+09:00",
+  "https://newswitch.jp/p/51020": "2026-12-08T16:39:18.324430+09:00",
   "https://newswitch.jp/p/51021": "2026-12-08T07:16:19.072837+09:00",
   "https://newswitch.jp/p/51022": "2026-12-08T12:12:59.583450+09:00",
   "https://newswitch.jp/p/51023": "2026-12-08T07:16:19.072837+09:00",

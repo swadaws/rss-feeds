@@ -55,11 +55,6 @@
    "img": "https://bt.imgix.net/magazine/33388/main/1795740922697_cd342a7b337987e345b1971888a46623.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/market/33375": {
-   "desc": "2027年3月25日〜27日に開催されるアート・バーゼル香港の概要が発表された。40以上の国と地域から232軒のギャラリーが参加し、うち31軒が初出展。会場のレイアウトも刷新し、キ…",
-   "img": "https://bt.imgix.net/magazine/33375/main/1795485583823_c83d60048b23c96adbb12481f0edf254.jpg?v=10&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/promotion/33357": {
    "desc": "作品の展示・販売にとどまらず、若手アーティストの育成や国際交流にも力を注ぐ、台湾発の「WHATZ International Contemporary Art Fair」。今年は金…",
    "img": "https://bt.imgix.net/magazine/33357/main/1794901322596_fc862829c134e59a7648fcc2fb235b0e.jpg?v=14&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -390,18 +385,8 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://monoque.jp/news/5de33210dc8d24ecc2cfe8fc73cbf526804e0ddf/": {
-   "desc": "京都府京田辺市の「南田辺西地区」において、フードテック関連の先端企業や研究機関を集積する約 43 ・ 7 ヘクタールの大規模開発が進んでいる。事業主体及び造成工事を担う準大手ゼネコンのフジタは、すでに現場実装している遠隔操作式バックホーの技術を基盤に、バックホーとダンプトラックを自動連動させる「群管理システム」を導入し、建機自動化による無人化施工による造成に挑む。同社はその先進的な取り組みをアピールするため、従来は手作業で製作していた完成予想模型をフルカラー AM （積層造形・ Additive Manufacturing ）技術によって造形。 10 月 27 ・ 28 日の「京都フードテック…",
-   "img": "https://monoque.jp/assets/images/favicon.png",
-   "tries": 0
-  },
   "https://monoque.jp/news/78c2e7e8b04291a5a5efe79e4c1182e9dd3de690/": {
    "desc": "パーパスは 10 月１日、エコジョーズ導入の大きな課題であった「ドレン排水工事」を不要にし、既存の配管のまま省エネ型給湯器へスムーズに取り替え可能な「ＥＣＯＭＡＧＩＣ（エコマジック）」（＝写真）フルオートふろ給湯器シリーズを発売した。",
-   "img": "https://monoque.jp/assets/images/favicon.png",
-   "tries": 0
-  },
-  "https://monoque.jp/news/7dbdcf43351af0f4ea91b4ba6f2d94eaacaf8c96/": {
-   "desc": "造船業が根付く長崎県佐世保市。その一角の広田工業団地に半世紀にわたり拠点を構える富士商工は、板金、溶接、機械加工、塗装、組立だけでなく、機械設計や据付まで一貫対応できる点に強みを持つ。クレーン下高さ11㍍を誇る工場には大型トレーラーが直接乗り入れ、手に載るような部品からプラント設備までを全国や海外へと送り出す。今年3月、レーザー加工機の更新を機に、板金CAD/CAMもキャドマック製に入れ替えた。設備更新の狙いと手応えを取材した。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
@@ -435,6 +420,11 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
+  "https://monoque.jp/news/b3fbd1a3bf51eb08ab2fb19ddccd3209f491733d/": {
+   "desc": "アマダマシナリーは 11 月 4 日、鉄構加工機分野で世界的な実績を持つオランダの Voortman Steel Machinery と ODM 提携を締結したと発表した。アマダマシナリーは Voortman 社からの ODM 供給を受け、鉄構加工機の日本での展開を進める。",
+   "img": "https://monoque.jp/assets/images/favicon.png",
+   "tries": 0
+  },
   "https://monoque.jp/news/b66e8d662e8c67f3c481065ca6fed3f09468d408/": {
    "desc": "約 15 年にわたり活動する「金属光造形複合加工医療フォーラム」が、大阪で初となる専門シンポジウムを 11 月 7 日、大阪歯科大学で開いた。歯科医療の研究者など 60 人余が、計 6 つの講演を聞き入った。",
    "img": "https://monoque.jp/assets/images/favicon.png",
@@ -452,6 +442,11 @@
   },
   "https://monoque.jp/news/e59ab3cf02a9df0ef440b6f251ee6a9f68cd6bc5/": {
    "desc": "第 39 回東大阪産業展「テクノメッセ東大阪 2026 」が 11 月 4 日と 5 日、大阪市のマイドームおおさかで開催、約 9000 人が来場し賑わった。",
+   "img": "https://monoque.jp/assets/images/favicon.png",
+   "tries": 0
+  },
+  "https://monoque.jp/news/f64df44a7cdba5d94f305b8d2996a67dc38b2870/": {
+   "desc": "コロナは（公社）発明協会が主催する「令和 8 年度関東地方発明表彰」で「新潟県発明協会会長賞」「発明奨励賞」をそれぞれ受賞した。今回の受賞で 1989 （平成元）年以降の同社の地方発明表彰受賞件数は累計 97 件となった。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },

@@ -5,7 +5,32 @@
 <link>https://www.abeam.com/jp/ja/</link>
 <description>ABeam Consultingのインサイト新着一覧（非公式RSS、実機ブラウザ経由で定期取得）</description>
 <language>ja</language>
-<lastBuildDate>Wed, 09 Dec 2026 03:20:00 +0900</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 03:20:00 +0900</lastBuildDate>
+<item>
+<title>Bankable Trade Dataで拓くDeep-tier Finance　～サプライチェーンファイナンスを下位階層へ広げる企業・銀行連携モデル～</title>
+<link>https://www.abeam.com/jp/ja/insights/379/</link>
+<guid isPermaLink="true">https://www.abeam.com/jp/ja/insights/379/</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
+<description>サプライチェーンファイナンス（以下、SCF）は、サプライヤーの資金調達を支援するだけでなく、供給網レジリエンスを高める経営戦略である。しかし、支援すべきサプライヤーを特定しても、下位階層へ実際に資金を届けるには、分断された取引・与信情報を、金融機関が説明可能な金融資産へ変える仕組みが必要となる。</description>
+<media:thumbnail url="https://www.abeam.com/content/dam/abeam/image/19_platform/mv/GettyImages-1459471512_mv.jpg"/>
+<media:content url="https://www.abeam.com/content/dam/abeam/image/19_platform/mv/GettyImages-1459471512_mv.jpg" medium="image"/>
+</item>
+<item>
+<title>債権トークン化はサプライチェーンファイナンス（SCF）の何を変えるのか</title>
+<link>https://www.abeam.com/jp/ja/insights/378/</link>
+<guid isPermaLink="true">https://www.abeam.com/jp/ja/insights/378/</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
+<description>2026年、国内のサプライチェーンファイナンス（以下、SCF）の前提は大きく変わった。電子交換所での手形・小切手の交換廃止が決まり、中小受託取引適正化法（以下、取適法）が施行された。同年、政府は「オンチェーン金融の推進」を骨太方針に初めて明記した※1。こうした動きを受け、売掛債権をトークン化すればSCFの課題が解けるという期待も聞かれる。しかし、トークンを送っても債権の権利は当然には移らず、権利を移せても資金が集まるとは限らない。本稿では、債権トークン化が何を変え、どの領域で既存方式を上回り得るのかを整理する。</description>
+<media:thumbnail url="https://www.abeam.com/content/dam/abeam/image/17_ai-data-cloud-xr/mv/GettyImages-1431862546_mv.jpg"/>
+<media:content url="https://www.abeam.com/content/dam/abeam/image/17_ai-data-cloud-xr/mv/GettyImages-1431862546_mv.jpg" medium="image"/>
+</item>
+<item>
+<title>【イベントレポート】AIを「使う」から、AIが「回す」へ　AI Native IT Operationを実現するITSM導入アプローチ</title>
+<link>https://www.abeam.com/jp/ja/insights/376/</link>
+<guid isPermaLink="true">https://www.abeam.com/jp/ja/insights/376/</guid>
+<pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
+<description>生成AIの業務活用は、多くの企業ですでに珍しいものではなくなった。社内問い合わせへの自動応答、インシデント情報の要約、ナレッジ検索の高度化など、IT運用の現場でもAIの導入は着実に進んでいる。しかし、AI投資を続けた先で、「運用品質が目に見えて上がった」「人手不足への対応が進んだ」と言い切れる企業は、どれほどあるだろうか。AIの利用は増えているのに、期待した成果に結びつかない。その違和感の正体はどこにあるのか。</description>
+</item>
 <item>
 <title>金融AIガバナンスのグローバル動向　第1回：MASおよび海外規制動向から読み解く金融機関への示唆</title>
 <link>https://www.abeam.com/jp/ja/insights/365/</link>

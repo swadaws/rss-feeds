@@ -5,7 +5,17 @@
 <link>https://newswitch.jp/articles/latest</link>
 <description>ニュースイッチの新着記事一覧（非公式RSS、日付は初回検出時刻で代用）</description>
 <language>ja</language>
-<lastBuildDate>Wed, 09 Dec 2026 14:49:48 +0900</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 17:02:39 +0900</lastBuildDate>
+<item>
+<title>記録密度2倍相当…物材機構、データ駆動でHDD材最適化</title>
+<link>https://newswitch.jp/p/51037</link>
+<guid isPermaLink="true">https://newswitch.jp/p/51037</guid>
+<pubDate>Wed, 09 Dec 2026 17:02:38 +0900</pubDate>
+<category>ハードディスクドライブ</category>
+<description>&lt;img src="https://images.newswitch.jp/images/dd70de4e-8547-4734-8620-360ff75aea46.jpg" alt=""&gt;&lt;p&gt;物質・材料研究機構の高橋有紀子センター長と田村亮グループリーダー、吉川英樹上席室長らは、ハードディスクドライブ（ＨＤＤ）材料の合成条件をデータ駆動で最適化し、直径５ナノメートル（ナノは１０億分の１）以...&lt;/p&gt;&lt;p&gt;ハードディスクドライブ&lt;/p&gt;</description>
+<media:content url="https://images.newswitch.jp/images/dd70de4e-8547-4734-8620-360ff75aea46.jpg" medium="image"/>
+<media:thumbnail url="https://images.newswitch.jp/images/dd70de4e-8547-4734-8620-360ff75aea46.jpg"/>
+</item>
 <item>
 <title>「ペロブスカイト太陽電池」生産コスト減…埼玉大学が新技術実用化へ、起業視野に</title>
 <link>https://newswitch.jp/p/51038</link>
@@ -294,16 +304,6 @@
 <description>&lt;img src="https://images.newswitch.jp/images/a49e11b0-e3a3-46e4-8b2f-ff720c981ebe.jpg" alt=""&gt;&lt;p&gt;自動車雑誌の編集者らで構成する日本カー・オブ・ザ・イヤー実行委員会は３日、２０２５年１１月―２６年１０月に国内で発表または発売された乗用車のうち最も優れた車に日産自動車の大型ミニバン「エルグランド」を...&lt;/p&gt;&lt;p&gt;日本カー・オブ・ザ・イヤー&lt;/p&gt;</description>
 <media:content url="https://images.newswitch.jp/images/a49e11b0-e3a3-46e4-8b2f-ff720c981ebe.jpg" medium="image"/>
 <media:thumbnail url="https://images.newswitch.jp/images/a49e11b0-e3a3-46e4-8b2f-ff720c981ebe.jpg"/>
-</item>
-<item>
-<title>半導体薄膜の成長可視化、QST・関西光量子科学研究所が業界での存在感を高めている</title>
-<link>https://newswitch.jp/p/51001</link>
-<guid isPermaLink="true">https://newswitch.jp/p/51001</guid>
-<pubDate>Sun, 06 Dec 2026 14:17:17 +0900</pubDate>
-<category>半導体</category>
-<description>&lt;img src="https://images.newswitch.jp/images/e84b85a2-063e-45a3-85b2-171eb429275e.jpg" alt=""&gt;&lt;p&gt;半導体薄膜の成長可視化 放射光で非破壊3D計測 量子科学技術研究開発機構（ＱＳＴ）の関西光量子科学研究所（関西研）が、先端計測の立場から半導体業界での存在感を高めている。大型放射光施設「ＳＰｒｉｎｇ－...&lt;/p&gt;&lt;p&gt;半導体&lt;/p&gt;</description>
-<media:content url="https://images.newswitch.jp/images/e84b85a2-063e-45a3-85b2-171eb429275e.jpg" medium="image"/>
-<media:thumbnail url="https://images.newswitch.jp/images/e84b85a2-063e-45a3-85b2-171eb429275e.jpg"/>
 </item>
 </channel>
 </rss>

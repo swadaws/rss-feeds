@@ -350,6 +350,11 @@
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/08132719/261201_43135.jpg",
    "tries": 0
   },
+  "https://fashionpost.jp/news/409687": {
+   "desc": "2026年も終わりが近づき寒さも増す中、UGG® (アグ®) からこれからの季節におすすめのアイテムが到着。シグネチャーシルエットを再解釈した今年の秋冬コレクションの中から厳選された7つのアイテムをご紹介。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/08135605/Classic-Micro-Calf-Hair_1180417-CRBO.jpg",
+   "tries": 0
+  },
   "https://fashionpost.jp/news/409728": {
    "desc": "Paul Smith (ポール・スミス) が、俳優の志尊淳と出口夏希を起用した2026年ホリデーキャンペーンを発表。余韻の残るパーティー会場を舞台に、遊び心を盛り込んだスタイリングで冬にぴったりのさまざまなアイテムが提案される。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/08153310/PS26_HolidayCampaign_Photo_JunKV_09_4x5-1-1-e1796711612353.jpg",
@@ -488,11 +493,6 @@
   "https://newswitch.jp/p/50984": {
    "desc": "経済産業省は２０２７年度から、人がいる地域の上空を補助者なしで目視外飛行する「レベル４飛行」を含む実環境でのドローン実証事業を始める方針だ。物流や警備、点検などの用途を想定し、安全性に加えて経済合理性...",
    "img": "https://images.newswitch.jp/images/aee1ba6e-9a84-4230-ab90-7940a7842558.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/50986": {
-   "desc": "ホンダは２日、日本を含むグローバルに展開する電気自動車（ＥＶ）スポーツ多目的車（ＳＵＶ）「アルファ＝写真」を、生産国のインドで世界初公開した。インド市場で同日、受注を始め、２０２７年１月から納車を予定...",
-   "img": "https://images.newswitch.jp/images/89175066-2831-444b-851c-bd30a23dc41f.jpg",
    "tries": 0
   },
   "https://newswitch.jp/p/50988": {
@@ -730,6 +730,11 @@
    "img": "https://images.newswitch.jp/images/660a8bab-3fb8-4575-ab92-bff814b1eacb.png",
    "tries": 0
   },
+  "https://newswitch.jp/p/51037": {
+   "desc": "物質・材料研究機構の高橋有紀子センター長と田村亮グループリーダー、吉川英樹上席室長らは、ハードディスクドライブ（ＨＤＤ）材料の合成条件をデータ駆動で最適化し、直径５ナノメートル（ナノは１０億分の１）以...",
+   "img": "https://images.newswitch.jp/images/dd70de4e-8547-4734-8620-360ff75aea46.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/51038": {
    "desc": "政府がエネルギー安全保障に資する技術として普及を強力に後押しする次世代型太陽電池「ペロブスカイト太陽電池（PSC）」。一部で事業化が始まったものの、技術開発はなお途上にある。社会への本格普及には、変換効...",
    "img": "https://images.newswitch.jp/images/9b8e483b-5d61-4ef5-9e2b-06522317de64.jpg",
@@ -742,7 +747,6 @@
  "newswitch": {
   "https://newswitch.jp/p/50774": "2026-12-01T01:18:16.127914+09:00",
   "https://newswitch.jp/p/50984": "2026-12-04T16:40:40.322239+09:00",
-  "https://newswitch.jp/p/50986": "2026-12-04T06:14:51.965354+09:00",
   "https://newswitch.jp/p/50988": "2026-12-04T06:14:51.965354+09:00",
   "https://newswitch.jp/p/50989": "2026-12-04T06:14:51.965354+09:00",
   "https://newswitch.jp/p/50990": "2026-12-04T06:14:51.965354+09:00",
@@ -790,6 +794,7 @@
   "https://newswitch.jp/p/51034": "2026-12-09T07:08:07.079465+09:00",
   "https://newswitch.jp/p/51035": "2026-12-09T12:31:14.428636+09:00",
   "https://newswitch.jp/p/51036": "2026-12-09T07:08:07.079465+09:00",
+  "https://newswitch.jp/p/51037": "2026-12-09T17:02:38.931239+09:00",
   "https://newswitch.jp/p/51038": "2026-12-09T12:31:14.428636+09:00"
  },
  "uomo": {}

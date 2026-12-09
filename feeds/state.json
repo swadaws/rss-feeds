@@ -1,10 +1,5 @@
 {
  "__enrich__": {
-  "https://bijutsutecho.com/magazine/news/exhibition/33363": {
-   "desc": "東京・南青山の根津美術館で、漆工技法のなかでも「彫る」表現に焦点を当てた企画展「彫る漆」が開催される。会期は12月5日〜2027年1月17日。",
-   "img": "https://bt.imgix.net/magazine/33363/main/1795580452632_9b882203644d06a98ac66c4218465135.jpg?v=10&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/exhibition/33382": {
    "desc": "京都・大山崎のアサヒグループ大山崎山荘美術館で、同館の開館30周年を記念した企画展「萩尾望都展 ―欧州への憧憬」が開催される。会期は12月19日〜2027年4月11日。",
    "img": "https://bt.imgix.net/magazine/33382/main/1795619862926_67cf3f6aae0cd155528a51e3c7c2fc84.jpg?v=10&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -25,6 +20,51 @@
    "img": "https://bt.imgix.net/magazine/33391/main/1795749713333_91d8743897e0237c007a015efd9e26b7.jpg?v=12&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
+  "https://bijutsutecho.com/magazine/news/exhibition/33394": {
+   "desc": "千葉県にある千葉市美術館で、企画展「八木一夫、その家族」が開催される。会期は12月9日〜2027年2月11日。",
+   "img": "https://bt.imgix.net/magazine/33394/main/1796603942270_d7cb6e7ff83191884c002d69056a1a81.jpg?v=8&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/exhibition/33416": {
+   "desc": "今週閉幕する／開幕した展覧会のなかから、とくに注目したいものをピックアップしてお届け。なお、最新情報は各館公式サイトを参照してほしい。",
+   "img": "https://bt.imgix.net/magazine/33416/main/1796221472758_5e7eee4becbb890f0a734f1473ad317c.jpg?v=17&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/exhibition/33418": {
+   "desc": "東京・両国の東京都江戸東京博物館で、企画展「徳川将軍家の幕末・明治―天璋院篤姫とその時代―」が開催される。会期は2027年1月2日〜2月14日。",
+   "img": "https://bt.imgix.net/magazine/33418/main/1796358958053_b4a4e18b5842d4f2f7a79f6faf3b7783.jpg?v=17&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/exhibition/33424": {
+   "desc": "東京・六本木の森美術館で、展覧会「世界はあそびでできている：アート・子ども・社会」が開催される。会期は2027年4月29日〜9月23日。マーティン・クリードやソ・ドホ、具体美術協会…",
+   "img": "https://bt.imgix.net/magazine/33424/main/1796308373176_e2d60d8c626fc0a01a6631c70952b547.jpg?v=8&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/exhibition/33427": {
+   "desc": "長野県立美術館で、善光寺御開帳を記念した展覧会「善光寺御開帳記念―祈りの美 国宝、重文が紡ぐ名刀物語」が開催される。会期は2027年4月17日〜6月15日。",
+   "img": "https://bt.imgix.net/magazine/33427/main/1796346013392_62e0eb24d4d1aa9ab2b37ce7aa0244c1.jpg?v=5&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/exhibition/33432": {
+   "desc": "福島県北塩原村の諸橋近代美術館が、設備改修工事に伴う約1年半の休館を経て、2027年4月に再開館する。再開館にあわせ、展示室の空調や照明の刷新、カフェ・ショップの拡充、高校生以下の…",
+   "img": "https://bt.imgix.net/magazine/33432/main/1796604231609_4f019f48bcc9b336748dc31dc7a96626.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/exhibition/33433": {
+   "desc": "長野・軽井沢の軽井沢安東美術館で、秋田県立美術館との交流展「藤田嗣治が愛したマドレーヌ・ルクー」が2027年2月13日より開催される。藤田の代表作《秋田の行事》誕生から90周年の節…",
+   "img": "https://bt.imgix.net/magazine/33433/main/1796625558967_edc1bc393e4a47f6b628d1792de3b1df.png?v=5&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/exhibition/33435": {
+   "desc": "大阪府の箕面市立市民ギャラリー「チカノバ」で、「大阪府20世紀美術コレクション 箕面新春移動展」と、神馬啓佑絵画展「タイムゾーン」が開催される。会期は2027年1月13日〜2月13…",
+   "img": "https://bt.imgix.net/magazine/33435/main/1796689121113_44195a3afc9b34d2d99e35e0164aa468.jpg?v=5&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/exhibition/33438": {
+   "desc": "東京・原宿の太田記念美術館で、展覧会「遊廓の美術史」が開催される。江戸から明治までの約300年間にわたる浮世絵など215点を通じて、遊廓の表現の変遷をたどるとともに、その美と虚構を…",
+   "img": "https://bt.imgix.net/magazine/33438/main/1796720968211_78652cb2c6b060dfcdf8e2d45c91cb12.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
   "https://bijutsutecho.com/magazine/news/headline/33373": {
    "desc": "東京・清澄白河の東京都現代美術館で、国内最大規模のアートブックフェア「TOKYO ART BOOK FAIR」が開催される。第16回となる今回は、1月21日〜24日、1月29日〜3…",
    "img": "https://bt.imgix.net/magazine/33373/main/1795681227405_35322643a5cec621a6f8a754f3899152.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -43,6 +83,26 @@
   "https://bijutsutecho.com/magazine/news/headline/33388": {
    "desc": "2028年に開催される第62回ヴェネチア・ビエンナーレ国際美術展の芸術監督に、フール・アル・カシミが就任することが発表された。シャルジャ・ビエンナーレを長年牽引し、国際芸術祭「あい…",
    "img": "https://bt.imgix.net/magazine/33388/main/1795740922697_cd342a7b337987e345b1971888a46623.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/headline/33420": {
+   "desc": "イギリスの美術誌『ArtReview』が、現代アート界でもっとも影響力のある100組を選出する「Power 100」の2026年版を発表した。イブラヒム・マハマが2年連続で首位に立…",
+   "img": "https://bt.imgix.net/magazine/33420/main/1796270066207_0757082398c546172a77774874a732b8.png?v=10&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/headline/33422": {
+   "desc": "リモワが次世代のデザイナーを育成する「RIMOWA Design Prize（リモワ デザイン プライズ）」の第5回開催を発表した。今回は初のグローバル開催となり、日本からは武蔵野…",
+   "img": "https://bt.imgix.net/magazine/33422/main/1796280593180_ab588593f99c2b7afd9c4449123c3216.jpg?v=2&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/headline/33428": {
+   "desc": "『美術手帖』2027年1月号「なぬもかぬも」特集が12月7日に発売される。青森県立美術館での志賀理江子の個展を契機に、志賀、山内明美、奥脇嵩大の責任編集で、震災から15年の東北にお…",
+   "img": "https://bt.imgix.net/magazine/33428/main/1796362528025_60d9d3499e6768606c905aca38379c40.jpg?v=4&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/market/33439": {
+   "desc": "毎日オークションとSBIアートオークションが、2027年4月1日付でオークション事業を統合。新会社「SBI毎日オークション株式会社」（サービス名称：MSBIオークション）として事業…",
+   "img": "https://bt.imgix.net/magazine/33439/main/1796788566815_73d97074daf3da5f6dac90c96342ee68.jpg?v=3&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/report/33293": {
@@ -68,6 +128,36 @@
   "https://bijutsutecho.com/magazine/news/report/33379": {
    "desc": "インドネシア・ジャカルタにあるインドネシア国立美術館で、2026年8月に逝去したインドネシア出身のアーティスト・ナジルンの回顧展「Nasirun（1965–2026）: Sitti…",
    "img": "https://bt.imgix.net/magazine/33379/main/1795582517750_8de26900328b7b7aef216dd336e2040b.jpg?v=23&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/report/33398": {
+   "desc": "群馬県の太田市美術館・図書館で、近藤聡乃の個展「近藤聡乃 夢のタイトル」が開幕した。会期は2027年1月24日まで。会場の様子をレポートする。",
+   "img": "https://bt.imgix.net/magazine/33398/main/1796004136777_866a2a5b697be36da79e02ee6e0b46b7.jpg?v=34&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/report/33405": {
+   "desc": "大阪・中之島にある国立国際美術館で、言語や文化の交わる「コンタクト・ゾーン」に目をむける特別展「コトバの重なる場所」が開幕した。会期は2027年3月14日まで。会場の様子をレポート…",
+   "img": "https://bt.imgix.net/magazine/33405/main/1796086868534_8c2225a8f0dd5688f566fc1e9de97356.jpg?v=27&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/report/33412": {
+   "desc": "栃木県の小山市立車屋美術館で、1980年代より彫刻の本質を問い続けてきた彫刻家・伊藤誠の個展「伊藤誠 遅延幾何学―夢を見るための機械2―」が開催されている。会期は9月19日〜12月…",
+   "img": "https://bt.imgix.net/magazine/33412/main/1796306531292_9b7ef971b0d6d89826379c1aa26fdd46.jpg?v=24&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/report/33426": {
+   "desc": "2015年にブリュッセル首都圏政府が取得した旧シトロエン工場を、近現代美術と複合的な文化活動の拠点へと再生するKANAL（カナル）。市民や観光客に開かれた公共施設でありながら、世界…",
+   "img": "https://bt.imgix.net/magazine/33426/main/1796345720555_7077ef689eb824a3302e8dadd9e65988.jpg?v=19&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/report/33429": {
+   "desc": "2027年のヴェネチア・ビエンナーレ国際建築展で総合キュレーターを務める中国の建築家、ワン・シュウとルー・ウェンユー。その日本初となる本格的な展覧会「建築すなわち庭」が、東京・神宮…",
+   "img": "https://bt.imgix.net/magazine/33429/main/1796371052829_52375b1356d9b9ac48cff14f88c0047d.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/report/33431": {
+   "desc": "アートチーム・目［mé］によるプロジェクト《まさゆめ》が、12月5日朝、東京・代々木公園に登場した。5年ぶりの再展示をレポートする。",
+   "img": "https://bt.imgix.net/magazine/33431/main/1796440342274_16ced7cda90c2a46a8f136c466f0f77b.jpg?v=10&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://fashionpost.jp/news/404863": {

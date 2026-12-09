@@ -45,11 +45,6 @@
    "img": "https://bt.imgix.net/magazine/33388/main/1795740922697_cd342a7b337987e345b1971888a46623.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/promotion/33357": {
-   "desc": "作品の展示・販売にとどまらず、若手アーティストの育成や国際交流にも力を注ぐ、台湾発の「WHATZ International Contemporary Art Fair」。今年は金…",
-   "img": "https://bt.imgix.net/magazine/33357/main/1794901322596_fc862829c134e59a7648fcc2fb235b0e.jpg?v=14&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/report/33293": {
    "desc": "台湾・台中にある国立台湾美術館（NTMoFA）で、第10回アジア・アート・ビエンナーレが開催されている。会期は2027年2月28日まで。",
    "img": "https://bt.imgix.net/magazine/33293/main/1795692317425_f8fce16dbb1aba0ee274a1fe911575d3.jpg?v=38&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -358,6 +353,11 @@
   "https://fashionpost.jp/news/409728": {
    "desc": "Paul Smith (ポール・スミス) が、俳優の志尊淳と出口夏希を起用した2026年ホリデーキャンペーンを発表。余韻の残るパーティー会場を舞台に、遊び心を盛り込んだスタイリングで冬にぴったりのさまざまなアイテムが提案される。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/08153310/PS26_HolidayCampaign_Photo_JunKV_09_4x5-1-1-e1796711612353.jpg",
+   "tries": 0
+  },
+  "https://fashionpost.jp/news/409795": {
+   "desc": "C.P. COMPANY (C.P. カンパニー) が、「DOWN SHIELD LENS HOODED PUFFER (ダウンシールドレンズフーデッドパファー)」の日本オリジナルビジュアルを制作。 モデルにアーティストの IO (イオ) が起用された。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/08185443/CP_Company_IO_visual_5-1-e1796723699709.jpg",
    "tries": 0
   },
   "https://monoque.jp/news/10b12113594586e3c662bfc74efd418ba191480d/": {

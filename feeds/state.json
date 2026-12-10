@@ -5,11 +5,6 @@
    "img": "https://bt.imgix.net/magazine/33382/main/1795619862926_67cf3f6aae0cd155528a51e3c7c2fc84.jpg?v=10&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/exhibition/33385": {
-   "desc": "今週閉幕する／開幕した展覧会のなかから、とくに注目したいものをピックアップしてお届け。なお、最新情報は各館公式サイトを参照してほしい。",
-   "img": "https://bt.imgix.net/magazine/33385/main/1795670995599_104236116e4af34d224d709c8a9324e1.jpg?v=13&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/exhibition/33390": {
    "desc": "神奈川県箱根町のポーラ美術館で、開館25周年記念企画展の第2弾「リフレクション―アートは世界を映しだす：印象派から現代美術」が開催される。会期は2027年4月27日〜11月25日。",
    "img": "https://bt.imgix.net/magazine/33390/main/1795747352086_55c06f9550675ff445941ada43cfa951.jpg?v=11&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -60,6 +55,11 @@
    "img": "https://bt.imgix.net/magazine/33438/main/1796720968211_78652cb2c6b060dfcdf8e2d45c91cb12.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
+  "https://bijutsutecho.com/magazine/news/exhibition/33444": {
+   "desc": "京都芸術センターで、写真家・アーティストの金サジが企画する展覧会「サハリンアンソロジー」が開催される。日本、朝鮮半島、ロシアの歴史と文化が交差するサハリンを舞台に、写真や映像、音声…",
+   "img": "https://bt.imgix.net/magazine/33444/main/1796876497153_ea8a186ff17b4333031f770d02bef49d.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
   "https://bijutsutecho.com/magazine/news/headline/33373": {
    "desc": "東京・清澄白河の東京都現代美術館で、国内最大規模のアートブックフェア「TOKYO ART BOOK FAIR」が開催される。第16回となる今回は、1月21日〜24日、1月29日〜3…",
    "img": "https://bt.imgix.net/magazine/33373/main/1795681227405_35322643a5cec621a6f8a754f3899152.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -73,11 +73,6 @@
   "https://bijutsutecho.com/magazine/news/headline/33420": {
    "desc": "イギリスの美術誌『ArtReview』が、現代アート界でもっとも影響力のある100組を選出する「Power 100」の2026年版を発表した。イブラヒム・マハマが2年連続で首位に立…",
    "img": "https://bt.imgix.net/magazine/33420/main/1796270066207_0757082398c546172a77774874a732b8.png?v=10&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/headline/33422": {
-   "desc": "リモワが次世代のデザイナーを育成する「RIMOWA Design Prize（リモワ デザイン プライズ）」の第5回開催を発表した。今回は初のグローバル開催となり、日本からは武蔵野…",
-   "img": "https://bt.imgix.net/magazine/33422/main/1796280593180_ab588593f99c2b7afd9c4449123c3216.jpg?v=2&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/headline/33428": {

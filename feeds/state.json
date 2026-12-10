@@ -575,6 +575,11 @@
    "img": "https://images.newswitch.jp/images/75d16a2d-45b4-4639-8707-fc3fff4532c8.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/50868": {
+   "desc": "日本キヤリアが、データセンター（ＤＣ）向けの冷却機器で攻勢をかけている。親会社の米キヤリアがグローバル展開してきた大型空冷式スクリューチラー（循環液温調装置）を国内市場に導入。一方、以前から日本展開し...",
+   "img": "https://images.newswitch.jp/images/eab255cb-b22b-461f-b3d0-9a445a95d4fb.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/50994": {
    "desc": "岩手県奥州市が新しい工業団地を開発することが明らかになった。２０３０年度の分譲開始を予定する。整備面積は９万２０００平方メートルになる。同市や周辺地域には東京エレクトロンやトヨタ自動車、キオクシアとい...",
    "img": "https://images.newswitch.jp/images/fd4aca8e-4ad4-457e-aa3e-4669b0d11950.jpg",
@@ -831,6 +836,7 @@
  "monoque": {},
  "newswitch": {
   "https://newswitch.jp/p/50774": "2026-12-01T01:18:16.127914+09:00",
+  "https://newswitch.jp/p/50868": "2026-12-11T00:58:06.902270+09:00",
   "https://newswitch.jp/p/50994": "2026-12-05T07:02:14.077104+09:00",
   "https://newswitch.jp/p/50995": "2026-12-05T15:11:10.536955+09:00",
   "https://newswitch.jp/p/50998": "2026-12-05T06:01:47.559742+09:00",

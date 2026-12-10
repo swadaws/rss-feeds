@@ -65,11 +65,6 @@
    "img": "https://bt.imgix.net/magazine/33373/main/1795681227405_35322643a5cec621a6f8a754f3899152.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/headline/33384": {
-   "desc": "第61回ヴェネチア・ビエンナーレ国際美術展の観客投票による「ヴィジターズ・ライオン賞」が発表され、ニック・ケイヴとインド館が受賞した。国際審査員団の辞任を受けて設けられた同賞をめぐ…",
-   "img": "https://bt.imgix.net/magazine/33384/main/1795655735628_e44de3cb2ee5b26ced6bbea0ea22df64.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/headline/33388": {
    "desc": "2028年に開催される第62回ヴェネチア・ビエンナーレ国際美術展の芸術監督に、フール・アル・カシミが就任することが発表された。シャルジャ・ビエンナーレを長年牽引し、国際芸術祭「あい…",
    "img": "https://bt.imgix.net/magazine/33388/main/1795740922697_cd342a7b337987e345b1971888a46623.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -135,11 +130,6 @@
    "img": "https://bt.imgix.net/magazine/33405/main/1796086868534_8c2225a8f0dd5688f566fc1e9de97356.jpg?v=27&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/report/33412": {
-   "desc": "栃木県の小山市立車屋美術館で、1980年代より彫刻の本質を問い続けてきた彫刻家・伊藤誠の個展「伊藤誠 遅延幾何学―夢を見るための機械2―」が開催されている。会期は9月19日〜12月…",
-   "img": "https://bt.imgix.net/magazine/33412/main/1796306531292_9b7ef971b0d6d89826379c1aa26fdd46.jpg?v=24&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/report/33426": {
    "desc": "2015年にブリュッセル首都圏政府が取得した旧シトロエン工場を、近現代美術と複合的な文化活動の拠点へと再生するKANAL（カナル）。市民や観光客に開かれた公共施設でありながら、世界…",
    "img": "https://bt.imgix.net/magazine/33426/main/1796345720555_7077ef689eb824a3302e8dadd9e65988.jpg?v=19&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -148,6 +138,11 @@
   "https://bijutsutecho.com/magazine/news/report/33429": {
    "desc": "2027年のヴェネチア・ビエンナーレ国際建築展で総合キュレーターを務める中国の建築家、ワン・シュウとルー・ウェンユー。その日本初となる本格的な展覧会「建築すなわち庭」が、東京・神宮…",
    "img": "https://bt.imgix.net/magazine/33429/main/1796371052829_52375b1356d9b9ac48cff14f88c0047d.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/report/33430": {
+   "desc": "青森県の十和田市現代美術館で「スティーヴ・ビショップ 建物をめぐる3つのフィルム」展が開幕した。会期は2027年3月31日まで。会場の様子をレポートする。",
+   "img": "https://bt.imgix.net/magazine/33430/main/1796818411807_55f1a2da11b62156a39ee1720a8751b4.jpg?v=35&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/report/33431": {

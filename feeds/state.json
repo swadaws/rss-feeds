@@ -165,11 +165,6 @@
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/10/27154130/794ab17d0c2e588ede536303fb97d8be.jpg",
    "tries": 0
   },
-  "https://fashionpost.jp/news/405882": {
-   "desc": "髙橋大雅による T.T (ティー・ティー) が、T.T WOMEN を扱う新たな拠点「T.T 御所南」をオープン。同店舗には立礼茶室「然美 御所南」が併設し、衣服を起点に茶の文化や建築、工芸、アートが同じ屋根の下に集う。",
-   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/10/30163419/T.T-Gosho-Minami_01-1.jpg",
-   "tries": 0
-  },
   "https://fashionpost.jp/news/406298": {
    "desc": "11月6日(金)まで、Giorgio Armani (ジョルジオアルマーニ) 表参道店にてポップインイベントを開催中。 Kith (キス) とのコラボレーション第3弾となる最新メンズウェアコレクション、「DREAMS OF THE DUNE」をいち早く体験できる。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/02162218/261016GA12174-1-e1793604154818.jpg",
@@ -448,6 +443,11 @@
   "https://fashionpost.jp/news/409795": {
    "desc": "C.P. COMPANY (C.P. カンパニー) が、「DOWN SHIELD LENS HOODED PUFFER (ダウンシールドレンズフーデッドパファー)」の日本オリジナルビジュアルを制作。 モデルにアーティストの IO (イオ) が起用された。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/08185443/CP_Company_IO_visual_5-1-e1796723699709.jpg",
+   "tries": 0
+  },
+  "https://fashionpost.jp/news/409964": {
+   "desc": "Tremaine Emory (トレマイン・エモリー) が手がける Denim Tears (デニム ティアーズ) と Timberland (ティンバーランド) が初のコラボレーションコレクションを発表。エモリーが育ったニューヨークの街とコミュニティを着想源に、アイコニックな6インチブーツをはじめ、デニムやレザーのアイテムを展開する。12月11日 (金) より Denim Tears のポップアップストアおよび Dover Street Market Ginza (ドーバー ストリート マーケット ギンザ) などで先行発売され、12月16日 (水) より Timberland の公式オンライ…",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/10222547/F26_TBL_DT_Shaniqwa_Group-1.jpg",
    "tries": 0
   },
   "https://monoque.jp/news/128e6c2137d9bb6b1351c86f443754aa83d70015/": {

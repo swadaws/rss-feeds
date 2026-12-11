@@ -5,7 +5,17 @@
 <link>https://newswitch.jp/articles/latest</link>
 <description>ニュースイッチの新着記事一覧（非公式RSS、日付は初回検出時刻で代用）</description>
 <language>ja</language>
-<lastBuildDate>Fri, 11 Dec 2026 14:54:18 +0900</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 17:02:45 +0900</lastBuildDate>
+<item>
+<title>原油の中東依存なお… “脱ホルムズ” 進むも、調達多角化への道遠く</title>
+<link>https://newswitch.jp/p/51056</link>
+<guid isPermaLink="true">https://newswitch.jp/p/51056</guid>
+<pubDate>Fri, 11 Dec 2026 17:02:45 +0900</pubDate>
+<category>脱ホルムズ</category>
+<description>&lt;img src="https://images.newswitch.jp/images/f4bdcef9-aebf-41bf-be26-cd1dd22b9c06.jpg" alt=""&gt;&lt;p&gt;「平時のうちに薄くあまねく負担してもらったもので、有事になっても慌てないようにする建て付け。有事の平時化ということで賛同している」。石油連盟の木藤俊一会長は２日に国会で成立した「原油等調達多角化法」に...&lt;/p&gt;&lt;p&gt;脱ホルムズ&lt;/p&gt;</description>
+<media:content url="https://images.newswitch.jp/images/f4bdcef9-aebf-41bf-be26-cd1dd22b9c06.jpg" medium="image"/>
+<media:thumbnail url="https://images.newswitch.jp/images/f4bdcef9-aebf-41bf-be26-cd1dd22b9c06.jpg"/>
+</item>
 <item>
 <title>中高層鉄骨オフィスを木質化へ…大林組、2時間耐火被覆を開発</title>
 <link>https://newswitch.jp/p/51051</link>
@@ -295,16 +305,6 @@
 <description>&lt;img src="https://images.newswitch.jp/images/1537dd9b-1690-4ac2-8a57-6a192d09ae42.jpg" alt=""&gt;&lt;p&gt;日本自動車輸入組合（ＪＡＩＡ）がまとめた１１月の外国メーカー車新規登録台数によると、電気自動車（ＥＶ）比率が前年同月比１２・３ポイント増の２５・２％となり単月で過去最高となった。米テスラが販売台数を大...&lt;/p&gt;&lt;p&gt;テスラ&lt;/p&gt;</description>
 <media:content url="https://images.newswitch.jp/images/1537dd9b-1690-4ac2-8a57-6a192d09ae42.jpg" medium="image"/>
 <media:thumbnail url="https://images.newswitch.jp/images/1537dd9b-1690-4ac2-8a57-6a192d09ae42.jpg"/>
-</item>
-<item>
-<title>ダイヘン、半導体搬送機に本格参入…年50式販売へ</title>
-<link>https://newswitch.jp/p/51020</link>
-<guid isPermaLink="true">https://newswitch.jp/p/51020</guid>
-<pubDate>Tue, 08 Dec 2026 16:39:18 +0900</pubDate>
-<category>半導体</category>
-<description>&lt;img src="https://images.newswitch.jp/images/0e87e613-3b16-4261-80f2-86d47c3c0776.jpg" alt=""&gt;&lt;p&gt;ダイヘンは半導体製造での先端パッケージ用基板搬送装置（ＥＦＥＭ）市場に本格参入する。可搬質量２０キログラムのパネル搬送ロボットを装置内に組み込むことで、大型・重量化が進む先端パッケージ用角形パネルに対...&lt;/p&gt;&lt;p&gt;半導体&lt;/p&gt;</description>
-<media:content url="https://images.newswitch.jp/images/0e87e613-3b16-4261-80f2-86d47c3c0776.jpg" medium="image"/>
-<media:thumbnail url="https://images.newswitch.jp/images/0e87e613-3b16-4261-80f2-86d47c3c0776.jpg"/>
 </item>
 </channel>
 </rss>

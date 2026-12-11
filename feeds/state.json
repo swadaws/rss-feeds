@@ -70,11 +70,6 @@
    "img": "https://bt.imgix.net/magazine/33373/main/1795681227405_35322643a5cec621a6f8a754f3899152.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/headline/33388": {
-   "desc": "2028年に開催される第62回ヴェネチア・ビエンナーレ国際美術展の芸術監督に、フール・アル・カシミが就任することが発表された。シャルジャ・ビエンナーレを長年牽引し、国際芸術祭「あい…",
-   "img": "https://bt.imgix.net/magazine/33388/main/1795740922697_cd342a7b337987e345b1971888a46623.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/headline/33428": {
    "desc": "『美術手帖』2027年1月号「なぬもかぬも」特集が12月7日に発売される。青森県立美術館での志賀理江子の個展を契機に、志賀、山内明美、奥脇嵩大の責任編集で、震災から15年の東北にお…",
    "img": "https://bt.imgix.net/magazine/33428/main/1796362528025_60d9d3499e6768606c905aca38379c40.jpg?v=4&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -88,6 +83,11 @@
   "https://bijutsutecho.com/magazine/news/promotion/33401": {
    "desc": "富山県美術館が3年に一度開催する国際公募ポスター展「第15回世界ポスタートリエンナーレトヤマ 2027（IPT2027）」の作品募集が、2027年1月14日〜3月12日に行われる。…",
    "img": "https://bt.imgix.net/magazine/33401/main/1796023761292_b3df76e894006c30c1b522dc38667723.png?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/report/33272": {
+   "desc": "大阪・吹田の国立民族学博物館で、特別展・令和8年度アイヌ工芸品展「沙流川（さるがわ）に生きる ──サルンクㇽの近代 Nupursar kotan ta: sinrit orwano…",
+   "img": "https://bt.imgix.net/magazine/33272/main/1793346187755_1a2d87dd284059a0260c4bbdcd2f2a39.jpg?v=48&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/report/33293": {
@@ -113,11 +113,6 @@
   "https://bijutsutecho.com/magazine/news/report/33398": {
    "desc": "群馬県の太田市美術館・図書館で、近藤聡乃の個展「近藤聡乃 夢のタイトル」が開幕した。会期は2027年1月24日まで。会場の様子をレポートする。",
    "img": "https://bt.imgix.net/magazine/33398/main/1796004136777_866a2a5b697be36da79e02ee6e0b46b7.jpg?v=34&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/report/33405": {
-   "desc": "大阪・中之島にある国立国際美術館で、言語や文化の交わる「コンタクト・ゾーン」に目をむける特別展「コトバの重なる場所」が開幕した。会期は2027年3月14日まで。会場の様子をレポート…",
-   "img": "https://bt.imgix.net/magazine/33405/main/1796086868534_8c2225a8f0dd5688f566fc1e9de97356.jpg?v=27&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/report/33426": {
@@ -570,19 +565,9 @@
    "img": "https://images.newswitch.jp/images/eab255cb-b22b-461f-b3d0-9a445a95d4fb.jpg",
    "tries": 0
   },
-  "https://newswitch.jp/p/51000": {
-   "desc": "AI画像解析で点検支援も視野 ＪＲ東日本は新幹線車両ベースなどでの設備検査・点検のリモート化を始めた。２０２６年度から車両ベースや変電所にドローンドックを設け、ドローンを日中帯に遠隔操作で自動飛行させ、...",
-   "img": "https://images.newswitch.jp/images/8476a250-7c5b-44d5-9ae7-6f46ce0d5633.jpg",
-   "tries": 0
-  },
   "https://newswitch.jp/p/51001": {
    "desc": "半導体薄膜の成長可視化 放射光で非破壊3D計測 量子科学技術研究開発機構（ＱＳＴ）の関西光量子科学研究所（関西研）が、先端計測の立場から半導体業界での存在感を高めている。大型放射光施設「ＳＰｒｉｎｇ－...",
    "img": "https://images.newswitch.jp/images/e84b85a2-063e-45a3-85b2-171eb429275e.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51006": {
-   "desc": "ベトナム電気自動車（ＥＶ）メーカーのビンファストは、日産自動車と独メルセデス・ベンツが折半出資していたメキシコ・アグアスカリエンテス州の合弁工場「ＣＯＭＰＡＳ（コンパス）」の全株式を取得すると発表した...",
-   "img": "https://images.newswitch.jp/images/f8644f4a-0449-4d0c-a0ef-fcf3cf7652ed.jpg",
    "tries": 0
   },
   "https://newswitch.jp/p/51009": {
@@ -795,6 +780,11 @@
    "img": "https://images.newswitch.jp/images/83644e32-df66-48d0-9886-a8e8785aeb0d.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/51051": {
+   "desc": "大林組は中高層鉄骨造オフィスの柱・梁（はり）を木質化する耐火被覆工法「Ｏ・Ｍｅｇａ Ｗｏｏｄ Ｘ」で、角形鋼管柱を木材で被覆する「Ｏ・Ｍｅｇａ Ｗｏｏｄ Ｘコラム」と、鉄骨梁を木質化する「Ｏ・Ｍｅｇａ...",
+   "img": "https://images.newswitch.jp/images/035e25b0-9a2c-4628-b6c6-a8eb28451b9f.png",
+   "tries": 0
+  },
   "https://newswitch.jp/p/51052": {
    "desc": "ＪＲ東海は２０２９年春、飯田線と身延線で特別列車（イメージ）の運行を始める。現行の３７３系電車（３両）１編成を全面改装し、車窓から四季折々の風景を楽しむ事ができる観光列車とする計画。 飯田線と身延線...",
    "img": "https://images.newswitch.jp/images/edd1d0be-90a7-4813-b469-db7ff242d3d4.jpg",
@@ -808,6 +798,11 @@
   "https://newswitch.jp/p/51054": {
    "desc": "ＡＣＳＬは設計・製造・検査を国内で手がけるドローン向け「純国産バッテリー」の開発に着手した。新エネルギー・産業技術総合開発機構（ＮＥＤＯ）の経済安全保障重要技術育成プログラムの一環。中国依存度が高いバ...",
    "img": "https://images.newswitch.jp/images/85b409fb-04ca-4b72-bae3-1e0d550d333d.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51055": {
+   "desc": "クラボウは寝屋川工場（大阪府寝屋川市）に、半導体製造装置向け高機能樹脂を生産する新棟（イメージ）を建設する。投資額は約４５億円。２０２８年９月の稼働を予定する。ＡＩ（人工知能）やデータンセンター関連市...",
+   "img": "https://images.newswitch.jp/images/d11fafb1-6f48-41aa-9b54-e74f4b2b0ef9.png",
    "tries": 0
   },
   "https://newswitch.jp/p/51060": {
@@ -827,9 +822,7 @@
  "newswitch": {
   "https://newswitch.jp/p/50774": "2026-12-01T01:18:16.127914+09:00",
   "https://newswitch.jp/p/50868": "2026-12-11T00:58:06.902270+09:00",
-  "https://newswitch.jp/p/51000": "2026-12-06T06:57:50.615419+09:00",
   "https://newswitch.jp/p/51001": "2026-12-06T14:17:17.553393+09:00",
-  "https://newswitch.jp/p/51006": "2026-12-06T06:57:50.615419+09:00",
   "https://newswitch.jp/p/51009": "2026-12-07T06:59:15.398514+09:00",
   "https://newswitch.jp/p/51010": "2026-12-07T12:13:42.087672+09:00",
   "https://newswitch.jp/p/51011": "2026-12-07T06:00:28.515294+09:00",
@@ -872,9 +865,11 @@
   "https://newswitch.jp/p/51048": "2026-12-10T06:20:25.283492+09:00",
   "https://newswitch.jp/p/51049": "2026-12-11T06:32:50.876154+09:00",
   "https://newswitch.jp/p/51050": "2026-12-11T06:32:50.876154+09:00",
+  "https://newswitch.jp/p/51051": "2026-12-11T12:53:18.572297+09:00",
   "https://newswitch.jp/p/51052": "2026-12-11T06:32:50.876154+09:00",
   "https://newswitch.jp/p/51053": "2026-12-11T06:32:50.876154+09:00",
   "https://newswitch.jp/p/51054": "2026-12-11T06:32:50.876154+09:00",
+  "https://newswitch.jp/p/51055": "2026-12-11T12:53:18.572297+09:00",
   "https://newswitch.jp/p/51060": "2026-12-11T06:32:50.876154+09:00",
   "https://newswitch.jp/p/51061": "2026-12-11T06:32:50.876154+09:00"
  },

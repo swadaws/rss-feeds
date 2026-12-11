@@ -55,6 +55,11 @@
    "img": "https://bt.imgix.net/magazine/33438/main/1796720968211_78652cb2c6b060dfcdf8e2d45c91cb12.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
+  "https://bijutsutecho.com/magazine/news/exhibition/33440": {
+   "desc": "今週から来週にかけて閉幕／開幕する展覧会のなかから、とくに注目したいものをピックアップしてお届け。なお、最新情報は各館公式サイトを参照してほしい。",
+   "img": "https://bt.imgix.net/magazine/33440/main/1796831163973_dc7612595616f88f733d4d8ae78d69d8.jpg?v=42&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
   "https://bijutsutecho.com/magazine/news/exhibition/33444": {
    "desc": "京都芸術センターで、写真家・アーティストの金サジが企画する展覧会「サハリンアンソロジー」が開催される。日本、朝鮮半島、ロシアの歴史と文化が交差するサハリンを舞台に、写真や映像、音声…",
    "img": "https://bt.imgix.net/magazine/33444/main/1796876497153_ea8a186ff17b4333031f770d02bef49d.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -68,11 +73,6 @@
   "https://bijutsutecho.com/magazine/news/headline/33388": {
    "desc": "2028年に開催される第62回ヴェネチア・ビエンナーレ国際美術展の芸術監督に、フール・アル・カシミが就任することが発表された。シャルジャ・ビエンナーレを長年牽引し、国際芸術祭「あい…",
    "img": "https://bt.imgix.net/magazine/33388/main/1795740922697_cd342a7b337987e345b1971888a46623.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/headline/33420": {
-   "desc": "イギリスの美術誌『ArtReview』が、現代アート界でもっとも影響力のある100組を選出する「Power 100」の2026年版を発表した。イブラヒム・マハマが2年連続で首位に立…",
-   "img": "https://bt.imgix.net/magazine/33420/main/1796270066207_0757082398c546172a77774874a732b8.png?v=10&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/headline/33428": {
@@ -103,11 +103,6 @@
   "https://bijutsutecho.com/magazine/news/report/33365": {
    "desc": "東京・高輪ゲートウェイのMoN Takanawa: The Museum of Narratives（Box1500）で、「Feel the Sound」展が開幕した。会期は202…",
    "img": "https://bt.imgix.net/magazine/33365/main/1795095608372_a63c33f5860ae7a16763cd18e47aa1a5.jpg?v=32&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/report/33368": {
-   "desc": "東京・恵比寿の東京都写真美術館で、「ふたたびくみたてる 日本の新進作家 vol. 23」展が2027年1月17日まで開催されている。会場の様子をレポートする。",
-   "img": "https://bt.imgix.net/magazine/33368/main/1795140552703_2e2eaca20ef99956d537d1926922881a.jpg?v=31&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/report/33379": {

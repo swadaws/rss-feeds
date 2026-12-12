@@ -5,11 +5,6 @@
    "img": "https://bt.imgix.net/magazine/33382/main/1795619862926_67cf3f6aae0cd155528a51e3c7c2fc84.jpg?v=10&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/exhibition/33391": {
-   "desc": "神奈川県箱根町のポーラ美術館で、開館25周年記念企画展の第3弾「オリヴァー・ビア：The Cave」が開催される。会期は2027年12月11日〜2028年5月（予定）。",
-   "img": "https://bt.imgix.net/magazine/33391/main/1795749713333_91d8743897e0237c007a015efd9e26b7.jpg?v=12&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/exhibition/33394": {
    "desc": "千葉県にある千葉市美術館で、企画展「八木一夫、その家族」が開催される。会期は12月9日〜2027年2月11日。",
    "img": "https://bt.imgix.net/magazine/33394/main/1796603942270_d7cb6e7ff83191884c002d69056a1a81.jpg?v=8&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -105,11 +100,6 @@
    "img": "https://bt.imgix.net/magazine/33398/main/1796004136777_866a2a5b697be36da79e02ee6e0b46b7.jpg?v=34&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/report/33429": {
-   "desc": "2027年のヴェネチア・ビエンナーレ国際建築展で総合キュレーターを務める中国の建築家、ワン・シュウとルー・ウェンユー。その日本初となる本格的な展覧会「建築すなわち庭」が、東京・神宮…",
-   "img": "https://bt.imgix.net/magazine/33429/main/1796371052829_52375b1356d9b9ac48cff14f88c0047d.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/report/33430": {
    "desc": "青森県の十和田市現代美術館で「スティーヴ・ビショップ 建物をめぐる3つのフィルム」展が開幕した。会期は2027年3月31日まで。会場の様子をレポートする。",
    "img": "https://bt.imgix.net/magazine/33430/main/1796818411807_55f1a2da11b62156a39ee1720a8751b4.jpg?v=35&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -118,6 +108,11 @@
   "https://bijutsutecho.com/magazine/news/report/33431": {
    "desc": "アートチーム・目［mé］によるプロジェクト《まさゆめ》が、12月5日朝、東京・代々木公園に登場した。5年ぶりの再展示をレポートする。",
    "img": "https://bt.imgix.net/magazine/33431/main/1796440342274_16ced7cda90c2a46a8f136c466f0f77b.jpg?v=10&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/report/33434": {
+   "desc": "広島県の広島市現代美術館で、呉市出身のアーティスト・千崎千恵夫（1953〜）の個展「眼差しの奥にむかって」が開催されている。会期は12月13日まで。会場の様子をレポートする。",
+   "img": "https://bt.imgix.net/magazine/33434/main/1796956734918_db3b9c67562fe2c1d5ff01e0fad4288b.jpg?v=24&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/report/33451": {
@@ -555,26 +550,6 @@
    "img": "https://images.newswitch.jp/images/eab255cb-b22b-461f-b3d0-9a445a95d4fb.jpg",
    "tries": 0
   },
-  "https://newswitch.jp/p/51010": {
-   "desc": "日東電工は３日、半導体チップ搭載用の薄型基板の事業化に向けて４２０億円投資すると発表した。薄型基板の量産に向けて、シャープから取得公表済みの津市の工場を活用。２０２７年度下期から順次稼働させ、２９年度...",
-   "img": "https://images.newswitch.jp/images/68be2df3-5075-4561-9d1c-a7c44ca3d4e1.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51013": {
-   "desc": "楽天は「残価設定」提案 ＮＴＴドコモやＫＤＤＩ、ソフトバンクは携帯通信サービスの値引き規制見直しを議論する総務省の有識者会議で、通信料金に応じた端末値引きを要望した。現状は料金プランや契約期間に関係な...",
-   "img": "https://images.newswitch.jp/images/5683bf0a-34b0-4db8-9a02-ec3fb4bb533e.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51016": {
-   "desc": "避難所兼ね遊休地活用 大東建託は移設可能なトレーラーハウスを活用した「トレーラーホテル事業」に乗り出した。建築確認が不要な車両を使うことで、通常の建築が難しい変形地や遊休地などを利用。観光需要の創出と...",
-   "img": "https://images.newswitch.jp/images/c59f51db-3679-4028-b299-67d67296d001.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51018": {
-   "desc": "ＢＡＮＤＡＩ ＳＰＩＲＩＴＳ（東京都港区、榊原博社長）は、２０２１年から「ガンプラリサイクルプロジェクト」を推進する。ガンダムシリーズのプラモデル「ガンプラ」を商品の一部や全体にリサイクル素材を使った...",
-   "img": "https://images.newswitch.jp/images/e311c89f-7e4f-4889-b58a-be136f316250.png",
-   "tries": 0
-  },
   "https://newswitch.jp/p/51019": {
    "desc": "供給網維持の支援が必要 政府が原子力発電所の建て替えに踏み出す。２０４０年代までに約２―５基（約２２０万キロ―５５０万キロワット）を想定し、データセンター（ＤＣ）などの増加に伴う電...",
    "img": "https://images.newswitch.jp/images/fd4aca8e-4ad4-457e-aa3e-4669b0d11950.jpg",
@@ -804,6 +779,26 @@
    "desc": "正栄電設工業（北九州市小倉北区、川端秀人代表取締役）は、電気工事士の人手不足が続く中、２０２６年の社員の定着者を２３年比で約７割増やした。２６年から年間休日を１２０日（以前は１００日）確保したほか、独...",
    "img": "https://images.newswitch.jp/images/4e33585f-976f-456e-9a07-4ddc0d977ebd.jpg",
    "tries": 0
+  },
+  "https://newswitch.jp/p/51065": {
+   "desc": "免許返納後の高齢者向け 西川精機製作所（東京都江戸川区、西川喜久代表取締役）は、２０２７年度に４輪の特定小型原動機付き自転車「ＢｌｕｅＪａｙ（ブルージェー）」を全国で製造・販売するための基盤整備を本格...",
+   "img": "https://images.newswitch.jp/images/990398aa-302e-4a80-8a7d-24b079abb10b.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51067": {
+   "desc": "大林組は車載用途での使用を終えた燃料電池車（ＦＣＶ）用高圧水素タンク（写真）について、地下雨水貯留槽としての再利用を目的とする試験で、従来のプラスチック製地下雨水貯留槽より深い位置への適用可能性を確認...",
+   "img": "https://images.newswitch.jp/images/59c872f1-a86c-4db0-95d3-ec01abaf2ecf.png",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51068": {
+   "desc": "ロームはＡＩ（人工知能）サーバーの光通信向けシリコンキャパシターを開発し、量産を始めた。ＩＣの電源端子近くに置いてノイズを抑えるデカップリング用途に対応。配線の工夫により、抵抗成分を競合品比９分の１の...",
+   "img": "https://images.newswitch.jp/images/11c50234-da45-4016-85de-f2eeb5a0ed3f.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51070": {
+   "desc": "ロジスネクストは有人運転に簡単に切り替えられるレーザー誘導方式の無人フォークリフト（ＡＧＦ）を発売した。通常は無人で運用し、緊急時などには作業者が搭乗して操作できる。安全性が重視される工場や物流倉庫向...",
+   "img": "https://images.newswitch.jp/images/48996943-580c-43b7-9c05-6685a9aa9039.jpg",
+   "tries": 0
   }
  },
  "bijutsutecho": {},
@@ -812,10 +807,6 @@
  "newswitch": {
   "https://newswitch.jp/p/50774": "2026-12-01T01:18:16.127914+09:00",
   "https://newswitch.jp/p/50868": "2026-12-11T00:58:06.902270+09:00",
-  "https://newswitch.jp/p/51010": "2026-12-07T12:13:42.087672+09:00",
-  "https://newswitch.jp/p/51013": "2026-12-07T06:59:15.398514+09:00",
-  "https://newswitch.jp/p/51016": "2026-12-07T12:13:42.087672+09:00",
-  "https://newswitch.jp/p/51018": "2026-12-07T17:55:50.786584+09:00",
   "https://newswitch.jp/p/51019": "2026-12-08T07:16:19.072837+09:00",
   "https://newswitch.jp/p/51020": "2026-12-08T16:39:18.324430+09:00",
   "https://newswitch.jp/p/51021": "2026-12-08T07:16:19.072837+09:00",
@@ -861,7 +852,11 @@
   "https://newswitch.jp/p/51061": "2026-12-11T06:32:50.876154+09:00",
   "https://newswitch.jp/p/51062": "2026-12-12T14:45:00.683600+09:00",
   "https://newswitch.jp/p/51063": "2026-12-12T14:45:00.683600+09:00",
-  "https://newswitch.jp/p/51064": "2026-12-12T06:23:30.007325+09:00"
+  "https://newswitch.jp/p/51064": "2026-12-12T06:23:30.007325+09:00",
+  "https://newswitch.jp/p/51065": "2026-12-13T06:20:33.227566+09:00",
+  "https://newswitch.jp/p/51067": "2026-12-13T06:20:33.227566+09:00",
+  "https://newswitch.jp/p/51068": "2026-12-13T06:20:33.227566+09:00",
+  "https://newswitch.jp/p/51070": "2026-12-13T06:20:33.227566+09:00"
  },
  "uomo": {}
 }

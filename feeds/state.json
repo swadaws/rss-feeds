@@ -5,11 +5,6 @@
    "img": "https://bt.imgix.net/magazine/33382/main/1795619862926_67cf3f6aae0cd155528a51e3c7c2fc84.jpg?v=10&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/exhibition/33390": {
-   "desc": "神奈川県箱根町のポーラ美術館で、開館25周年記念企画展の第2弾「リフレクション―アートは世界を映しだす：印象派から現代美術」が開催される。会期は2027年4月27日〜11月25日。",
-   "img": "https://bt.imgix.net/magazine/33390/main/1795747352086_55c06f9550675ff445941ada43cfa951.jpg?v=11&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/exhibition/33391": {
    "desc": "神奈川県箱根町のポーラ美術館で、開館25周年記念企画展の第3弾「オリヴァー・ビア：The Cave」が開催される。会期は2027年12月11日〜2028年5月（予定）。",
    "img": "https://bt.imgix.net/magazine/33391/main/1795749713333_91d8743897e0237c007a015efd9e26b7.jpg?v=12&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -65,14 +60,9 @@
    "img": "https://bt.imgix.net/magazine/33444/main/1796876497153_ea8a186ff17b4333031f770d02bef49d.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/headline/33373": {
-   "desc": "東京・清澄白河の東京都現代美術館で、国内最大規模のアートブックフェア「TOKYO ART BOOK FAIR」が開催される。第16回となる今回は、1月21日〜24日、1月29日〜3…",
-   "img": "https://bt.imgix.net/magazine/33373/main/1795681227405_35322643a5cec621a6f8a754f3899152.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/headline/33428": {
-   "desc": "『美術手帖』2027年1月号「なぬもかぬも」特集が12月7日に発売される。青森県立美術館での志賀理江子の個展を契機に、志賀、山内明美、奥脇嵩大の責任編集で、震災から15年の東北にお…",
-   "img": "https://bt.imgix.net/magazine/33428/main/1796362528025_60d9d3499e6768606c905aca38379c40.jpg?v=4&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+  "https://bijutsutecho.com/magazine/news/exhibition/33449": {
+   "desc": "フィンセント・ファン・ゴッホの晩年の画業に焦点を当てる「大ゴッホ展 アルルの跳ね橋」が2027年2月から28年1月にかけて、神戸市立博物館、福島県立美術館、上野の森美術館の各館で開…",
+   "img": "https://bt.imgix.net/magazine/33449/main/1796956358478_c9490df0c44094d39b31406a59c3d956.jpg?v=22&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/market/33439": {
@@ -115,11 +105,6 @@
    "img": "https://bt.imgix.net/magazine/33398/main/1796004136777_866a2a5b697be36da79e02ee6e0b46b7.jpg?v=34&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/report/33426": {
-   "desc": "2015年にブリュッセル首都圏政府が取得した旧シトロエン工場を、近現代美術と複合的な文化活動の拠点へと再生するKANAL（カナル）。市民や観光客に開かれた公共施設でありながら、世界…",
-   "img": "https://bt.imgix.net/magazine/33426/main/1796345720555_7077ef689eb824a3302e8dadd9e65988.jpg?v=19&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/report/33429": {
    "desc": "2027年のヴェネチア・ビエンナーレ国際建築展で総合キュレーターを務める中国の建築家、ワン・シュウとルー・ウェンユー。その日本初となる本格的な展覧会「建築すなわち庭」が、東京・神宮…",
    "img": "https://bt.imgix.net/magazine/33429/main/1796371052829_52375b1356d9b9ac48cff14f88c0047d.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -133,6 +118,11 @@
   "https://bijutsutecho.com/magazine/news/report/33431": {
    "desc": "アートチーム・目［mé］によるプロジェクト《まさゆめ》が、12月5日朝、東京・代々木公園に登場した。5年ぶりの再展示をレポートする。",
    "img": "https://bt.imgix.net/magazine/33431/main/1796440342274_16ced7cda90c2a46a8f136c466f0f77b.jpg?v=10&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/report/33451": {
+   "desc": "中国・上海の上海外灘美術館で、ウォン・キット・イーとジョタ・モンバサの個展が同時開催されている。カラオケとオペラをそれぞれ出発点とし、美術館の空間や機能を変容させるふたつの展覧会を…",
+   "img": "https://bt.imgix.net/magazine/33451/main/1796970425986_b3f746c9ee4d437a935a7b2f3d8e83c1.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://fashionpost.jp/news/404863": {

@@ -555,19 +555,9 @@
    "img": "https://images.newswitch.jp/images/eab255cb-b22b-461f-b3d0-9a445a95d4fb.jpg",
    "tries": 0
   },
-  "https://newswitch.jp/p/51009": {
-   "desc": "タキロンシーアイ（東京都港区、福田祐士社長）は、一つの粒子で核（コア）とそれを包む殻（シェル）の素材が異なるコアシェル構造を持つ銅と鉄、ニッケルの三元系合金粒子を開発した。高い導電性と耐久性を持ち、導...",
-   "img": "https://images.newswitch.jp/images/00f07e85-deb2-4d44-9818-cb18be5c559c.jpg",
-   "tries": 0
-  },
   "https://newswitch.jp/p/51010": {
    "desc": "日東電工は３日、半導体チップ搭載用の薄型基板の事業化に向けて４２０億円投資すると発表した。薄型基板の量産に向けて、シャープから取得公表済みの津市の工場を活用。２０２７年度下期から順次稼働させ、２９年度...",
    "img": "https://images.newswitch.jp/images/68be2df3-5075-4561-9d1c-a7c44ca3d4e1.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51012": {
-   "desc": "不満と期待渦巻く 東京大学の次期総長の選考は大きな波紋を呼んだ。教職員による意向投票で１位だった工学系研究科の染谷隆夫教授ではなく、２位の総合文化研究科の藤垣裕子教授が選ばれ、理由の説明が不十分との批...",
-   "img": "https://images.newswitch.jp/images/e7a54994-0cda-4913-9f5e-b23a386304fa.jpg",
    "tries": 0
   },
   "https://newswitch.jp/p/51013": {
@@ -800,6 +790,16 @@
    "img": "https://images.newswitch.jp/images/1ca0daee-8b56-448f-b407-75bf4345b8e7.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/51062": {
+   "desc": "先進後工程向け・AI活用 東京・有明の東京ビッグサイトで開催中の半導体の国際展示会「セミコン・ジャパン２０２６」では、半導体製造装置メーカー各社が先進後工程への対応やＡＩ（人工知能）の活用など、半導体デ...",
+   "img": "https://images.newswitch.jp/images/0d32e2dd-091c-4d09-a1fd-304027a5caa9.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51063": {
+   "desc": "米ＩＢＭは量子プロセッサー「ＩＢＭ Ｑｕａｎｔｕｍ Ｎｉｇｈｔｈａｗｋ（クオンタム・ナイトホーク）の最新版「同ｒ３」を投入した。現行の高速アーキテクチャー（設計概念）と計算品質を維持しながら、５２０量...",
+   "img": "https://images.newswitch.jp/images/7e7c4136-2923-4432-a635-acefe6d56570.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/51064": {
    "desc": "正栄電設工業（北九州市小倉北区、川端秀人代表取締役）は、電気工事士の人手不足が続く中、２０２６年の社員の定着者を２３年比で約７割増やした。２６年から年間休日を１２０日（以前は１００日）確保したほか、独...",
    "img": "https://images.newswitch.jp/images/4e33585f-976f-456e-9a07-4ddc0d977ebd.jpg",
@@ -812,9 +812,7 @@
  "newswitch": {
   "https://newswitch.jp/p/50774": "2026-12-01T01:18:16.127914+09:00",
   "https://newswitch.jp/p/50868": "2026-12-11T00:58:06.902270+09:00",
-  "https://newswitch.jp/p/51009": "2026-12-07T06:59:15.398514+09:00",
   "https://newswitch.jp/p/51010": "2026-12-07T12:13:42.087672+09:00",
-  "https://newswitch.jp/p/51012": "2026-12-07T06:59:15.398514+09:00",
   "https://newswitch.jp/p/51013": "2026-12-07T06:59:15.398514+09:00",
   "https://newswitch.jp/p/51016": "2026-12-07T12:13:42.087672+09:00",
   "https://newswitch.jp/p/51018": "2026-12-07T17:55:50.786584+09:00",
@@ -861,6 +859,8 @@
   "https://newswitch.jp/p/51059": "2026-12-12T06:23:30.007325+09:00",
   "https://newswitch.jp/p/51060": "2026-12-11T06:32:50.876154+09:00",
   "https://newswitch.jp/p/51061": "2026-12-11T06:32:50.876154+09:00",
+  "https://newswitch.jp/p/51062": "2026-12-12T14:45:00.683600+09:00",
+  "https://newswitch.jp/p/51063": "2026-12-12T14:45:00.683600+09:00",
   "https://newswitch.jp/p/51064": "2026-12-12T06:23:30.007325+09:00"
  },
  "uomo": {}

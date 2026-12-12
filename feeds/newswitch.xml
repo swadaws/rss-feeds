@@ -5,7 +5,27 @@
 <link>https://newswitch.jp/articles/latest</link>
 <description>ニュースイッチの新着記事一覧（非公式RSS、日付は初回検出時刻で代用）</description>
 <language>ja</language>
-<lastBuildDate>Sat, 12 Dec 2026 12:41:06 +0900</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 14:45:01 +0900</lastBuildDate>
+<item>
+<title>アドバンテスト・ニコン・日立ハイテク…半導体製造装置、デバイス進化に応える価値訴求</title>
+<link>https://newswitch.jp/p/51062</link>
+<guid isPermaLink="true">https://newswitch.jp/p/51062</guid>
+<pubDate>Sat, 12 Dec 2026 14:45:00 +0900</pubDate>
+<category>半導体製造装置</category>
+<description>&lt;img src="https://images.newswitch.jp/images/0d32e2dd-091c-4d09-a1fd-304027a5caa9.jpg" alt=""&gt;&lt;p&gt;先進後工程向け・AI活用 東京・有明の東京ビッグサイトで開催中の半導体の国際展示会「セミコン・ジャパン２０２６」では、半導体製造装置メーカー各社が先進後工程への対応やＡＩ（人工知能）の活用など、半導体デ...&lt;/p&gt;&lt;p&gt;半導体製造装置&lt;/p&gt;</description>
+<media:content url="https://images.newswitch.jp/images/0d32e2dd-091c-4d09-a1fd-304027a5caa9.jpg" medium="image"/>
+<media:thumbnail url="https://images.newswitch.jp/images/0d32e2dd-091c-4d09-a1fd-304027a5caa9.jpg"/>
+</item>
+<item>
+<title>米IBM、量子プロセッサー拡充…来年にも1040量子ビット</title>
+<link>https://newswitch.jp/p/51063</link>
+<guid isPermaLink="true">https://newswitch.jp/p/51063</guid>
+<pubDate>Sat, 12 Dec 2026 14:45:00 +0900</pubDate>
+<category>量子プロセッサー</category>
+<description>&lt;img src="https://images.newswitch.jp/images/7e7c4136-2923-4432-a635-acefe6d56570.jpg" alt=""&gt;&lt;p&gt;米ＩＢＭは量子プロセッサー「ＩＢＭ Ｑｕａｎｔｕｍ Ｎｉｇｈｔｈａｗｋ（クオンタム・ナイトホーク）の最新版「同ｒ３」を投入した。現行の高速アーキテクチャー（設計概念）と計算品質を維持しながら、５２０量...&lt;/p&gt;&lt;p&gt;量子プロセッサー&lt;/p&gt;</description>
+<media:content url="https://images.newswitch.jp/images/7e7c4136-2923-4432-a635-acefe6d56570.jpg" medium="image"/>
+<media:thumbnail url="https://images.newswitch.jp/images/7e7c4136-2923-4432-a635-acefe6d56570.jpg"/>
+</item>
 <item>
 <title>東芝、モジュール型DCで攻勢かける…「ハイパースケーラーの関心が高い」</title>
 <link>https://newswitch.jp/p/51057</link>
@@ -285,26 +305,6 @@
 <description>&lt;img src="https://images.newswitch.jp/images/0f9b7811-2e86-465d-9ef7-7d10bfb81513.jpg" alt=""&gt;&lt;p&gt;東京科学大学の星直人大学院生と片瀬貴義教授らは、低温と常温で５００万倍電気抵抗が変わる半導体薄膜を開発した。室温では３次元の結晶構造、低温では２次元の層状構造をとる。層状構造では電気が流れにくく、抵抗...&lt;/p&gt;&lt;p&gt;半導体&lt;/p&gt;</description>
 <media:content url="https://images.newswitch.jp/images/0f9b7811-2e86-465d-9ef7-7d10bfb81513.jpg" medium="image"/>
 <media:thumbnail url="https://images.newswitch.jp/images/0f9b7811-2e86-465d-9ef7-7d10bfb81513.jpg"/>
-</item>
-<item>
-<title>柱･梁･壁に耐火被覆､工期3割削減…大和ハウスが吹き付けロボ小型化…｢業界最小･最軽量を実現した｣</title>
-<link>https://newswitch.jp/p/51036</link>
-<guid isPermaLink="true">https://newswitch.jp/p/51036</guid>
-<pubDate>Wed, 09 Dec 2026 07:08:07 +0900</pubDate>
-<category>吹き付けロボット</category>
-<description>&lt;img src="https://images.newswitch.jp/images/660a8bab-3fb8-4575-ab92-bff814b1eacb.png" alt=""&gt;&lt;p&gt;中・小規模施設向け移動式 大和ハウス工業はエス．ラボ（京都市伏見区）と連携し、従来よりも大幅に小型・軽量化した「耐火被覆吹き付けロボット」を開発した。現場作業に必要な移動性能と搬出...&lt;/p&gt;&lt;p&gt;吹き付けロボット&lt;/p&gt;</description>
-<media:content url="https://images.newswitch.jp/images/660a8bab-3fb8-4575-ab92-bff814b1eacb.png" medium="image"/>
-<media:thumbnail url="https://images.newswitch.jp/images/660a8bab-3fb8-4575-ab92-bff814b1eacb.png"/>
-</item>
-<item>
-<title>NECが新技術戦略､AI･宇宙など5領域注力…｢AIの社会実装と安全保障を強く打せ出せるのが当社の強み｣</title>
-<link>https://newswitch.jp/p/51034</link>
-<guid isPermaLink="true">https://newswitch.jp/p/51034</guid>
-<pubDate>Wed, 09 Dec 2026 07:08:07 +0900</pubDate>
-<category>ＮＥＣ</category>
-<description>&lt;img src="https://images.newswitch.jp/images/4c324712-2f90-4847-98b8-f0d1c8b748bf.jpg" alt=""&gt;&lt;p&gt;米クエラと量子分野で覚書 ＮＥＣは７日、２０３０年度までの５カ年中期経営計画で掲げる「ＡＩ（人工知能）の社会実装」と「新たな安全保障の技術実装」に向け、ＡＩ、ソフトウエア、オートノミー（自律化）、セキ...&lt;/p&gt;&lt;p&gt;ＮＥＣ&lt;/p&gt;</description>
-<media:content url="https://images.newswitch.jp/images/4c324712-2f90-4847-98b8-f0d1c8b748bf.jpg" medium="image"/>
-<media:thumbnail url="https://images.newswitch.jp/images/4c324712-2f90-4847-98b8-f0d1c8b748bf.jpg"/>
 </item>
 </channel>
 </rss>

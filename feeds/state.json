@@ -1,10 +1,5 @@
 {
  "__enrich__": {
-  "https://bijutsutecho.com/magazine/news/exhibition/33382": {
-   "desc": "京都・大山崎のアサヒグループ大山崎山荘美術館で、同館の開館30周年を記念した企画展「萩尾望都展 ―欧州への憧憬」が開催される。会期は12月19日〜2027年4月11日。",
-   "img": "https://bt.imgix.net/magazine/33382/main/1795619862926_67cf3f6aae0cd155528a51e3c7c2fc84.jpg?v=10&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/exhibition/33394": {
    "desc": "千葉県にある千葉市美術館で、企画展「八木一夫、その家族」が開催される。会期は12月9日〜2027年2月11日。",
    "img": "https://bt.imgix.net/magazine/33394/main/1796603942270_d7cb6e7ff83191884c002d69056a1a81.jpg?v=8&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -105,14 +100,14 @@
    "img": "https://bt.imgix.net/magazine/33430/main/1796818411807_55f1a2da11b62156a39ee1720a8751b4.jpg?v=35&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/report/33431": {
-   "desc": "アートチーム・目［mé］によるプロジェクト《まさゆめ》が、12月5日朝、東京・代々木公園に登場した。5年ぶりの再展示をレポートする。",
-   "img": "https://bt.imgix.net/magazine/33431/main/1796440342274_16ced7cda90c2a46a8f136c466f0f77b.jpg?v=10&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/report/33434": {
    "desc": "広島県の広島市現代美術館で、呉市出身のアーティスト・千崎千恵夫（1953〜）の個展「眼差しの奥にむかって」が開催されている。会期は12月13日まで。会場の様子をレポートする。",
    "img": "https://bt.imgix.net/magazine/33434/main/1796956734918_db3b9c67562fe2c1d5ff01e0fad4288b.jpg?v=24&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/report/33450": {
+   "desc": "東京の府中市美術館で、郵便事業の発達を美術的な視点から紹介する展覧会「郵便と／の美術」が開幕した。会期は2027年2月21日まで。会場の様子をレポートする。",
+   "img": "https://bt.imgix.net/magazine/33450/main/1796987776485_c686baeba85a7791c93e233b799ae1de.jpg?v=29&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/report/33451": {

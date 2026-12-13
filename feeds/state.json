@@ -55,6 +55,11 @@
    "img": "https://bt.imgix.net/magazine/33449/main/1796956358478_c9490df0c44094d39b31406a59c3d956.jpg?v=22&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
+  "https://bijutsutecho.com/magazine/news/exhibition/33452": {
+   "desc": "東京・駒場の東京大学駒場博物館で、「AI for All アジアから問い直す社会と芸術」展が開催される。会期は12月19日〜2027年1月24日。",
+   "img": "https://bt.imgix.net/magazine/33452/main/1796975239132_06bac9c9968b66f83646325966bd3206.jpg?v=22&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
   "https://bijutsutecho.com/magazine/news/market/33439": {
    "desc": "毎日オークションとSBIアートオークションが、2027年4月1日付でオークション事業を統合。新会社「SBI毎日オークション株式会社」（サービス名称：MSBIオークション）として事業…",
    "img": "https://bt.imgix.net/magazine/33439/main/1796788566815_73d97074daf3da5f6dac90c96342ee68.jpg?v=3&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -75,11 +80,6 @@
    "img": "https://bt.imgix.net/magazine/33293/main/1795692317425_f8fce16dbb1aba0ee274a1fe911575d3.jpg?v=38&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/report/33328": {
-   "desc": "宮城県仙台市のせんだいメディアテークで、津野青嵐と二藤建人の展覧会「ボディ、大丈夫です Body, I’m Fine」が開催されている。会期は1月11日まで。会場の様子をレポートす…",
-   "img": "https://bt.imgix.net/magazine/33328/main/1795566126454_814645a1f6eccfbd7b5980fb3115822e.jpg?v=31&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/report/33365": {
    "desc": "東京・高輪ゲートウェイのMoN Takanawa: The Museum of Narratives（Box1500）で、「Feel the Sound」展が開幕した。会期は202…",
    "img": "https://bt.imgix.net/magazine/33365/main/1795095608372_a63c33f5860ae7a16763cd18e47aa1a5.jpg?v=32&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -88,11 +88,6 @@
   "https://bijutsutecho.com/magazine/news/report/33379": {
    "desc": "インドネシア・ジャカルタにあるインドネシア国立美術館で、2026年8月に逝去したインドネシア出身のアーティスト・ナジルンの回顧展「Nasirun（1965–2026）: Sitti…",
    "img": "https://bt.imgix.net/magazine/33379/main/1795582517750_8de26900328b7b7aef216dd336e2040b.jpg?v=23&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/report/33398": {
-   "desc": "群馬県の太田市美術館・図書館で、近藤聡乃の個展「近藤聡乃 夢のタイトル」が開幕した。会期は2027年1月24日まで。会場の様子をレポートする。",
-   "img": "https://bt.imgix.net/magazine/33398/main/1796004136777_866a2a5b697be36da79e02ee6e0b46b7.jpg?v=34&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/report/33430": {

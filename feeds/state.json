@@ -100,11 +100,6 @@
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/10/23174446/Prada_Beauty_26_Lipjelly_Green_Wearable_Uche_1x1_4936968890673_Rvb_2.jpg",
    "tries": 0
   },
-  "https://fashionpost.jp/news/406316": {
-   "desc": "オランダ、日本、メキシコを拠点にピアニスト/アーティストとして活動する向井山朋子による、ピアノコンサート「カント・オスティナート 〜人生を変えてしまうメロディー」が東京オペラシティ リサイタルホールにて12月25日(金)に開催される。",
-   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/02200700/re_TomokoCape_MG_8845-1-e1793617637346.jpg",
-   "tries": 0
-  },
   "https://fashionpost.jp/news/407022": {
    "desc": "ホリデーシーズンが近づく中、DIOR (ディオール) が「ジャドール ミュージック ボックス」が登場。オレンジ ブロッサムが香るフレグランス「ジャドール ロー」が入った特別なボックスが展開店舗で数量限定発売中。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/05154557/j01.jpg",
@@ -393,6 +388,11 @@
   "https://fashionpost.jp/news/410117": {
    "desc": "FENDI (フェンディ) が、2027年クルーズ メンズコレクションより「Fendi Lui Medium (フェンディ ルイ ミディアム)」を発売。メゾンの人気バッグに新たなディティールを加え、よりモダンなピースへと進化した。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/10160503/09_FENDI-CRUISE-2027-1-e1796886325349.jpg",
+   "tries": 0
+  },
+  "https://fashionpost.jp/news/410230": {
+   "desc": "東京を拠点に活動する DJ デュオ An toi (アン・トイ) と 50Minimals (フィフティ・ミニマルズ) が手がけるパーティー「TOGENKYO」が、12月18日(金) に表参道の VENT (ヴェント) にて開催。記念すべき10回目を迎える今回は、オーストラリア・メルボルンのアンダーグラウンドシーンで存在感を放つ Kia (キア) が出演。国内外で活躍する DJ／プロデューサーの Mayurashka (マユラシュカ) をはじめ、総勢8組のアーティストが集結する。ディープテクノからハウス、ディスコまで、陶酔感を誘うサイケデリックなサウンドとダンサブルなビートが交錯する一夜となり…",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/14144130/4d39ad31dd03f470cd910e026d51ef61.jpg",
    "tries": 0
   },
   "https://monoque.jp/news/128e6c2137d9bb6b1351c86f443754aa83d70015/": {

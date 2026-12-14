@@ -425,11 +425,6 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://monoque.jp/news/4aa68dbba5f6e764cde02c6af6515c841f5f01b5/": {
-   "desc": "コンクリート床の施工を手掛けるフロアエージェントは 11 月 11 日、床面の高低差を測る床の不陸（凹凸やうねり）調査サービスの本格展開に向け、説明会を開いた。人手不足が厳しい物流倉庫や工場では、 AGV/AMR や自動倉庫の活用が広がっており、精度の高い床が求められている。一方で、従来の一点一点を測量していく方法では、時間も精度も確保できない場面が少なくなかった。",
-   "img": "https://monoque.jp/assets/images/favicon.png",
-   "tries": 0
-  },
   "https://monoque.jp/news/4dad0c3bbe25214ae489e993f790388420f32729/": {
    "desc": "セイコーエプソンは 10 月 29 日、昨年 6 月に開発を発表した人協働ロボット「 AX6-A901S 」（ = 写真、 6 ㌔グラム可搬、アーム長 900 ㍉メートル）と小型コントローラー「 RC-A101 」の受注をエプソンジャパンを通じて始めた。価格はオープン。",
    "img": "https://monoque.jp/assets/images/favicon.png",
@@ -442,6 +437,11 @@
   },
   "https://monoque.jp/news/58e587814593c913a6a442357e591b86898840e5/": {
    "desc": "中村留精密工業は 2 タレット複合精密 CNC 旋盤「 WT-100V 」を 11 月 24 日に発売した。高速加工を重視した「 V シリーズ」の最新機。ミーリング性能の強化とアイドルタイム短縮機能の搭載により、従来機で 180 秒かかる部品（バルブスプール）の加工を 161 秒に短縮、約 10.5% サイクルタイムを縮める。月 20 台の販売を目指す。",
+   "img": "https://monoque.jp/assets/images/favicon.png",
+   "tries": 0
+  },
+  "https://monoque.jp/news/5a6ace8ef4ae00cfa90f4937bfc387e4577438ad/": {
+   "desc": "サンドビック・コロマントは 11 月 10 日から 2 日間、名古屋市内で「 TechDays 2026 」を開催した。同展は世界各地の主要拠点で開催され日本では初。工具に加えてプログラム作成やシミュレーション、測定など加工の前後工程を様々な製品やソフトで支援し、サイクルタイムを短縮する提案が行われた。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },

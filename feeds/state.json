@@ -1,10 +1,5 @@
 {
  "__enrich__": {
-  "https://bijutsutecho.com/magazine/news/exhibition/33394": {
-   "desc": "千葉県にある千葉市美術館で、企画展「八木一夫、その家族」が開催される。会期は12月9日〜2027年2月11日。",
-   "img": "https://bt.imgix.net/magazine/33394/main/1796603942270_d7cb6e7ff83191884c002d69056a1a81.jpg?v=8&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/exhibition/33418": {
    "desc": "東京・両国の東京都江戸東京博物館で、企画展「徳川将軍家の幕末・明治―天璋院篤姫とその時代―」が開催される。会期は2027年1月2日〜2月14日。",
    "img": "https://bt.imgix.net/magazine/33418/main/1796358958053_b4a4e18b5842d4f2f7a79f6faf3b7783.jpg?v=17&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -13,11 +8,6 @@
   "https://bijutsutecho.com/magazine/news/exhibition/33424": {
    "desc": "東京・六本木の森美術館で、展覧会「世界はあそびでできている：アート・子ども・社会」が開催される。会期は2027年4月29日〜9月23日。マーティン・クリードやソ・ドホ、具体美術協会…",
    "img": "https://bt.imgix.net/magazine/33424/main/1796308373176_e2d60d8c626fc0a01a6631c70952b547.jpg?v=8&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/exhibition/33427": {
-   "desc": "長野県立美術館で、善光寺御開帳を記念した展覧会「善光寺御開帳記念―祈りの美 国宝、重文が紡ぐ名刀物語」が開催される。会期は2027年4月17日〜6月15日。",
-   "img": "https://bt.imgix.net/magazine/33427/main/1796346013392_62e0eb24d4d1aa9ab2b37ce7aa0244c1.jpg?v=5&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/exhibition/33432": {
@@ -60,6 +50,11 @@
    "img": "https://bt.imgix.net/magazine/33452/main/1796975239132_06bac9c9968b66f83646325966bd3206.jpg?v=22&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
+  "https://bijutsutecho.com/magazine/news/headline/33454": {
+   "desc": "イギリスを代表する現代美術賞「ターナー賞」の2026年の受賞者が発表され、人種や階級、男性性などをテーマに制作するシメオン・バークレーが選ばれた。脱工業化が進んだイングランド北部で…",
+   "img": "https://bt.imgix.net/magazine/33454/main/1797211880907_425422972fe35349256197bbd3711d4f.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
   "https://bijutsutecho.com/magazine/news/market/33439": {
    "desc": "毎日オークションとSBIアートオークションが、2027年4月1日付でオークション事業を統合。新会社「SBI毎日オークション株式会社」（サービス名称：MSBIオークション）として事業…",
    "img": "https://bt.imgix.net/magazine/33439/main/1796788566815_73d97074daf3da5f6dac90c96342ee68.jpg?v=3&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -75,19 +70,9 @@
    "img": "https://bt.imgix.net/magazine/33272/main/1793346187755_1a2d87dd284059a0260c4bbdcd2f2a39.jpg?v=48&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/report/33293": {
-   "desc": "台湾・台中にある国立台湾美術館（NTMoFA）で、第10回アジア・アート・ビエンナーレが開催されている。会期は2027年2月28日まで。",
-   "img": "https://bt.imgix.net/magazine/33293/main/1795692317425_f8fce16dbb1aba0ee274a1fe911575d3.jpg?v=38&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/report/33365": {
    "desc": "東京・高輪ゲートウェイのMoN Takanawa: The Museum of Narratives（Box1500）で、「Feel the Sound」展が開幕した。会期は202…",
    "img": "https://bt.imgix.net/magazine/33365/main/1795095608372_a63c33f5860ae7a16763cd18e47aa1a5.jpg?v=32&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/report/33379": {
-   "desc": "インドネシア・ジャカルタにあるインドネシア国立美術館で、2026年8月に逝去したインドネシア出身のアーティスト・ナジルンの回顧展「Nasirun（1965–2026）: Sitti…",
-   "img": "https://bt.imgix.net/magazine/33379/main/1795582517750_8de26900328b7b7aef216dd336e2040b.jpg?v=23&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/report/33430": {
@@ -100,6 +85,11 @@
    "img": "https://bt.imgix.net/magazine/33434/main/1796956734918_db3b9c67562fe2c1d5ff01e0fad4288b.jpg?v=24&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
+  "https://bijutsutecho.com/magazine/news/report/33448": {
+   "desc": "東京・恵比寿の東京都写真美術館で「岡田敦｜幻の馬 Yururi Island 1950-2026」が12月1日、開幕した。会期は2027年1月17日まで。会場の様子をレポートする。",
+   "img": "https://bt.imgix.net/magazine/33448/main/1796927219096_13a0a819cf4ac3e9f1a61beac77fd42e.jpg?v=36&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
   "https://bijutsutecho.com/magazine/news/report/33450": {
    "desc": "東京の府中市美術館で、郵便事業の発達を美術的な視点から紹介する展覧会「郵便と／の美術」が開幕した。会期は2027年2月21日まで。会場の様子をレポートする。",
    "img": "https://bt.imgix.net/magazine/33450/main/1796987776485_c686baeba85a7791c93e233b799ae1de.jpg?v=29&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -110,19 +100,9 @@
    "img": "https://bt.imgix.net/magazine/33451/main/1796970425986_b3f746c9ee4d437a935a7b2f3d8e83c1.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://fashionpost.jp/news/404863": {
-   "desc": "ロンドンとパリを拠点に活動するメイクアップアーティストの Lucy Bridge (ルーシー・ブリッジ) と、クリエイティブディレクター／グラフィックデザイナーの Veronica Ditting (ヴェロニカ・ディッティング) が、3年半をかけて作り上げたビューティーブック『Colour Mode』を発売する。",
-   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/10/22113119/Colour-Mode-cover-still-by-Matthieu-Lavanchy-4by5.jpg",
-   "tries": 0
-  },
   "https://fashionpost.jp/news/405205": {
    "desc": "PRADA BEAUTY (プラダ ビューティ) から、新作リップトリートメント「プラダ リップ ジェリー」が登場。唇の体温でとろけるように変化するジェリーテクスチャーと、濃密な潤いを叶えるスキンケア効果を兼ね備えた、全2色のジェリーバームがラインナップする。乾燥が気になるこれからの季節、ひと塗りでぷるんと潤う唇へと導いてくれる、プレイフルなパッケージも魅力のアイテムは、心強い味方になってくれそうだ。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/10/23174446/Prada_Beauty_26_Lipjelly_Green_Wearable_Uche_1x1_4936968890673_Rvb_2.jpg",
-   "tries": 0
-  },
-  "https://fashionpost.jp/news/405493": {
-   "desc": "ホリデーシーズンへ向けて、Aēsop (イソップ) からギフトキットコレクションが発売。全13品が入った旅行鞄やミニサイズのハンドバームなど、ホリデーを一緒に過ごしたい大切な人へのプレゼントにぴったりのキットが並ぶ。",
-   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/10/27154130/794ab17d0c2e588ede536303fb97d8be.jpg",
    "tries": 0
   },
   "https://fashionpost.jp/news/406298": {
@@ -410,6 +390,16 @@
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/10222547/F26_TBL_DT_Shaniqwa_Group-1.jpg",
    "tries": 0
   },
+  "https://fashionpost.jp/news/410090": {
+   "desc": "Thom Browne (トム ブラウン) が、今年のホリデーコレクション「Thom Browne’s Snowed Inn」のキャンペーンビジュアルを発表。冬ならではの伝統的な習慣に着想を得たアイテムがラインナップ。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/10152523/ThomBrowne_Holiday03.jpg",
+   "tries": 0
+  },
+  "https://fashionpost.jp/news/410117": {
+   "desc": "FENDI (フェンディ) が、2027年クルーズ メンズコレクションより「Fendi Lui Medium (フェンディ ルイ ミディアム)」を発売。メゾンの人気バッグに新たなディティールを加え、よりモダンなピースへと進化した。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/10160503/09_FENDI-CRUISE-2027-1-e1796886325349.jpg",
+   "tries": 0
+  },
   "https://monoque.jp/news/128e6c2137d9bb6b1351c86f443754aa83d70015/": {
    "desc": "（公財）大澤科学技術振興財団は 11 月 6 日、 2026 年度の研究助成費贈呈式を愛知県豊橋市のホテルアソシア豊橋で開いた。 26 年度は研究開発助成が 31 件（助成額 1 億 1900 万円）、国際交流助成が 13 件（同 637 万円）で、計 44 件・総額 1 億 2537 万円を助成した。研究開発助成の 1 件あたり上限額が従来の 300 万円から 400 万円へ引き上げられたこともあり、昨年度（ 9491 万円）を大きく上回る助成規模となった。設立 36 年間の助成累計は 13 億 7867 万 7000 円に達している。",
    "img": "https://monoque.jp/assets/images/favicon.png",
@@ -538,11 +528,6 @@
   "https://newswitch.jp/p/50868": {
    "desc": "日本キヤリアが、データセンター（ＤＣ）向けの冷却機器で攻勢をかけている。親会社の米キヤリアがグローバル展開してきた大型空冷式スクリューチラー（循環液温調装置）を国内市場に導入。一方、以前から日本展開し...",
    "img": "https://images.newswitch.jp/images/eab255cb-b22b-461f-b3d0-9a445a95d4fb.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51020": {
-   "desc": "ダイヘンは半導体製造での先端パッケージ用基板搬送装置（ＥＦＥＭ）市場に本格参入する。可搬質量２０キログラムのパネル搬送ロボットを装置内に組み込むことで、大型・重量化が進む先端パッケージ用角形パネルに対...",
-   "img": "https://images.newswitch.jp/images/0e87e613-3b16-4261-80f2-86d47c3c0776.jpg",
    "tries": 0
   },
   "https://newswitch.jp/p/51030": {
@@ -750,6 +735,11 @@
    "img": "https://images.newswitch.jp/images/48996943-580c-43b7-9c05-6685a9aa9039.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/51071": {
+   "desc": "太陽誘電はＡＩ（人工知能）を活用した研究開発の効率化を進めている。主力のコンデンサーなどの開発では材料レベルから特性を作り込み、設計のパラメーターは多岐にわたる。熟練技能者の勘と経験に頼る部分が多く、...",
+   "img": "https://images.newswitch.jp/images/0f391d9a-dc2f-4774-a4fe-13a3983aaf91.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/51072": {
    "desc": "環境省はクマ被害の防止にＡＩ（人工知能）やドローンを活用する実証実験を始めた。ＮＴＴ東日本やＮＴＴドコモビジネス、ＴＯＰＰＡＮなど、１０社・団体が人に頼らずにクマの出没を把握し、住民に知らせて被害を防...",
    "img": "https://images.newswitch.jp/images/5dc14cec-d22f-419f-872f-75e7ebd56cd2.jpg",
@@ -797,7 +787,6 @@
  "newswitch": {
   "https://newswitch.jp/p/50774": "2026-12-01T01:18:16.127914+09:00",
   "https://newswitch.jp/p/50868": "2026-12-11T00:58:06.902270+09:00",
-  "https://newswitch.jp/p/51020": "2026-12-08T16:39:18.324430+09:00",
   "https://newswitch.jp/p/51030": "2026-12-09T07:08:07.079465+09:00",
   "https://newswitch.jp/p/51031": "2026-12-09T07:08:07.079465+09:00",
   "https://newswitch.jp/p/51032": "2026-12-09T07:08:07.079465+09:00",
@@ -839,6 +828,7 @@
   "https://newswitch.jp/p/51068": "2026-12-13T06:20:33.227566+09:00",
   "https://newswitch.jp/p/51069": "2026-12-13T14:03:56.530226+09:00",
   "https://newswitch.jp/p/51070": "2026-12-13T06:20:33.227566+09:00",
+  "https://newswitch.jp/p/51071": "2026-12-14T12:17:14.190619+09:00",
   "https://newswitch.jp/p/51072": "2026-12-14T06:17:09.718771+09:00",
   "https://newswitch.jp/p/51073": "2026-12-14T06:17:09.718771+09:00",
   "https://newswitch.jp/p/51074": "2026-12-14T06:17:09.718771+09:00",

@@ -105,16 +105,6 @@
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/05154557/j01.jpg",
    "tries": 0
   },
-  "https://fashionpost.jp/news/407024": {
-   "desc": "RMK (アールエムケー) から、今年のホリデーコレクションが発表。夜へと移りゆく空を背に、シャンパンのように輝く街灯をモチーフにしたポイントメイクやベースメイク、スキンケアアイテムのキットや新色のネイルカラーがラインナップ。",
-   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/05173819/RMK_Holiday26_Visual_main.png",
-   "tries": 0
-  },
-  "https://fashionpost.jp/news/407081": {
-   "desc": "Bottega Veneta (ボッテガ・ヴェネタ) がムーミンとのコラボレーションを発表。作者 Tove Jansson (トーベ・ヤンソン) の世界観を映し出した限定レザーグッズコレクションが、11月11日(水)より伊勢丹新宿店ポップアップにて先行発売スタート。",
-   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/05192221/BV-Moomin-2026-Illustration-1x1-1.jpg",
-   "tries": 0
-  },
   "https://fashionpost.jp/news/407382": {
    "desc": "第39回東京国際映画祭の提携企画として、Kering (ケリング) 主催のケリング「Women In Motion (ウーマン・イン・モーション)」トークが10月27日 (火)、TOHOシネマズ 六本木ヒルズにて開催された。2015年にカンヌ国際映画祭で始まり、映画界における女性の活躍と課題に光を当ててきた同プログラム。今回は、映画監督の是枝裕和によるオープニングスピーチに続き、歌手・俳優の二宮和也、アカデミー・ミュージアム館長兼プレジデント、アカデミー・コレクション統括責任者の Amy Homma (エイミー・ホンマ)、映画『国宝』を手がけたプロデューサーの村田千恵子が登壇。世界的な注目を集…",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/07221911/75c140d3601436d9bf49d9f8aa3af58a.jpg",
@@ -295,6 +285,11 @@
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/27184714/MM26_Campaign_HOLIDAY_Photo_Look_Derived_L05_NoLogo_PR_72dpi-e1795842537640.jpg",
    "tries": 0
   },
+  "https://fashionpost.jp/news/409115": {
+   "desc": "TOM FORD BEAUTY (トム フォード ビューティ) が、今年1月に誕生したフレグランス「フィグ エロティック」に着想を得た限定メイクアップコレクションを発表。イチジクが完熟するまでの軌跡を描いた芳醇でセンシュアルな香りの世界観が、リップ、アイシャドウ、チーク、アイライナーへと落とし込まれた。同コレクションは、2027年1月2日(土)より発売される。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/30120650/888066183055_T3Z2010001_FY27_LNY_ECQ_01_FIG_QUAD_2000x2000.jpg",
+   "tries": 0
+  },
   "https://fashionpost.jp/news/409117": {
    "desc": "Cartier (カルティエ) が、京都で発表したハイジュエリー コレクション「ル クール デ ピエール (Le Chœur des Pierres)」の第2章より、メゾンのアンバサダーを務めるアンナ・サワイがクリエイションをまとったビジュアルを公開。個性豊かなストーンが、オーケストラさながらに美しいハーモニーを奏でる。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/30115604/EXCLUPR00319_HJBU27_CHAP2_x_ANNA_SAWAI_STELLARA_WORN_RVB_24x30-1-e1796010445477.jpg",
@@ -393,6 +388,11 @@
   "https://fashionpost.jp/news/410230": {
    "desc": "東京を拠点に活動する DJ デュオ An toi (アン・トイ) と 50Minimals (フィフティ・ミニマルズ) が手がけるパーティー「TOGENKYO」が、12月18日(金) に表参道の VENT (ヴェント) にて開催。記念すべき10回目を迎える今回は、オーストラリア・メルボルンのアンダーグラウンドシーンで存在感を放つ Kia (キア) が出演。国内外で活躍する DJ／プロデューサーの Mayurashka (マユラシュカ) をはじめ、総勢8組のアーティストが集結する。ディープテクノからハウス、ディスコまで、陶酔感を誘うサイケデリックなサウンドとダンサブルなビートが交錯する一夜となり…",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/14144130/4d39ad31dd03f470cd910e026d51ef61.jpg",
+   "tries": 0
+  },
+  "https://fashionpost.jp/news/410286": {
+   "desc": "STONE ISLAND (ストーンアイランド) は、2026/27年秋冬のホリデーコレクションを発表。素材研究や機能性、そして独自のデザインを追求し、ホリデーシーズンに向けたギフトセレクションが取り揃う。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/14185736/stofmdvcndaonvcndsaocodscodcoma-19-e1797242271165.jpg",
    "tries": 0
   },
   "https://monoque.jp/news/128e6c2137d9bb6b1351c86f443754aa83d70015/": {

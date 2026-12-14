@@ -515,11 +515,6 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://newswitch.jp/p/50774": {
-   "desc": "石油やガスといった国内で消費される一次エネルギーは、その4割しか目的のために利用されず、残る6割は熱として捨てられているのをご存じだろうか。「ヒートポンプ」はそのような熱を大気や水などから汲み上げ、駆動...",
-   "img": "https://images.newswitch.jp/images/75d16a2d-45b4-4639-8707-fc3fff4532c8.jpg",
-   "tries": 0
-  },
   "https://newswitch.jp/p/50868": {
    "desc": "日本キヤリアが、データセンター（ＤＣ）向けの冷却機器で攻勢をかけている。親会社の米キヤリアがグローバル展開してきた大型空冷式スクリューチラー（循環液温調装置）を国内市場に導入。一方、以前から日本展開し...",
    "img": "https://images.newswitch.jp/images/eab255cb-b22b-461f-b3d0-9a445a95d4fb.jpg",
@@ -780,7 +775,6 @@
  "fashionpost": {},
  "monoque": {},
  "newswitch": {
-  "https://newswitch.jp/p/50774": "2026-12-01T01:18:16.127914+09:00",
   "https://newswitch.jp/p/50868": "2026-12-11T00:58:06.902270+09:00",
   "https://newswitch.jp/p/51031": "2026-12-09T07:08:07.079465+09:00",
   "https://newswitch.jp/p/51032": "2026-12-09T07:08:07.079465+09:00",

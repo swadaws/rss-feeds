@@ -5,11 +5,6 @@
    "img": "https://bt.imgix.net/magazine/33418/main/1796358958053_b4a4e18b5842d4f2f7a79f6faf3b7783.jpg?v=17&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/exhibition/33424": {
-   "desc": "東京・六本木の森美術館で、展覧会「世界はあそびでできている：アート・子ども・社会」が開催される。会期は2027年4月29日〜9月23日。マーティン・クリードやソ・ドホ、具体美術協会…",
-   "img": "https://bt.imgix.net/magazine/33424/main/1796308373176_e2d60d8c626fc0a01a6631c70952b547.jpg?v=8&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/exhibition/33433": {
    "desc": "長野・軽井沢の軽井沢安東美術館で、秋田県立美術館との交流展「藤田嗣治が愛したマドレーヌ・ルクー」が2027年2月13日より開催される。藤田の代表作《秋田の行事》誕生から90周年の節…",
    "img": "https://bt.imgix.net/magazine/33433/main/1796625558967_edc1bc393e4a47f6b628d1792de3b1df.png?v=5&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -60,6 +55,11 @@
    "img": "https://bt.imgix.net/magazine/33439/main/1796788566815_73d97074daf3da5f6dac90c96342ee68.jpg?v=3&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
+  "https://bijutsutecho.com/magazine/news/market/33458": {
+   "desc": "12月11日、フランス・パリで行われたオークションで、葛飾北斎の《冨嶽三十六景 神奈川沖浪裏》が274万3280ユーロ（約4億7700万円）で落札され、日本の版画作品として世界最高…",
+   "img": "https://bt.imgix.net/magazine/33458/main/1797223359608_8489cb7ac8049b5ac8fd230fea41d760.jpg?v=7&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
   "https://bijutsutecho.com/magazine/news/promotion/33401": {
    "desc": "富山県美術館が3年に一度開催する国際公募ポスター展「第15回世界ポスタートリエンナーレトヤマ 2027（IPT2027）」の作品募集が、2027年1月14日〜3月12日に行われる。…",
    "img": "https://bt.imgix.net/magazine/33401/main/1796023761292_b3df76e894006c30c1b522dc38667723.png?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -98,11 +98,6 @@
   "https://fashionpost.jp/news/405205": {
    "desc": "PRADA BEAUTY (プラダ ビューティ) から、新作リップトリートメント「プラダ リップ ジェリー」が登場。唇の体温でとろけるように変化するジェリーテクスチャーと、濃密な潤いを叶えるスキンケア効果を兼ね備えた、全2色のジェリーバームがラインナップする。乾燥が気になるこれからの季節、ひと塗りでぷるんと潤う唇へと導いてくれる、プレイフルなパッケージも魅力のアイテムは、心強い味方になってくれそうだ。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/10/23174446/Prada_Beauty_26_Lipjelly_Green_Wearable_Uche_1x1_4936968890673_Rvb_2.jpg",
-   "tries": 0
-  },
-  "https://fashionpost.jp/news/406298": {
-   "desc": "11月6日(金)まで、Giorgio Armani (ジョルジオアルマーニ) 表参道店にてポップインイベントを開催中。 Kith (キス) とのコラボレーション第3弾となる最新メンズウェアコレクション、「DREAMS OF THE DUNE」をいち早く体験できる。",
-   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/02162218/261016GA12174-1-e1793604154818.jpg",
    "tries": 0
   },
   "https://fashionpost.jp/news/406316": {
@@ -385,6 +380,11 @@
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/10222547/F26_TBL_DT_Shaniqwa_Group-1.jpg",
    "tries": 0
   },
+  "https://fashionpost.jp/news/410069": {
+   "desc": "TATRAS (タトラス) が韓国・新世界百貨店 江南店にポップアップストアをオープン。グローバルアンバサダーである坂口健太郎や俳優のチョン・ヘイン、ITZY (イッチ) のリュジンが来場し、2026年秋冬コレクションを披露した。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/10120122/SNS_3x4_01-1-e1796871703851.jpg",
+   "tries": 0
+  },
   "https://fashionpost.jp/news/410090": {
    "desc": "Thom Browne (トム ブラウン) が、今年のホリデーコレクション「Thom Browne’s Snowed Inn」のキャンペーンビジュアルを発表。冬ならではの伝統的な習慣に着想を得たアイテムがラインナップ。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/10152523/ThomBrowne_Holiday03.jpg",
@@ -523,11 +523,6 @@
   "https://newswitch.jp/p/50868": {
    "desc": "日本キヤリアが、データセンター（ＤＣ）向けの冷却機器で攻勢をかけている。親会社の米キヤリアがグローバル展開してきた大型空冷式スクリューチラー（循環液温調装置）を国内市場に導入。一方、以前から日本展開し...",
    "img": "https://images.newswitch.jp/images/eab255cb-b22b-461f-b3d0-9a445a95d4fb.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51030": {
-   "desc": "日本自動車輸入組合（ＪＡＩＡ）がまとめた１１月の外国メーカー車新規登録台数によると、電気自動車（ＥＶ）比率が前年同月比１２・３ポイント増の２５・２％となり単月で過去最高となった。米テスラが販売台数を大...",
-   "img": "https://images.newswitch.jp/images/1537dd9b-1690-4ac2-8a57-6a192d09ae42.jpg",
    "tries": 0
   },
   "https://newswitch.jp/p/51031": {
@@ -770,6 +765,11 @@
    "img": "https://images.newswitch.jp/images/fd4aca8e-4ad4-457e-aa3e-4669b0d11950.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/51079": {
+   "desc": "京都大学の廣谷潤准教授とＩ―ＰＥＸ（京都市下京区、小西玲仁社長）は、半導体や電子基板を樹脂で包んで強制的に水で冷やす技術を開発した。空冷よりも冷却能力が高い。絶縁性冷媒を使わず、水で冷やせる。電磁波シ...",
+   "img": "https://images.newswitch.jp/images/662430db-d631-4ab3-87cb-b25ea3403357.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/51080": {
    "desc": "大阪メトロは収容規模１万人以上の多目的アリーナなどの建設を目指す大阪市での大阪城東部地区１・５期開発Ｂ地区事業の優先交渉権者に三菱地所を代表とするグループを選定した。大規模集客施設で周辺地域や広域から...",
    "img": "https://images.newswitch.jp/images/0361ee36-2ab9-4de4-ac0d-784356e57236.jpg",
@@ -782,7 +782,6 @@
  "newswitch": {
   "https://newswitch.jp/p/50774": "2026-12-01T01:18:16.127914+09:00",
   "https://newswitch.jp/p/50868": "2026-12-11T00:58:06.902270+09:00",
-  "https://newswitch.jp/p/51030": "2026-12-09T07:08:07.079465+09:00",
   "https://newswitch.jp/p/51031": "2026-12-09T07:08:07.079465+09:00",
   "https://newswitch.jp/p/51032": "2026-12-09T07:08:07.079465+09:00",
   "https://newswitch.jp/p/51033": "2026-12-09T07:08:07.079465+09:00",
@@ -831,6 +830,7 @@
   "https://newswitch.jp/p/51076": "2026-12-14T06:17:09.718771+09:00",
   "https://newswitch.jp/p/51077": "2026-12-14T06:17:09.718771+09:00",
   "https://newswitch.jp/p/51078": "2026-12-14T06:17:09.718771+09:00",
+  "https://newswitch.jp/p/51079": "2026-12-14T16:17:09.570930+09:00",
   "https://newswitch.jp/p/51080": "2026-12-14T06:17:09.718771+09:00"
  },
  "uomo": {}

@@ -5,7 +5,17 @@
 <link>https://newswitch.jp/articles/latest</link>
 <description>ニュースイッチの新着記事一覧（非公式RSS、日付は初回検出時刻で代用）</description>
 <language>ja</language>
-<lastBuildDate>Mon, 14 Dec 2026 15:17:08 +0900</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 16:17:10 +0900</lastBuildDate>
+<item>
+<title>半導体を樹脂で包んで水冷、京大が技術開発…空冷よりも冷却能力が高い</title>
+<link>https://newswitch.jp/p/51079</link>
+<guid isPermaLink="true">https://newswitch.jp/p/51079</guid>
+<pubDate>Mon, 14 Dec 2026 16:17:09 +0900</pubDate>
+<category>半導体</category>
+<description>&lt;img src="https://images.newswitch.jp/images/662430db-d631-4ab3-87cb-b25ea3403357.jpg" alt=""&gt;&lt;p&gt;京都大学の廣谷潤准教授とＩ―ＰＥＸ（京都市下京区、小西玲仁社長）は、半導体や電子基板を樹脂で包んで強制的に水で冷やす技術を開発した。空冷よりも冷却能力が高い。絶縁性冷媒を使わず、水で冷やせる。電磁波シ...&lt;/p&gt;&lt;p&gt;半導体&lt;/p&gt;</description>
+<media:content url="https://images.newswitch.jp/images/662430db-d631-4ab3-87cb-b25ea3403357.jpg" medium="image"/>
+<media:thumbnail url="https://images.newswitch.jp/images/662430db-d631-4ab3-87cb-b25ea3403357.jpg"/>
+</item>
 <item>
 <title>2倍効率化へ…太陽誘電、コンデンサー開発にAIの現在地</title>
 <link>https://newswitch.jp/p/51071</link>
@@ -295,16 +305,6 @@
 <description>&lt;img src="https://images.newswitch.jp/images/adb181cb-c559-4aac-a4cc-70704ac8c33f.png" alt=""&gt;&lt;p&gt;公募制度や訪問対話充実 自らのキャリアは自ら切り開く―。日本生命保険が社員の意識変革に力を入れている。事業領域は生命保険から健康、医療、介護などに広がり、海外事業も拡大。事業構造の変化に対応するには...&lt;/p&gt;&lt;p&gt;日本生命保険&lt;/p&gt;</description>
 <media:content url="https://images.newswitch.jp/images/adb181cb-c559-4aac-a4cc-70704ac8c33f.png" medium="image"/>
 <media:thumbnail url="https://images.newswitch.jp/images/adb181cb-c559-4aac-a4cc-70704ac8c33f.png"/>
-</item>
-<item>
-<title>JR東海、 29年春に観光列車投入…飯田・身延線に</title>
-<link>https://newswitch.jp/p/51052</link>
-<guid isPermaLink="true">https://newswitch.jp/p/51052</guid>
-<pubDate>Fri, 11 Dec 2026 06:32:50 +0900</pubDate>
-<category>観光列車</category>
-<description>&lt;img src="https://images.newswitch.jp/images/edd1d0be-90a7-4813-b469-db7ff242d3d4.jpg" alt=""&gt;&lt;p&gt;ＪＲ東海は２０２９年春、飯田線と身延線で特別列車（イメージ）の運行を始める。現行の３７３系電車（３両）１編成を全面改装し、車窓から四季折々の風景を楽しむ事ができる観光列車とする計画。 飯田線と身延線...&lt;/p&gt;&lt;p&gt;観光列車&lt;/p&gt;</description>
-<media:content url="https://images.newswitch.jp/images/edd1d0be-90a7-4813-b469-db7ff242d3d4.jpg" medium="image"/>
-<media:thumbnail url="https://images.newswitch.jp/images/edd1d0be-90a7-4813-b469-db7ff242d3d4.jpg"/>
 </item>
 </channel>
 </rss>

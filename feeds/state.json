@@ -425,11 +425,6 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://monoque.jp/news/4fbf1bd3d36540014b48989b7b259b5a5c58fb40/": {
-   "desc": "（一社）日本電機工業会（JEMA、楠見雄規会長）は11月19日、電気機器の2026年度上期実績と下期の見通しを発表した。省エネ法の目標年度を控えるルームエアコンが市場をけん引し、白物家電機器の上期国内出荷額が上期としては過去最高の1兆5234億円（前年同期比9・5%増）となった。下期も前年同期を上回る見通しである。",
-   "img": "https://monoque.jp/assets/images/favicon.png",
-   "tries": 0
-  },
   "https://monoque.jp/news/58e587814593c913a6a442357e591b86898840e5/": {
    "desc": "中村留精密工業は 2 タレット複合精密 CNC 旋盤「 WT-100V 」を 11 月 24 日に発売した。高速加工を重視した「 V シリーズ」の最新機。ミーリング性能の強化とアイドルタイム短縮機能の搭載により、従来機で 180 秒かかる部品（バルブスプール）の加工を 161 秒に短縮、約 10.5% サイクルタイムを縮める。月 20 台の販売を目指す。",
    "img": "https://monoque.jp/assets/images/favicon.png",
@@ -462,6 +457,11 @@
   },
   "https://monoque.jp/news/812e106303171fd44b613a62d14cf190df652f48/": {
    "desc": "パナソニック ハウジングソリューションズは 11 月 25 日、ホテルや商業施設の土足空間向け木質床材「国産広葉樹フローリング つむぎ」を発表した。 2027 年 4 月 1 日に受注を開始する。",
+   "img": "https://monoque.jp/assets/images/favicon.png",
+   "tries": 0
+  },
+  "https://monoque.jp/news/88f5d465307090073b7cbc9fa42df921690e8bac/": {
+   "desc": "大同生命保険は 11 月 29 日、職業体験イベント「おしごと体験はどうだい？ｉｎ岡山」をコンベックス岡山（岡山市北区）で開いた。地元の中小企業 18 社が出展し、小学生と家族ら 1600 人以上が参加した。東京、仙台に続く３回目で、岡山市では初開催。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },

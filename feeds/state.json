@@ -5,11 +5,6 @@
    "img": "https://bt.imgix.net/magazine/33418/main/1796358958053_b4a4e18b5842d4f2f7a79f6faf3b7783.jpg?v=17&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/exhibition/33433": {
-   "desc": "長野・軽井沢の軽井沢安東美術館で、秋田県立美術館との交流展「藤田嗣治が愛したマドレーヌ・ルクー」が2027年2月13日より開催される。藤田の代表作《秋田の行事》誕生から90周年の節…",
-   "img": "https://bt.imgix.net/magazine/33433/main/1796625558967_edc1bc393e4a47f6b628d1792de3b1df.png?v=5&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/exhibition/33435": {
    "desc": "大阪府の箕面市立市民ギャラリー「チカノバ」で、「大阪府20世紀美術コレクション 箕面新春移動展」と、神馬啓佑絵画展「タイムゾーン」が開催される。会期は2027年1月13日〜2月13…",
    "img": "https://bt.imgix.net/magazine/33435/main/1796689121113_44195a3afc9b34d2d99e35e0164aa468.jpg?v=5&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -68,6 +63,11 @@
   "https://bijutsutecho.com/magazine/news/report/33272": {
    "desc": "大阪・吹田の国立民族学博物館で、特別展・令和8年度アイヌ工芸品展「沙流川（さるがわ）に生きる ──サルンクㇽの近代 Nupursar kotan ta: sinrit orwano…",
    "img": "https://bt.imgix.net/magazine/33272/main/1793346187755_1a2d87dd284059a0260c4bbdcd2f2a39.jpg?v=48&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/report/33423": {
+   "desc": "青森県弘前市の弘前れんが倉庫美術館で、「⼤正⇄令和アヴァンギャルド展」が開幕した。会期は2027年5月16日まで。会場の様子をレポートする。",
+   "img": "https://bt.imgix.net/magazine/33423/main/1797043760479_9f354c68cc5e3865b11a06eb75690350.jpg?v=48&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/report/33430": {

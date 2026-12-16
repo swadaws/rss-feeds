@@ -525,11 +525,6 @@
    "img": "https://images.newswitch.jp/images/deb1aeca-c8f0-409f-83c4-121202e73ea7.jpg",
    "tries": 0
   },
-  "https://newswitch.jp/p/51050": {
-   "desc": "東芝の島田太郎社長は９日、都内で講演し、ＡＩ（人工知能）をめぐる技術革新について「我々企業は戦国時代に突入した」と強調した。その上で、競争を勝ち抜くための戦略として「垂直統合型ビジネスを志向すべきだ」...",
-   "img": "https://images.newswitch.jp/images/83644e32-df66-48d0-9886-a8e8785aeb0d.jpg",
-   "tries": 0
-  },
   "https://newswitch.jp/p/51051": {
    "desc": "大林組は中高層鉄骨造オフィスの柱・梁（はり）を木質化する耐火被覆工法「Ｏ・Ｍｅｇａ Ｗｏｏｄ Ｘ」で、角形鋼管柱を木材で被覆する「Ｏ・Ｍｅｇａ Ｗｏｏｄ Ｘコラム」と、鉄骨梁を木質化する「Ｏ・Ｍｅｇａ...",
    "img": "https://images.newswitch.jp/images/035e25b0-9a2c-4628-b6c6-a8eb28451b9f.png",
@@ -755,6 +750,11 @@
    "img": "https://images.newswitch.jp/images/1537dd9b-1690-4ac2-8a57-6a192d09ae42.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/51096": {
+   "desc": "トヨタ車体（愛知県刈谷市、松尾勝博社長）は１４日、アフリカのモロッコなどで２０２７年１月に開催する「ダカールラリー」に参戦すると発表した。トヨタ自動車のスポーツ多目的車（ＳＵＶ）「ランドクルーザー３０...",
+   "img": "https://images.newswitch.jp/images/813dd6fa-faf2-4235-9ca4-a762bf47c3d9.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/51097": {
    "desc": "大阪メトロ、丸紅、大阪府、大阪市などは１４日、大阪港バーティポート（大阪市港区）を拠点とした空飛ぶクルマの商用運航推進コンソーシアムの設立総会を同ポートで開いた（写真）。複数の運航事業者が同ポートを共...",
    "img": "https://images.newswitch.jp/images/c9493e7c-57fd-4b1d-928a-b7f2becdccea.jpg",
@@ -777,7 +777,6 @@
  "newswitch": {
   "https://newswitch.jp/p/50868": "2026-12-11T00:58:06.902270+09:00",
   "https://newswitch.jp/p/51049": "2026-12-11T06:32:50.876154+09:00",
-  "https://newswitch.jp/p/51050": "2026-12-11T06:32:50.876154+09:00",
   "https://newswitch.jp/p/51051": "2026-12-11T12:53:18.572297+09:00",
   "https://newswitch.jp/p/51052": "2026-12-11T06:32:50.876154+09:00",
   "https://newswitch.jp/p/51053": "2026-12-11T06:32:50.876154+09:00",
@@ -823,6 +822,7 @@
   "https://newswitch.jp/p/51093": "2026-12-16T06:17:08.104489+09:00",
   "https://newswitch.jp/p/51094": "2026-12-16T06:17:08.104489+09:00",
   "https://newswitch.jp/p/51095": "2026-12-16T12:17:08.263630+09:00",
+  "https://newswitch.jp/p/51096": "2026-12-16T16:17:08.541253+09:00",
   "https://newswitch.jp/p/51097": "2026-12-16T12:17:08.263630+09:00",
   "https://newswitch.jp/p/51098": "2026-12-16T06:17:08.104489+09:00",
   "https://newswitch.jp/p/51099": "2026-12-16T06:17:08.104489+09:00"

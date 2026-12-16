@@ -5,11 +5,6 @@
    "img": "https://bt.imgix.net/magazine/33418/main/1796358958053_b4a4e18b5842d4f2f7a79f6faf3b7783.jpg?v=17&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/exhibition/33435": {
-   "desc": "大阪府の箕面市立市民ギャラリー「チカノバ」で、「大阪府20世紀美術コレクション 箕面新春移動展」と、神馬啓佑絵画展「タイムゾーン」が開催される。会期は2027年1月13日〜2月13…",
-   "img": "https://bt.imgix.net/magazine/33435/main/1796689121113_44195a3afc9b34d2d99e35e0164aa468.jpg?v=5&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/exhibition/33438": {
    "desc": "東京・原宿の太田記念美術館で、展覧会「遊廓の美術史」が開催される。江戸から明治までの約300年間にわたる浮世絵など215点を通じて、遊廓の表現の変遷をたどるとともに、その美と虚構を…",
    "img": "https://bt.imgix.net/magazine/33438/main/1796720968211_78652cb2c6b060dfcdf8e2d45c91cb12.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -53,6 +48,11 @@
   "https://bijutsutecho.com/magazine/news/market/33458": {
    "desc": "12月11日、フランス・パリで行われたオークションで、葛飾北斎の《冨嶽三十六景 神奈川沖浪裏》が274万3280ユーロ（約4億7700万円）で落札され、日本の版画作品として世界最高…",
    "img": "https://bt.imgix.net/magazine/33458/main/1797223359608_8489cb7ac8049b5ac8fd230fea41d760.jpg?v=7&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/market/33460": {
+   "desc": "クリスティーズが2026年の年間業績の見通しを発表した。世界全体の売上高は前年比38パーセント増の85億ドル（約1兆3700億円）となる見込み。大型コレクションのオークションが売上…",
+   "img": "https://bt.imgix.net/magazine/33460/main/1797239270982_bee260059bcf8fd239f4c77f2b8b0800.jpg?v=5&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/promotion/33401": {

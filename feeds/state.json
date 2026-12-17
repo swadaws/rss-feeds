@@ -1,10 +1,5 @@
 {
  "__enrich__": {
-  "https://bijutsutecho.com/magazine/news/exhibition/33418": {
-   "desc": "東京・両国の東京都江戸東京博物館で、企画展「徳川将軍家の幕末・明治―天璋院篤姫とその時代―」が開催される。会期は2027年1月2日〜2月14日。",
-   "img": "https://bt.imgix.net/magazine/33418/main/1796358958053_b4a4e18b5842d4f2f7a79f6faf3b7783.jpg?v=17&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/exhibition/33438": {
    "desc": "東京・原宿の太田記念美術館で、展覧会「遊廓の美術史」が開催される。江戸から明治までの約300年間にわたる浮世絵など215点を通じて、遊廓の表現の変遷をたどるとともに、その美と虚構を…",
    "img": "https://bt.imgix.net/magazine/33438/main/1796720968211_78652cb2c6b060dfcdf8e2d45c91cb12.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -33,6 +28,11 @@
   "https://bijutsutecho.com/magazine/news/exhibition/33453": {
    "desc": "大阪・網島町の藤田美術館で、特別展示「宙～宇宙遊泳～」が開催される。会期は2027年1月6日〜3月31日。",
    "img": "https://bt.imgix.net/magazine/33453/main/1797209640167_d648241bbf638cdfcd0f24c8688160e6.jpg?v=17&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/exhibition/33466": {
+   "desc": "横浜美術館で、「パブロ・ピカソ展 生きた、描いた、つながった（仮）」が開催される。会期は2028年2月5日〜5月7日。なお、本展は大阪にも巡回する。",
+   "img": "https://bt.imgix.net/magazine/33466/main/1797302490382_f934ce1ebdae2b29a4d7001b0a5c25f8.jpg?v=14&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/headline/33454": {

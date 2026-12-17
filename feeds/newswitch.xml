@@ -5,7 +5,37 @@
 <link>https://newswitch.jp/articles/latest</link>
 <description>ニュースイッチの新着記事一覧（非公式RSS、日付は初回検出時刻で代用）</description>
 <language>ja</language>
-<lastBuildDate>Thu, 17 Dec 2026 11:17:13 +0900</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 12:17:11 +0900</lastBuildDate>
+<item>
+<title>メモリー価格高騰で急成長、市場4.4倍…汎用DRAMなど調達難に</title>
+<link>https://newswitch.jp/p/51108</link>
+<guid isPermaLink="true">https://newswitch.jp/p/51108</guid>
+<pubDate>Thu, 17 Dec 2026 12:17:09 +0900</pubDate>
+<category>メモリー</category>
+<description>&lt;img src="https://images.newswitch.jp/images/1cd6c0d3-ee8b-4f2f-976d-4cc475da4635.jpg" alt=""&gt;&lt;p&gt;２０２５年末以降に顕在化したメモリー価格の高騰が、２６年の半導体市場の急成長をけん引した。ＡＩ（人工知能）用途にデータセンター（ＤＣ）向けの広帯域メモリー（ＨＢＭ）の需要が急増し、メーカー各社が生産を...&lt;/p&gt;&lt;p&gt;メモリー&lt;/p&gt;</description>
+<media:content url="https://images.newswitch.jp/images/1cd6c0d3-ee8b-4f2f-976d-4cc475da4635.jpg" medium="image"/>
+<media:thumbnail url="https://images.newswitch.jp/images/1cd6c0d3-ee8b-4f2f-976d-4cc475da4635.jpg"/>
+</item>
+<item>
+<title>外食産業のクーポン発行支援…政府、飲食料品減税へ準備本格化</title>
+<link>https://newswitch.jp/p/51102</link>
+<guid isPermaLink="true">https://newswitch.jp/p/51102</guid>
+<pubDate>Thu, 17 Dec 2026 12:17:09 +0900</pubDate>
+<category>消費税</category>
+<description>&lt;img src="https://images.newswitch.jp/images/fd4aca8e-4ad4-457e-aa3e-4669b0d11950.jpg" alt=""&gt;&lt;p&gt;政府は２０２７年４月に行う飲食料品の消費税率引き下げと、中低所得者向けの給付制度「就業者負担軽減支援金」の導入に向けた準備を急ぐ。減税の影響を受ける外食産業のため、飲食代を７％割り引くクーポン券の発行...&lt;/p&gt;&lt;p&gt;消費税&lt;/p&gt;</description>
+<media:content url="https://images.newswitch.jp/images/fd4aca8e-4ad4-457e-aa3e-4669b0d11950.jpg" medium="image"/>
+<media:thumbnail url="https://images.newswitch.jp/images/fd4aca8e-4ad4-457e-aa3e-4669b0d11950.jpg"/>
+</item>
+<item>
+<title>半導体成膜装置に新技術…東大がバルブ流量制御高度化、誤差16分の1に</title>
+<link>https://newswitch.jp/p/51109</link>
+<guid isPermaLink="true">https://newswitch.jp/p/51109</guid>
+<pubDate>Thu, 17 Dec 2026 12:17:09 +0900</pubDate>
+<category>半導体成膜</category>
+<description>&lt;img src="https://images.newswitch.jp/images/f8474af6-0a96-4796-a862-c798b0b08ed2.jpg" alt=""&gt;&lt;p&gt;東京大学の黒田康介大学院生と大西亘准教授らは、半導体成膜装置の流量制御を高度化するバルブ制御技術を開発した。反復学習制御で配管の長さや形などの影響を学習して取り除く。実験では目標流量の誤差が０・５％と...&lt;/p&gt;&lt;p&gt;半導体成膜&lt;/p&gt;</description>
+<media:content url="https://images.newswitch.jp/images/f8474af6-0a96-4796-a862-c798b0b08ed2.jpg" medium="image"/>
+<media:thumbnail url="https://images.newswitch.jp/images/f8474af6-0a96-4796-a862-c798b0b08ed2.jpg"/>
+</item>
 <item>
 <title>核融合が突破口になるか…電線大手にDC特需、好調も電力問題懸念</title>
 <link>https://newswitch.jp/p/51107</link>
@@ -275,36 +305,6 @@
 <description>&lt;img src="https://images.newswitch.jp/images/662430db-d631-4ab3-87cb-b25ea3403357.jpg" alt=""&gt;&lt;p&gt;京都大学の廣谷潤准教授とＩ―ＰＥＸ（京都市下京区、小西玲仁社長）は、半導体や電子基板を樹脂で包んで強制的に水で冷やす技術を開発した。空冷よりも冷却能力が高い。絶縁性冷媒を使わず、水で冷やせる。電磁波シ...&lt;/p&gt;&lt;p&gt;半導体&lt;/p&gt;</description>
 <media:content url="https://images.newswitch.jp/images/662430db-d631-4ab3-87cb-b25ea3403357.jpg" medium="image"/>
 <media:thumbnail url="https://images.newswitch.jp/images/662430db-d631-4ab3-87cb-b25ea3403357.jpg"/>
-</item>
-<item>
-<title>2倍効率化へ…太陽誘電、コンデンサー開発にAIの現在地</title>
-<link>https://newswitch.jp/p/51071</link>
-<guid isPermaLink="true">https://newswitch.jp/p/51071</guid>
-<pubDate>Mon, 14 Dec 2026 12:17:14 +0900</pubDate>
-<category>太陽誘電</category>
-<description>&lt;img src="https://images.newswitch.jp/images/0f391d9a-dc2f-4774-a4fe-13a3983aaf91.jpg" alt=""&gt;&lt;p&gt;太陽誘電はＡＩ（人工知能）を活用した研究開発の効率化を進めている。主力のコンデンサーなどの開発では材料レベルから特性を作り込み、設計のパラメーターは多岐にわたる。熟練技能者の勘と経験に頼る部分が多く、...&lt;/p&gt;&lt;p&gt;太陽誘電&lt;/p&gt;</description>
-<media:content url="https://images.newswitch.jp/images/0f391d9a-dc2f-4774-a4fe-13a3983aaf91.jpg" medium="image"/>
-<media:thumbnail url="https://images.newswitch.jp/images/0f391d9a-dc2f-4774-a4fe-13a3983aaf91.jpg"/>
-</item>
-<item>
-<title>投資マンション抑制、神戸市が空室税導入へ…他都市に波及なるか</title>
-<link>https://newswitch.jp/p/51077</link>
-<guid isPermaLink="true">https://newswitch.jp/p/51077</guid>
-<pubDate>Mon, 14 Dec 2026 06:17:09 +0900</pubDate>
-<category>マンション</category>
-<description>&lt;img src="https://images.newswitch.jp/images/1d11d1b8-6a25-4d1a-b38d-5e5ee9395306.jpg" alt=""&gt;&lt;p&gt;神戸市は同市内中心部で居住実態がないマンション空き部屋の所有者に課税する「空室税」の条例案を市議会本会議で可決した。２０３０年度に導入を目指す新税は分譲マンションの空き部屋が対象。神戸市は「山が海に迫...&lt;/p&gt;&lt;p&gt;マンション&lt;/p&gt;</description>
-<media:content url="https://images.newswitch.jp/images/1d11d1b8-6a25-4d1a-b38d-5e5ee9395306.jpg" medium="image"/>
-<media:thumbnail url="https://images.newswitch.jp/images/1d11d1b8-6a25-4d1a-b38d-5e5ee9395306.jpg"/>
-</item>
-<item>
-<title>AI・ドローンでクマ対策、環境省が実証…NTT東日本・TOPPANなど10者が参画</title>
-<link>https://newswitch.jp/p/51072</link>
-<guid isPermaLink="true">https://newswitch.jp/p/51072</guid>
-<pubDate>Mon, 14 Dec 2026 06:17:09 +0900</pubDate>
-<category>クマ</category>
-<description>&lt;img src="https://images.newswitch.jp/images/5dc14cec-d22f-419f-872f-75e7ebd56cd2.jpg" alt=""&gt;&lt;p&gt;環境省はクマ被害の防止にＡＩ（人工知能）やドローンを活用する実証実験を始めた。ＮＴＴ東日本やＮＴＴドコモビジネス、ＴＯＰＰＡＮなど、１０社・団体が人に頼らずにクマの出没を把握し、住民に知らせて被害を防...&lt;/p&gt;&lt;p&gt;クマ&lt;/p&gt;</description>
-<media:content url="https://images.newswitch.jp/images/5dc14cec-d22f-419f-872f-75e7ebd56cd2.jpg" medium="image"/>
-<media:thumbnail url="https://images.newswitch.jp/images/5dc14cec-d22f-419f-872f-75e7ebd56cd2.jpg"/>
 </item>
 </channel>
 </rss>

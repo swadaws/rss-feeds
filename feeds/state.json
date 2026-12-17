@@ -100,19 +100,9 @@
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/07221911/75c140d3601436d9bf49d9f8aa3af58a.jpg",
    "tries": 0
   },
-  "https://fashionpost.jp/news/407641": {
-   "desc": "JIL SANDER (ジル サンダー) と Oliver Peoples (オリバーピープルズ) のサングラス コラボレーション コレクションから第2弾が発表された。両社のクラフツマンシップを生かした、モダンなデザインと多様なカラー展開の3つの新作エディションが誕生。",
-   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/10142945/JIL-SANDER-Oliver-Peoples_4-1-e1794288677923.jpg",
-   "tries": 0
-  },
   "https://fashionpost.jp/news/407765": {
    "desc": "Matthieu Blazy (マチュー・ブレイジー) が CHANEL (シャネル) で手がける初のクルーズコレクションのキャンペーンビジュアルが公開された。撮影を手掛けたのは Alec soth (アレック・ソス)。フランス・ビアリッツの海岸にサロンの世界が広がる。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/10181142/CRUISE-2026-27-COLLECTION-CAMPAIGN-1-1-e1794301962782.jpg",
-   "tries": 0
-  },
-  "https://fashionpost.jp/news/407814": {
-   "desc": "STELLA McCARTNEY (ステラ マッカートニー) が日本を代表する画家である奈良美智とのユニセックス コラボレーション コレクションを発表した。3度目となる今回のコレクションは「rock’n’roll forest (ロックンロール フォレスト）」と題され、身に纏うことのできるアート作品を通して、着る人を自然や音楽など、純粋なクリエイティビティと結びつけていく。",
-   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/10193246/SCM_NARA_1x1_10-e1794537664474.jpg",
    "tries": 0
   },
   "https://fashionpost.jp/news/407898": {
@@ -365,6 +355,11 @@
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/10160503/09_FENDI-CRUISE-2027-1-e1796886325349.jpg",
    "tries": 0
   },
+  "https://fashionpost.jp/news/410187": {
+   "desc": "スウェーデンから生まれた TOTEME (トーテム) が、PRE SPRING 27 コレクションを発表。1950年代の彫刻的なシルエットに着想を得たディティールを生かしながらエレガントなエッジを加えることで、クラシックなフェミニニティへの解体と再構築が行われる。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/14133139/PR_PS27-Press-Release-1.jpg",
+   "tries": 0
+  },
   "https://fashionpost.jp/news/410229": {
    "desc": "Paul Smith (ポール・スミス) が、東京・表参道 LOTUS (ロータス) の2階に期間限定のティールーム「Paul’s Tea Shop: A Pop-Up Café by Paul Smith」をオープンした。クリエイティブディレクターを務めたのは、食を通じた空間プロデュースを数多く手がける山本宇一。Paul Smith の美意識をコンセプトに、ファッション、食、カルチャーが交差する。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/14143945/IMG_4029-1-e1797226814691.jpg",
@@ -393,6 +388,11 @@
   "https://fashionpost.jp/news/410358": {
    "desc": "目黒蓮を起用し、これまで3つのチャプターを繰り広げてきた FENDI (フェンディ) のスペシャル企画「JOURNEY – “旅路”」から、第4弾となる最終章が公開。飾らない等身大で、目黒蓮が2026年を振り返る。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/15122943/20261121_FENDI38578mk_v2-1-e1797305568922.jpg",
+   "tries": 0
+  },
+  "https://fashionpost.jp/news/410380": {
+   "desc": "On (オン) が、2027年の干支である「未 (ひつじ) 年」をコンセプトにした限定コレクションを12月17日(木)より発売。 羊たちの「調和のとれた自由な精神」から着想を得た、特別なアイテムが登場する。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/15172044/ss27-year_of_the_goat-ptr-product_still-cloud_x_5_latte_misture-rgb-03-e1797323066689.jpg",
    "tries": 0
   },
   "https://monoque.jp/news/1af3a1078788b59fbe0793c86b46bbb0f77aeae5/": {
@@ -520,24 +520,9 @@
    "img": "https://images.newswitch.jp/images/eab255cb-b22b-461f-b3d0-9a445a95d4fb.jpg",
    "tries": 0
   },
-  "https://newswitch.jp/p/51051": {
-   "desc": "大林組は中高層鉄骨造オフィスの柱・梁（はり）を木質化する耐火被覆工法「Ｏ・Ｍｅｇａ Ｗｏｏｄ Ｘ」で、角形鋼管柱を木材で被覆する「Ｏ・Ｍｅｇａ Ｗｏｏｄ Ｘコラム」と、鉄骨梁を木質化する「Ｏ・Ｍｅｇａ...",
-   "img": "https://images.newswitch.jp/images/035e25b0-9a2c-4628-b6c6-a8eb28451b9f.png",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51056": {
-   "desc": "「平時のうちに薄くあまねく負担してもらったもので、有事になっても慌てないようにする建て付け。有事の平時化ということで賛同している」。石油連盟の木藤俊一会長は２日に国会で成立した「原油等調達多角化法」に...",
-   "img": "https://images.newswitch.jp/images/f4bdcef9-aebf-41bf-be26-cd1dd22b9c06.jpg",
-   "tries": 0
-  },
   "https://newswitch.jp/p/51057": {
    "desc": "東芝は国内でモジュール型データセンター（ＤＣ）の設計・施工サービスの展開を始める。電源や冷却装置を備えたモジュールを複数組み合わせる仕組みで、顧客であるＤＣ事業者のニーズに合わせて柔軟に容量を拡張でき...",
    "img": "https://images.newswitch.jp/images/857ac249-e4e2-44d5-a711-ae2e28edc706.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51058": {
-   "desc": "帝国データバンク（ＴＤＢ）と東京商工リサーチ（ＴＳＲ）が８日発表した１１月の倒産件数によると、ＴＤＢの件数は８５１件（前年同月比６・９％増）、ＴＳＲ調査は８９２件（同１４・６％増）と、ともに３カ月ぶり...",
-   "img": "https://images.newswitch.jp/images/e300d41e-5c3e-4ef3-9384-1a844e5ea442.jpg",
    "tries": 0
   },
   "https://newswitch.jp/p/51059": {
@@ -745,6 +730,11 @@
    "img": "https://images.newswitch.jp/images/9a21c379-7e41-4217-b12b-cc4875418fb3.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/51102": {
+   "desc": "政府は２０２７年４月に行う飲食料品の消費税率引き下げと、中低所得者向けの給付制度「就業者負担軽減支援金」の導入に向けた準備を急ぐ。減税の影響を受ける外食産業のため、飲食代を７％割り引くクーポン券の発行...",
+   "img": "https://images.newswitch.jp/images/fd4aca8e-4ad4-457e-aa3e-4669b0d11950.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/51103": {
    "desc": "ルネサスエレクトロニクスは１５日、シャープの亀山第２工場（三重県亀山市）を取得すると発表した。買収額は８５０億円。１―２年後の稼働を目指し、２０２７年４月９日に取得する。ルネサスはこれまで自社の生産拠...",
    "img": "https://images.newswitch.jp/images/adc4abd2-2a78-4876-b902-4d407e70bf03.jpg",
@@ -769,6 +759,16 @@
    "desc": "ＡＩ（人工知能）データセンター（ＤＣ）の拡大により、そこで使われる光ファイバーなどの旺盛な需要を取り込んできた電線大手各社。２０２６年度は通期業績予想を相次いで上方修正した。ただ、そのＤＣ建設に対して...",
    "img": "https://images.newswitch.jp/images/a543e3a0-0cef-40ba-9852-c8d3f73bfdf9.png",
    "tries": 0
+  },
+  "https://newswitch.jp/p/51108": {
+   "desc": "２０２５年末以降に顕在化したメモリー価格の高騰が、２６年の半導体市場の急成長をけん引した。ＡＩ（人工知能）用途にデータセンター（ＤＣ）向けの広帯域メモリー（ＨＢＭ）の需要が急増し、メーカー各社が生産を...",
+   "img": "https://images.newswitch.jp/images/1cd6c0d3-ee8b-4f2f-976d-4cc475da4635.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51109": {
+   "desc": "東京大学の黒田康介大学院生と大西亘准教授らは、半導体成膜装置の流量制御を高度化するバルブ制御技術を開発した。反復学習制御で配管の長さや形などの影響を学習して取り除く。実験では目標流量の誤差が０・５％と...",
+   "img": "https://images.newswitch.jp/images/f8474af6-0a96-4796-a862-c798b0b08ed2.jpg",
+   "tries": 0
   }
  },
  "bijutsutecho": {},
@@ -776,10 +776,7 @@
  "monoque": {},
  "newswitch": {
   "https://newswitch.jp/p/50868": "2026-12-11T00:58:06.902270+09:00",
-  "https://newswitch.jp/p/51051": "2026-12-11T12:53:18.572297+09:00",
-  "https://newswitch.jp/p/51056": "2026-12-11T17:02:45.291732+09:00",
   "https://newswitch.jp/p/51057": "2026-12-12T06:23:30.007325+09:00",
-  "https://newswitch.jp/p/51058": "2026-12-12T06:23:30.007325+09:00",
   "https://newswitch.jp/p/51059": "2026-12-12T06:23:30.007325+09:00",
   "https://newswitch.jp/p/51062": "2026-12-12T14:45:00.683600+09:00",
   "https://newswitch.jp/p/51063": "2026-12-12T14:45:00.683600+09:00",
@@ -821,11 +818,14 @@
   "https://newswitch.jp/p/51099": "2026-12-16T06:17:08.104489+09:00",
   "https://newswitch.jp/p/51100": "2026-12-17T06:17:09.212764+09:00",
   "https://newswitch.jp/p/51101": "2026-12-17T06:17:09.212764+09:00",
+  "https://newswitch.jp/p/51102": "2026-12-17T12:17:09.831491+09:00",
   "https://newswitch.jp/p/51103": "2026-12-17T06:17:09.212764+09:00",
   "https://newswitch.jp/p/51104": "2026-12-17T06:17:09.212764+09:00",
   "https://newswitch.jp/p/51105": "2026-12-17T06:17:09.212764+09:00",
   "https://newswitch.jp/p/51106": "2026-12-17T06:17:09.212764+09:00",
-  "https://newswitch.jp/p/51107": "2026-12-17T06:17:09.212764+09:00"
+  "https://newswitch.jp/p/51107": "2026-12-17T06:17:09.212764+09:00",
+  "https://newswitch.jp/p/51108": "2026-12-17T12:17:09.831491+09:00",
+  "https://newswitch.jp/p/51109": "2026-12-17T12:17:09.831491+09:00"
  },
  "uomo": {}
 }

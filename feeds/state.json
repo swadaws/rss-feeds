@@ -1,10 +1,5 @@
 {
  "__enrich__": {
-  "https://bijutsutecho.com/magazine/news/exhibition/33438": {
-   "desc": "東京・原宿の太田記念美術館で、展覧会「遊廓の美術史」が開催される。江戸から明治までの約300年間にわたる浮世絵など215点を通じて、遊廓の表現の変遷をたどるとともに、その美と虚構を…",
-   "img": "https://bt.imgix.net/magazine/33438/main/1796720968211_78652cb2c6b060dfcdf8e2d45c91cb12.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/exhibition/33440": {
    "desc": "今週から来週にかけて閉幕／開幕する展覧会のなかから、とくに注目したいものをピックアップしてお届け。なお、最新情報は各館公式サイトを参照してほしい。",
    "img": "https://bt.imgix.net/magazine/33440/main/1796831163973_dc7612595616f88f733d4d8ae78d69d8.jpg?v=42&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -33,6 +28,11 @@
   "https://bijutsutecho.com/magazine/news/exhibition/33466": {
    "desc": "横浜美術館で、「パブロ・ピカソ展 生きた、描いた、つながった（仮）」が開催される。会期は2028年2月5日〜5月7日。なお、本展は大阪にも巡回する。",
    "img": "https://bt.imgix.net/magazine/33466/main/1797302490382_f934ce1ebdae2b29a4d7001b0a5c25f8.jpg?v=14&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/exhibition/33477": {
+   "desc": "2027年2月、京都駅東南部エリアに開業する体験型アートセンター「スーパーブルー 京都」。そのオープニング展「ジェームズ・タレル：Blue Sea Sky」の詳細が発表された。初期…",
+   "img": "https://bt.imgix.net/magazine/33477/main/1797481121671_9b8a71e9f3f30b8f0d78f0ea2dd29314.jpg?v=4&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/headline/33454": {

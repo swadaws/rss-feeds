@@ -420,8 +420,8 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://monoque.jp/news/4dad0c3bbe25214ae489e993f790388420f32729/": {
-   "desc": "セイコーエプソンは 10 月 29 日、昨年 6 月に開発を発表した人協働ロボット「 AX6-A901S 」（ = 写真、 6 ㌔グラム可搬、アーム長 900 ㍉メートル）と小型コントローラー「 RC-A101 」の受注をエプソンジャパンを通じて始めた。価格はオープン。",
+  "https://monoque.jp/news/4d4aa825ed92856640eacf73253aea72e724e736/": {
+   "desc": "鍛鋼品及び熱交換器の一貫生産体制を強みに創業 100 年を迎えた瀬尾高圧工業は、新たに「 AM 事業課」を発足させ、金属 3D プリンターによる受託製造事業に本格参入した。導入設備は、サポートレスや高アスペクト比造形に強みを持つ米 Velo3D 社製金属 3D プリンター「 Sapphire 」。材料切断から鍛造、熱処理、機械加工、検査まで自社で完結する一貫製造体制と、原子力発電向け部品などで培った厳格な品質保証体制を組み合わせ、航空宇宙産業をはじめとする高付加価値分野の需要開拓を狙う。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
@@ -432,6 +432,11 @@
   },
   "https://monoque.jp/news/5a6ace8ef4ae00cfa90f4937bfc387e4577438ad/": {
    "desc": "サンドビック・コロマントは 11 月 10 日から 2 日間、名古屋市内で「 TechDays 2026 」を開催した。同展は世界各地の主要拠点で開催され日本では初。工具に加えてプログラム作成やシミュレーション、測定など加工の前後工程を様々な製品やソフトで支援し、サイクルタイムを短縮する提案が行われた。",
+   "img": "https://monoque.jp/assets/images/favicon.png",
+   "tries": 0
+  },
+  "https://monoque.jp/news/6687292309907771f8b77121229265d1a2c3e16f/": {
+   "desc": "作業着やユニフォームの開発・販売を手掛ける TAMAYURA （本社 : 大阪府枚方市、岡本哲社長）は、 11 月 16 日に大阪府枚方市新町の「 HirakataWoven 」 5 階へ本社機能を一部移転した。旧本社を営業・物流拠点としつつ、新本社の「 TAMAYURA HeadOffice 」は管理や商品部、 EC などの部門を集約した。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
@@ -465,11 +470,6 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://monoque.jp/news/953786b0d3842c49bd82ae967d43d6a98beea9fd/": {
-   "desc": "ノーリツとグループ会社のハーマン、積水ハウスの 3 社は、家庭での CO2 排出削減に向け、水素ガスを燃料とする家庭用ビルトイン型コンロを用いた居住環境評価の共同研究を 11 月から開始した。「ビルトインタイプの水素コンロを使った実環境での検証は国内初の取り組み」（同社）という。",
-   "img": "https://monoque.jp/assets/images/favicon.png",
-   "tries": 0
-  },
   "https://monoque.jp/news/aafc4b1efa28b97746d5a392411ffa5f186b38cc/": {
    "desc": "エンドエフェクターなどの搬送ソリューションを提供するシュマルツグループの「電動バランサー NEO30 」が（公財）日本デザイン振興会主催の 2026 年度グッドデザイン賞を受賞した。シュマルツ（神奈川県横浜市）と Binar Handling AB 社（スウェーデンに本社を置くグループの中核企業）による共同受賞。",
    "img": "https://monoque.jp/assets/images/favicon.png",
@@ -490,13 +490,13 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://monoque.jp/news/df64504f0b277669c6801256372f6da0910aa145/": {
-   "desc": "（一社）日本電機工業会（ JEMA 、楠見雄規会長）は 11 月 19 日、電気機器の 2026 年度上期実績と下期の見通しを発表した。重電機器の上期国内生産額は 1 兆 9604 億円で、前年同期比 12 ・ 4% 増だった。",
+  "https://monoque.jp/news/d60fd504d03b04c4499663c93e56c07c63f3dd8e/": {
+   "desc": "松井製作所は欧州のグループ会社を通じ、フランスの低速粉砕機メーカー・ MODITEC （モディテック）の全株式を取得した。モディテックは樹脂成形業界向けに 30 カ国以上の販売網を通じ、累計約 2 万台の導入実績を持つ。買収により松井製作所は工程内リサイクル分野の製品を拡充。 EMEA （欧州・中東・アフリカ）における事業基盤を強化する構えだ。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://monoque.jp/news/e59ab3cf02a9df0ef440b6f251ee6a9f68cd6bc5/": {
-   "desc": "第 39 回東大阪産業展「テクノメッセ東大阪 2026 」が 11 月 4 日と 5 日、大阪市のマイドームおおさかで開催、約 9000 人が来場し賑わった。",
+  "https://monoque.jp/news/df64504f0b277669c6801256372f6da0910aa145/": {
+   "desc": "（一社）日本電機工業会（ JEMA 、楠見雄規会長）は 11 月 19 日、電気機器の 2026 年度上期実績と下期の見通しを発表した。重電機器の上期国内生産額は 1 兆 9604 億円で、前年同期比 12 ・ 4% 増だった。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },

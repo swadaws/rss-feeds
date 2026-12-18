@@ -395,6 +395,11 @@
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/15172044/ss27-year_of_the_goat-ptr-product_still-cloud_x_5_latte_misture-rgb-03-e1797323066689.jpg",
    "tries": 0
   },
+  "https://monoque.jp/news/19cbb77b1caa751f6313d5cae4de0143b0e90f3b/": {
+   "desc": "山善の協力工事会社などで組織する「山善安衛会」は 11 月 27 日、大阪市西区の山善第 3 ビルにて西日本支部第 3 回安全大会を開催した。会員企業 37 社 42 人が参集し、施工現場における安全意識の高揚を図ったほか、終了後の情報交換会では活発な意見交換を行い、今後のさらなる発展と無事故・無災害を誓い合った。",
+   "img": "https://monoque.jp/assets/images/favicon.png",
+   "tries": 0
+  },
   "https://monoque.jp/news/1af3a1078788b59fbe0793c86b46bbb0f77aeae5/": {
    "desc": "日東工器（東京都大田区仲池上 2-9-4 、 TEL.03-3755-1111 ）はねじ締め用電動ドライバー「ブラシレスデルボ A シリーズ DLV10A/DLV17A/DLV20A 」「同 S シリーズ DLV10S/DLV17S/DLV20S 」を 11 月 2 日に発売した。スマートフォンやタブレットなどのモバイル機器の組立で、樹脂製ケースの破損を防ぐため低トルクでのねじ締めが求められるのに応えた。",
    "img": "https://monoque.jp/assets/images/favicon.png",
@@ -480,13 +485,13 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://monoque.jp/news/b3fbd1a3bf51eb08ab2fb19ddccd3209f491733d/": {
-   "desc": "アマダマシナリーは 11 月 4 日、鉄構加工機分野で世界的な実績を持つオランダの Voortman Steel Machinery と ODM 提携を締結したと発表した。アマダマシナリーは Voortman 社からの ODM 供給を受け、鉄構加工機の日本での展開を進める。",
+  "https://monoque.jp/news/b508508d8bbc98aa8e90717823fb985a36b65d7f/": {
+   "desc": "半導体、データセンター、医療、航空宇宙、さらにはヒューマノイドロボット ―― 。急速に立ち上がる成長産業の現場で、微細・精密加工の重要性は一段と高まっている。総合工具メーカーのオーエスジーは今、従来からの大きな柱である自動車産業に加えて、微細・精密分野をもう一つの大きな柱とする取り組みを進めている。執行役員デザインセンター長の桝田典宏氏に、その戦略と開発体制の変革を聞いた。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://monoque.jp/news/b508508d8bbc98aa8e90717823fb985a36b65d7f/": {
-   "desc": "半導体、データセンター、医療、航空宇宙、さらにはヒューマノイドロボット ―― 。急速に立ち上がる成長産業の現場で、微細・精密加工の重要性は一段と高まっている。総合工具メーカーのオーエスジーは今、従来からの大きな柱である自動車産業に加えて、微細・精密分野をもう一つの大きな柱とする取り組みを進めている。執行役員デザインセンター長の桝田典宏氏に、その戦略と開発体制の変革を聞いた。",
+  "https://monoque.jp/news/c3209ae0cbb65d8a4d1d62cd8f64cae4296a940e/": {
+   "desc": "川崎重工業は 11 月 27 日、ドイツの Beckhoff Automation GmbH & Co. KG （以下、ベッコフ）と、次世代コントローラを核とした柔軟で拡張性の高いロボットシステムの実現に向け、協業で基本合意（ MOU ）した。ドイツ・ニュルンベルクで開催された産業オートメーション展「 SPS 2026 」で締結した。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
@@ -497,11 +502,6 @@
   },
   "https://monoque.jp/news/df64504f0b277669c6801256372f6da0910aa145/": {
    "desc": "（一社）日本電機工業会（ JEMA 、楠見雄規会長）は 11 月 19 日、電気機器の 2026 年度上期実績と下期の見通しを発表した。重電機器の上期国内生産額は 1 兆 9604 億円で、前年同期比 12 ・ 4% 増だった。",
-   "img": "https://monoque.jp/assets/images/favicon.png",
-   "tries": 0
-  },
-  "https://monoque.jp/news/f64df44a7cdba5d94f305b8d2996a67dc38b2870/": {
-   "desc": "コロナは（公社）発明協会が主催する「令和 8 年度関東地方発明表彰」で「新潟県発明協会会長賞」「発明奨励賞」をそれぞれ受賞した。今回の受賞で 1989 （平成元）年以降の同社の地方発明表彰受賞件数は累計 97 件となった。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
@@ -518,6 +518,11 @@
   "https://newswitch.jp/p/50868": {
    "desc": "日本キヤリアが、データセンター（ＤＣ）向けの冷却機器で攻勢をかけている。親会社の米キヤリアがグローバル展開してきた大型空冷式スクリューチラー（循環液温調装置）を国内市場に導入。一方、以前から日本展開し...",
    "img": "https://images.newswitch.jp/images/eab255cb-b22b-461f-b3d0-9a445a95d4fb.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51065": {
+   "desc": "免許返納後の高齢者向け 西川精機製作所（東京都江戸川区、西川喜久代表取締役）は、２０２７年度に４輪の特定小型原動機付き自転車「ＢｌｕｅＪａｙ（ブルージェー）」を全国で製造・販売するための基盤整備を本格...",
+   "img": "https://images.newswitch.jp/images/990398aa-302e-4a80-8a7d-24b079abb10b.jpg",
    "tries": 0
   },
   "https://newswitch.jp/p/51066": {
@@ -730,11 +735,6 @@
    "img": "https://images.newswitch.jp/images/15b264b5-a4b4-4c19-8c2a-0b2e0d163b1f.jpg",
    "tries": 0
   },
-  "https://newswitch.jp/p/51120": {
-   "desc": "自民党の税制調査会は１６日、電気自動車（ＥＶ）について導入する自動車重量税の特例加算措置で、上乗せ額を年間４２００―９４００円とする政府案を了承した。ＥＶの軽自動車に対する加算額は年一律３０００円に、...",
-   "img": "https://images.newswitch.jp/images/b049606e-bb14-42d8-a3df-a333a9acdd54.jpg",
-   "tries": 0
-  },
   "https://newswitch.jp/p/51121": {
    "desc": "ＨＡＲＥ（福岡市博多区、早川豪最高経営責任者〈ＣＥＯ〉）は、企業の魅力を学生に伝え、応募や入社につなげる採用支援事業の成果事例を公表した。富山県の企業を支援したケースでは、「若手が意見を言いやすい社風...",
    "img": "https://images.newswitch.jp/images/a2126a73-9709-4a4c-9d38-51e1bab556bb.jpg",
@@ -776,6 +776,7 @@
  "monoque": {},
  "newswitch": {
   "https://newswitch.jp/p/50868": "2026-12-11T00:58:06.902270+09:00",
+  "https://newswitch.jp/p/51065": "2026-12-18T09:17:09.259771+09:00",
   "https://newswitch.jp/p/51066": "2026-12-13T14:03:56.530226+09:00",
   "https://newswitch.jp/p/51069": "2026-12-13T14:03:56.530226+09:00",
   "https://newswitch.jp/p/51071": "2026-12-14T12:17:14.190619+09:00",
@@ -818,7 +819,6 @@
   "https://newswitch.jp/p/51108": "2026-12-17T12:17:09.831491+09:00",
   "https://newswitch.jp/p/51109": "2026-12-17T12:17:09.831491+09:00",
   "https://newswitch.jp/p/51110": "2026-12-18T06:17:10.444898+09:00",
-  "https://newswitch.jp/p/51120": "2026-12-18T06:17:10.444898+09:00",
   "https://newswitch.jp/p/51121": "2026-12-18T06:17:10.444898+09:00",
   "https://newswitch.jp/p/51122": "2026-12-18T06:17:10.444898+09:00",
   "https://newswitch.jp/p/51123": "2026-12-18T06:17:10.444898+09:00",

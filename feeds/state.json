@@ -75,6 +75,11 @@
    "img": "https://bt.imgix.net/magazine/33470/main/1797413555830_4ad5f0a02a590a546f9956b7d8afc2f6.jpg?v=27&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
+  "https://bijutsutecho.com/magazine/news/exhibition/33475": {
+   "desc": "今週閉幕する／開幕した展覧会のなかから、とくに注目したいものをピックアップしてお届け。なお、最新情報は各館公式サイトを参照してほしい。",
+   "img": "https://bt.imgix.net/magazine/33475/main/1797494082752_fe7f805e82f0514bbcbb4d8554a48e23.jpg?v=29&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
   "https://bijutsutecho.com/magazine/news/exhibition/33477": {
    "desc": "2027年2月、京都駅東南部エリアに開業する体験型アートセンター「スーパーブルー 京都」。そのオープニング展「ジェームズ・タレル：Blue Sea Sky」の詳細が発表された。初期…",
    "img": "https://bt.imgix.net/magazine/33477/main/1797481121671_9b8a71e9f3f30b8f0d78f0ea2dd29314.jpg?v=4&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -105,6 +110,11 @@
    "img": "https://bt.imgix.net/magazine/33460/main/1797239270982_bee260059bcf8fd239f4c77f2b8b0800.jpg?v=5&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
+  "https://bijutsutecho.com/magazine/news/promotion/33401": {
+   "desc": "富山県美術館が3年に一度開催する国際公募ポスター展「第15回世界ポスタートリエンナーレトヤマ 2027（IPT2027）」の作品募集が、2027年1月14日〜3月12日に行われる。…",
+   "img": "https://bt.imgix.net/magazine/33401/main/1796023761292_b3df76e894006c30c1b522dc38667723.png?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
   "https://bijutsutecho.com/magazine/news/report/33272": {
    "desc": "大阪・吹田の国立民族学博物館で、特別展・令和8年度アイヌ工芸品展「沙流川（さるがわ）に生きる ──サルンクㇽの近代 Nupursar kotan ta: sinrit orwano…",
    "img": "https://bt.imgix.net/magazine/33272/main/1793346187755_1a2d87dd284059a0260c4bbdcd2f2a39.jpg?v=48&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -118,11 +128,6 @@
   "https://bijutsutecho.com/magazine/news/report/33423": {
    "desc": "青森県弘前市の弘前れんが倉庫美術館で、「⼤正⇄令和アヴァンギャルド展」が開幕した。会期は2027年5月16日まで。会場の様子をレポートする。",
    "img": "https://bt.imgix.net/magazine/33423/main/1797043760479_9f354c68cc5e3865b11a06eb75690350.jpg?v=48&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/report/33430": {
-   "desc": "青森県の十和田市現代美術館で「スティーヴ・ビショップ 建物をめぐる3つのフィルム」展が開幕した。会期は2027年3月31日まで。会場の様子をレポートする。",
-   "img": "https://bt.imgix.net/magazine/33430/main/1796818411807_55f1a2da11b62156a39ee1720a8751b4.jpg?v=35&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/report/33431": {
@@ -575,11 +580,6 @@
    "img": "https://images.newswitch.jp/images/eab255cb-b22b-461f-b3d0-9a445a95d4fb.jpg",
    "tries": 0
   },
-  "https://newswitch.jp/p/51066": {
-   "desc": "地域に新たな価値創出 国土交通省は不動産業者を核として交通や福祉、教育、金融など多分野の関係者がネットワークを構築し、地域の価値を高めるための「地域価値共創・産学官プラットフォーム」を開設した。多くの...",
-   "img": "https://images.newswitch.jp/images/8077597f-3b8f-4618-b853-fa7c0114b5a6.jpg",
-   "tries": 0
-  },
   "https://newswitch.jp/p/51071": {
    "desc": "太陽誘電はＡＩ（人工知能）を活用した研究開発の効率化を進めている。主力のコンデンサーなどの開発では材料レベルから特性を作り込み、設計のパラメーターは多岐にわたる。熟練技能者の勘と経験に頼る部分が多く、...",
    "img": "https://images.newswitch.jp/images/0f391d9a-dc2f-4774-a4fe-13a3983aaf91.jpg",
@@ -820,6 +820,11 @@
    "img": "https://images.newswitch.jp/images/7931aa01-247c-46ab-8f3f-64b479f7d680.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/51129": {
+   "desc": "世界最高の研究水準を目指す「国際卓越研究大学」制度の第２期公募は、東京科学大学と京都大学を採択し、国内最高峰の東京大学は落選に終わった。制度の旗振り役であり、審査を担う有識者会議座長の上山隆大内閣府本...",
+   "img": "https://images.newswitch.jp/images/99b23e57-43d1-4547-be7f-6dd34950d697.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/51135": {
    "desc": "三菱グループが共有する理念や歴史を次世代へいかに伝え、各社の事業や社員の行動に根付かせるか。三菱広報委員会の常任幹事を務める８社の広報担当部長らに、継承の意義と発信・浸透のあり方を聞く。 三菱商事広...",
    "img": "https://images.newswitch.jp/images/bfa7831c-8c3b-405d-97ca-ce3fd6c6c84d.jpg",
@@ -831,7 +836,6 @@
  "monoque": {},
  "newswitch": {
   "https://newswitch.jp/p/50868": "2026-12-11T00:58:06.902270+09:00",
-  "https://newswitch.jp/p/51066": "2026-12-13T14:03:56.530226+09:00",
   "https://newswitch.jp/p/51071": "2026-12-14T12:17:14.190619+09:00",
   "https://newswitch.jp/p/51072": "2026-12-14T06:17:09.718771+09:00",
   "https://newswitch.jp/p/51073": "2026-12-14T06:17:09.718771+09:00",
@@ -880,6 +884,7 @@
   "https://newswitch.jp/p/51126": "2026-12-18T12:17:20.308133+09:00",
   "https://newswitch.jp/p/51127": "2026-12-18T06:17:10.444898+09:00",
   "https://newswitch.jp/p/51128": "2026-12-18T12:17:20.308133+09:00",
+  "https://newswitch.jp/p/51129": "2026-12-18T16:17:09.679873+09:00",
   "https://newswitch.jp/p/51135": "2026-12-18T06:17:10.444898+09:00"
  },
  "uomo": {}

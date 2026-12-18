@@ -1,5 +1,45 @@
 {
  "__enrich__": {
+  "https://bijutsutecho.com/magazine/news/exhibition/33394": {
+   "desc": "千葉県にある千葉市美術館で、企画展「八木一夫、その家族」が開催される。会期は12月9日〜2027年2月11日。",
+   "img": "https://bt.imgix.net/magazine/33394/main/1796603942270_d7cb6e7ff83191884c002d69056a1a81.jpg?v=8&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/exhibition/33418": {
+   "desc": "東京・両国の東京都江戸東京博物館で、企画展「徳川将軍家の幕末・明治―天璋院篤姫とその時代―」が開催される。会期は2027年1月2日〜2月14日。",
+   "img": "https://bt.imgix.net/magazine/33418/main/1796358958053_b4a4e18b5842d4f2f7a79f6faf3b7783.jpg?v=17&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/exhibition/33424": {
+   "desc": "東京・六本木の森美術館で、展覧会「世界はあそびでできている：アート・子ども・社会」が開催される。会期は2027年4月29日〜9月23日。マーティン・クリードやソ・ドホ、具体美術協会…",
+   "img": "https://bt.imgix.net/magazine/33424/main/1796308373176_e2d60d8c626fc0a01a6631c70952b547.jpg?v=8&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/exhibition/33427": {
+   "desc": "長野県立美術館で、善光寺御開帳を記念した展覧会「善光寺御開帳記念―祈りの美 国宝、重文が紡ぐ名刀物語」が開催される。会期は2027年4月17日〜6月15日。",
+   "img": "https://bt.imgix.net/magazine/33427/main/1796346013392_62e0eb24d4d1aa9ab2b37ce7aa0244c1.jpg?v=5&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/exhibition/33432": {
+   "desc": "福島県北塩原村の諸橋近代美術館が、設備改修工事に伴う約1年半の休館を経て、2027年4月に再開館する。再開館にあわせ、展示室の空調や照明の刷新、カフェ・ショップの拡充、高校生以下の…",
+   "img": "https://bt.imgix.net/magazine/33432/main/1796604231609_4f019f48bcc9b336748dc31dc7a96626.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/exhibition/33433": {
+   "desc": "長野・軽井沢の軽井沢安東美術館で、秋田県立美術館との交流展「藤田嗣治が愛したマドレーヌ・ルクー」が2027年2月13日より開催される。藤田の代表作《秋田の行事》誕生から90周年の節…",
+   "img": "https://bt.imgix.net/magazine/33433/main/1796625558967_edc1bc393e4a47f6b628d1792de3b1df.png?v=5&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/exhibition/33435": {
+   "desc": "大阪府の箕面市立市民ギャラリー「チカノバ」で、「大阪府20世紀美術コレクション 箕面新春移動展」と、神馬啓佑絵画展「タイムゾーン」が開催される。会期は2027年1月13日〜2月13…",
+   "img": "https://bt.imgix.net/magazine/33435/main/1796689121113_44195a3afc9b34d2d99e35e0164aa468.jpg?v=5&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/exhibition/33438": {
+   "desc": "東京・原宿の太田記念美術館で、展覧会「遊廓の美術史」が開催される。江戸から明治までの約300年間にわたる浮世絵など215点を通じて、遊廓の表現の変遷をたどるとともに、その美と虚構を…",
+   "img": "https://bt.imgix.net/magazine/33438/main/1796720968211_78652cb2c6b060dfcdf8e2d45c91cb12.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
   "https://bijutsutecho.com/magazine/news/exhibition/33440": {
    "desc": "今週から来週にかけて閉幕／開幕する展覧会のなかから、とくに注目したいものをピックアップしてお届け。なお、最新情報は各館公式サイトを参照してほしい。",
    "img": "https://bt.imgix.net/magazine/33440/main/1796831163973_dc7612595616f88f733d4d8ae78d69d8.jpg?v=42&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -30,6 +70,11 @@
    "img": "https://bt.imgix.net/magazine/33466/main/1797302490382_f934ce1ebdae2b29a4d7001b0a5c25f8.jpg?v=14&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
+  "https://bijutsutecho.com/magazine/news/exhibition/33470": {
+   "desc": "広島市現代美術館でタイ出身作家のソム・スパパリンヤの日本初個展「ソム・スパパリンヤ：ノンフィクション」が開催される。会期は2027年2月13日〜5月23日。",
+   "img": "https://bt.imgix.net/magazine/33470/main/1797413555830_4ad5f0a02a590a546f9956b7d8afc2f6.jpg?v=27&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
   "https://bijutsutecho.com/magazine/news/exhibition/33477": {
    "desc": "2027年2月、京都駅東南部エリアに開業する体験型アートセンター「スーパーブルー 京都」。そのオープニング展「ジェームズ・タレル：Blue Sea Sky」の詳細が発表された。初期…",
    "img": "https://bt.imgix.net/magazine/33477/main/1797481121671_9b8a71e9f3f30b8f0d78f0ea2dd29314.jpg?v=4&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -45,6 +90,11 @@
    "img": "https://bt.imgix.net/magazine/33454/main/1797211880907_425422972fe35349256197bbd3711d4f.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
+  "https://bijutsutecho.com/magazine/news/market/33439": {
+   "desc": "毎日オークションとSBIアートオークションが、2027年4月1日付でオークション事業を統合。新会社「SBI毎日オークション株式会社」（サービス名称：MSBIオークション）として事業…",
+   "img": "https://bt.imgix.net/magazine/33439/main/1796788566815_73d97074daf3da5f6dac90c96342ee68.jpg?v=3&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
   "https://bijutsutecho.com/magazine/news/market/33458": {
    "desc": "12月11日、フランス・パリで行われたオークションで、葛飾北斎の《冨嶽三十六景 神奈川沖浪裏》が274万3280ユーロ（約4億7700万円）で落札され、日本の版画作品として世界最高…",
    "img": "https://bt.imgix.net/magazine/33458/main/1797223359608_8489cb7ac8049b5ac8fd230fea41d760.jpg?v=7&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -55,14 +105,14 @@
    "img": "https://bt.imgix.net/magazine/33460/main/1797239270982_bee260059bcf8fd239f4c77f2b8b0800.jpg?v=5&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/promotion/33401": {
-   "desc": "富山県美術館が3年に一度開催する国際公募ポスター展「第15回世界ポスタートリエンナーレトヤマ 2027（IPT2027）」の作品募集が、2027年1月14日〜3月12日に行われる。…",
-   "img": "https://bt.imgix.net/magazine/33401/main/1796023761292_b3df76e894006c30c1b522dc38667723.png?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/report/33272": {
    "desc": "大阪・吹田の国立民族学博物館で、特別展・令和8年度アイヌ工芸品展「沙流川（さるがわ）に生きる ──サルンクㇽの近代 Nupursar kotan ta: sinrit orwano…",
    "img": "https://bt.imgix.net/magazine/33272/main/1793346187755_1a2d87dd284059a0260c4bbdcd2f2a39.jpg?v=48&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/report/33398": {
+   "desc": "群馬県の太田市美術館・図書館で、近藤聡乃の個展「近藤聡乃 夢のタイトル」が開幕した。会期は2027年1月24日まで。会場の様子をレポートする。",
+   "img": "https://bt.imgix.net/magazine/33398/main/1796004136777_866a2a5b697be36da79e02ee6e0b46b7.jpg?v=34&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/report/33423": {
@@ -73,6 +123,11 @@
   "https://bijutsutecho.com/magazine/news/report/33430": {
    "desc": "青森県の十和田市現代美術館で「スティーヴ・ビショップ 建物をめぐる3つのフィルム」展が開幕した。会期は2027年3月31日まで。会場の様子をレポートする。",
    "img": "https://bt.imgix.net/magazine/33430/main/1796818411807_55f1a2da11b62156a39ee1720a8751b4.jpg?v=35&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/report/33431": {
+   "desc": "アートチーム・目［mé］によるプロジェクト《まさゆめ》が、12月5日朝、東京・代々木公園に登場した。5年ぶりの再展示をレポートする。",
+   "img": "https://bt.imgix.net/magazine/33431/main/1796440342274_16ced7cda90c2a46a8f136c466f0f77b.jpg?v=10&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/report/33434": {
@@ -520,19 +575,9 @@
    "img": "https://images.newswitch.jp/images/eab255cb-b22b-461f-b3d0-9a445a95d4fb.jpg",
    "tries": 0
   },
-  "https://newswitch.jp/p/51065": {
-   "desc": "免許返納後の高齢者向け 西川精機製作所（東京都江戸川区、西川喜久代表取締役）は、２０２７年度に４輪の特定小型原動機付き自転車「ＢｌｕｅＪａｙ（ブルージェー）」を全国で製造・販売するための基盤整備を本格...",
-   "img": "https://images.newswitch.jp/images/990398aa-302e-4a80-8a7d-24b079abb10b.jpg",
-   "tries": 0
-  },
   "https://newswitch.jp/p/51066": {
    "desc": "地域に新たな価値創出 国土交通省は不動産業者を核として交通や福祉、教育、金融など多分野の関係者がネットワークを構築し、地域の価値を高めるための「地域価値共創・産学官プラットフォーム」を開設した。多くの...",
    "img": "https://images.newswitch.jp/images/8077597f-3b8f-4618-b853-fa7c0114b5a6.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51069": {
-   "desc": "ラピダス（東京都千代田区、小池淳義社長）は９日、製造シミュレーションとデジタルツインの統合基盤「Ｒａｐｉｄｕｓ ＤＲＥＡＭ」を発表した。同日開幕した半導体分野の総合展示会「セミコン・ジャパン２０２６」...",
-   "img": "https://images.newswitch.jp/images/6e2aaf92-0410-4b28-b22f-fd3d41af5729.jpg",
    "tries": 0
   },
   "https://newswitch.jp/p/51071": {
@@ -760,9 +805,19 @@
    "img": "https://images.newswitch.jp/images/b550f962-d36d-44fa-8251-c21b9e0d1b95.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/51126": {
+   "desc": "三井化学は１６日、自動車関連を主とする「モビリティソリューション事業」について、非経常的な損益を除くコア営業利益の２０２９年３月期の目標を２５年１１月公表値から７０億円引き下げると発表した。２６年３月...",
+   "img": "https://images.newswitch.jp/images/896aacc9-4f67-4620-ac34-ecf4a2f89c56.png",
+   "tries": 0
+  },
   "https://newswitch.jp/p/51127": {
    "desc": "公正取引委員会は１６日、航空機部品の製造委託先に治具などを無償で保管させていたとして、三菱重工業に対し、改正前の下請代金支払遅延等防止法に基づく勧告を行った。 三菱重工によると、公取委の調査で同法に...",
    "img": "https://images.newswitch.jp/images/79d41b04-b916-400b-b48e-6f428c2306cf.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51128": {
+   "desc": "日立建機は大規模鉱山向けのリジッドダンプトラック「ＥＨ３５００ＡＣ―５」の受注を始めた。従来機を全面刷新し、油圧ショベルの製造で培った製缶技術を活用してフレームの溶接構造といった車体構造を最適化。車体...",
+   "img": "https://images.newswitch.jp/images/7931aa01-247c-46ab-8f3f-64b479f7d680.jpg",
    "tries": 0
   },
   "https://newswitch.jp/p/51135": {
@@ -776,9 +831,7 @@
  "monoque": {},
  "newswitch": {
   "https://newswitch.jp/p/50868": "2026-12-11T00:58:06.902270+09:00",
-  "https://newswitch.jp/p/51065": "2026-12-18T09:17:09.259771+09:00",
   "https://newswitch.jp/p/51066": "2026-12-13T14:03:56.530226+09:00",
-  "https://newswitch.jp/p/51069": "2026-12-13T14:03:56.530226+09:00",
   "https://newswitch.jp/p/51071": "2026-12-14T12:17:14.190619+09:00",
   "https://newswitch.jp/p/51072": "2026-12-14T06:17:09.718771+09:00",
   "https://newswitch.jp/p/51073": "2026-12-14T06:17:09.718771+09:00",
@@ -824,7 +877,9 @@
   "https://newswitch.jp/p/51123": "2026-12-18T06:17:10.444898+09:00",
   "https://newswitch.jp/p/51124": "2026-12-18T06:17:10.444898+09:00",
   "https://newswitch.jp/p/51125": "2026-12-18T06:17:10.444898+09:00",
+  "https://newswitch.jp/p/51126": "2026-12-18T12:17:20.308133+09:00",
   "https://newswitch.jp/p/51127": "2026-12-18T06:17:10.444898+09:00",
+  "https://newswitch.jp/p/51128": "2026-12-18T12:17:20.308133+09:00",
   "https://newswitch.jp/p/51135": "2026-12-18T06:17:10.444898+09:00"
  },
  "uomo": {}

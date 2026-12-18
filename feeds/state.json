@@ -155,11 +155,6 @@
    "img": "https://bt.imgix.net/magazine/33451/main/1796970425986_b3f746c9ee4d437a935a7b2f3d8e83c1.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://fashionpost.jp/news/407382": {
-   "desc": "第39回東京国際映画祭の提携企画として、Kering (ケリング) 主催のケリング「Women In Motion (ウーマン・イン・モーション)」トークが10月27日 (火)、TOHOシネマズ 六本木ヒルズにて開催された。2015年にカンヌ国際映画祭で始まり、映画界における女性の活躍と課題に光を当ててきた同プログラム。今回は、映画監督の是枝裕和によるオープニングスピーチに続き、歌手・俳優の二宮和也、アカデミー・ミュージアム館長兼プレジデント、アカデミー・コレクション統括責任者の Amy Homma (エイミー・ホンマ)、映画『国宝』を手がけたプロデューサーの村田千恵子が登壇。世界的な注目を集…",
-   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/07221911/75c140d3601436d9bf49d9f8aa3af58a.jpg",
-   "tries": 0
-  },
   "https://fashionpost.jp/news/407765": {
    "desc": "Matthieu Blazy (マチュー・ブレイジー) が CHANEL (シャネル) で手がける初のクルーズコレクションのキャンペーンビジュアルが公開された。撮影を手掛けたのは Alec soth (アレック・ソス)。フランス・ビアリッツの海岸にサロンの世界が広がる。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/10181142/CRUISE-2026-27-COLLECTION-CAMPAIGN-1-1-e1794301962782.jpg",
@@ -453,6 +448,11 @@
   "https://fashionpost.jp/news/410380": {
    "desc": "On (オン) が、2027年の干支である「未 (ひつじ) 年」をコンセプトにした限定コレクションを12月17日(木)より発売。 羊たちの「調和のとれた自由な精神」から着想を得た、特別なアイテムが登場する。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/15172044/ss27-year_of_the_goat-ptr-product_still-cloud_x_5_latte_misture-rgb-03-e1797323066689.jpg",
+   "tries": 0
+  },
+  "https://fashionpost.jp/news/410608": {
+   "desc": "日々の暮らしにおける余白の美しさを追求する韓国・ソウル発のブランド、MONOHA (モノハ) が2026年ウィンターキャンペーン「Across the Snow」を公開。一面を雪に覆われた広大な大地を舞台に、衣服の多彩なシルエットや素材の表情が浮かび上がるビジュアルが披露された。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/16202315/img8497-e1797582695528.jpg",
    "tries": 0
   },
   "https://monoque.jp/news/19cbb77b1caa751f6313d5cae4de0143b0e90f3b/": {

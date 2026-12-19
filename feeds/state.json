@@ -45,11 +45,6 @@
    "img": "https://bt.imgix.net/magazine/33440/main/1796831163973_dc7612595616f88f733d4d8ae78d69d8.jpg?v=42&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/exhibition/33444": {
-   "desc": "京都芸術センターで、写真家・アーティストの金サジが企画する展覧会「サハリンアンソロジー」が開催される。日本、朝鮮半島、ロシアの歴史と文化が交差するサハリンを舞台に、写真や映像、音声…",
-   "img": "https://bt.imgix.net/magazine/33444/main/1796876497153_ea8a186ff17b4333031f770d02bef49d.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/exhibition/33449": {
    "desc": "フィンセント・ファン・ゴッホの晩年の画業に焦点を当てる「大ゴッホ展 アルルの跳ね橋」が2027年2月から28年1月にかけて、神戸市立博物館、福島県立美術館、上野の森美術館の各館で開…",
    "img": "https://bt.imgix.net/magazine/33449/main/1796956358478_c9490df0c44094d39b31406a59c3d956.jpg?v=22&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -110,6 +105,11 @@
    "img": "https://bt.imgix.net/magazine/33460/main/1797239270982_bee260059bcf8fd239f4c77f2b8b0800.jpg?v=5&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
+  "https://bijutsutecho.com/magazine/news/market/33484": {
+   "desc": "サザビーズが2026年の年間業績の見通しを発表した。世界全体の売上高は前年比36パーセント増の97億ドル（約1兆5700億円）となる見込み。大型コレクションの出品が売上高を押し上げ…",
+   "img": "https://bt.imgix.net/magazine/33484/main/1797554085358_1499203b8e716136ff29caa81dc2eb66.jpg?v=7&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
   "https://bijutsutecho.com/magazine/news/promotion/33401": {
    "desc": "富山県美術館が3年に一度開催する国際公募ポスター展「第15回世界ポスタートリエンナーレトヤマ 2027（IPT2027）」の作品募集が、2027年1月14日〜3月12日に行われる。…",
    "img": "https://bt.imgix.net/magazine/33401/main/1796023761292_b3df76e894006c30c1b522dc38667723.png?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -128,6 +128,11 @@
   "https://bijutsutecho.com/magazine/news/report/33423": {
    "desc": "青森県弘前市の弘前れんが倉庫美術館で、「⼤正⇄令和アヴァンギャルド展」が開幕した。会期は2027年5月16日まで。会場の様子をレポートする。",
    "img": "https://bt.imgix.net/magazine/33423/main/1797043760479_9f354c68cc5e3865b11a06eb75690350.jpg?v=48&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/report/33430": {
+   "desc": "青森県の十和田市現代美術館で「スティーヴ・ビショップ 建物をめぐる3つのフィルム」展が開幕した。会期は2027年3月31日まで。会場の様子をレポートする。",
+   "img": "https://bt.imgix.net/magazine/33430/main/1796818411807_55f1a2da11b62156a39ee1720a8751b4.jpg?v=35&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/report/33431": {
@@ -580,21 +585,6 @@
    "img": "https://images.newswitch.jp/images/eab255cb-b22b-461f-b3d0-9a445a95d4fb.jpg",
    "tries": 0
   },
-  "https://newswitch.jp/p/51071": {
-   "desc": "太陽誘電はＡＩ（人工知能）を活用した研究開発の効率化を進めている。主力のコンデンサーなどの開発では材料レベルから特性を作り込み、設計のパラメーターは多岐にわたる。熟練技能者の勘と経験に頼る部分が多く、...",
-   "img": "https://images.newswitch.jp/images/0f391d9a-dc2f-4774-a4fe-13a3983aaf91.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51072": {
-   "desc": "環境省はクマ被害の防止にＡＩ（人工知能）やドローンを活用する実証実験を始めた。ＮＴＴ東日本やＮＴＴドコモビジネス、ＴＯＰＰＡＮなど、１０社・団体が人に頼らずにクマの出没を把握し、住民に知らせて被害を防...",
-   "img": "https://images.newswitch.jp/images/5dc14cec-d22f-419f-872f-75e7ebd56cd2.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51077": {
-   "desc": "神戸市は同市内中心部で居住実態がないマンション空き部屋の所有者に課税する「空室税」の条例案を市議会本会議で可決した。２０３０年度に導入を目指す新税は分譲マンションの空き部屋が対象。神戸市は「山が海に迫...",
-   "img": "https://images.newswitch.jp/images/1d11d1b8-6a25-4d1a-b38d-5e5ee9395306.jpg",
-   "tries": 0
-  },
   "https://newswitch.jp/p/51079": {
    "desc": "京都大学の廣谷潤准教授とＩ―ＰＥＸ（京都市下京区、小西玲仁社長）は、半導体や電子基板を樹脂で包んで強制的に水で冷やす技術を開発した。空冷よりも冷却能力が高い。絶縁性冷媒を使わず、水で冷やせる。電磁波シ...",
    "img": "https://images.newswitch.jp/images/662430db-d631-4ab3-87cb-b25ea3403357.jpg",
@@ -825,9 +815,24 @@
    "img": "https://images.newswitch.jp/images/e300d41e-5c3e-4ef3-9384-1a844e5ea442.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/51131": {
+   "desc": "ナス・キュウリ向け 井関農機は野菜苗を畝に植え付ける歩行型野菜移植機「ナウエルナナ」で、９―１２センチメートルの大苗に対応できる新機種「ＰＶＨ１０３―１２０ＶＬＬＸ＝写真」を発売し...",
+   "img": "https://images.newswitch.jp/images/8020fce5-a6f9-4c1c-82ff-4e83c2786434.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51133": {
+   "desc": "カナデビアは橋梁事業を手がける向島工場（広島県尾道市）の土地、建物、設備などを常石グループの常石鉄工（同福山市）に売却する。２０２７年３月末に引き渡す。売却額は非公表。既存受注案件の工場製作が２７年３...",
+   "img": "https://images.newswitch.jp/images/fd4aca8e-4ad4-457e-aa3e-4669b0d11950.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/51135": {
    "desc": "三菱グループが共有する理念や歴史を次世代へいかに伝え、各社の事業や社員の行動に根付かせるか。三菱広報委員会の常任幹事を務める８社の広報担当部長らに、継承の意義と発信・浸透のあり方を聞く。 三菱商事広...",
    "img": "https://images.newswitch.jp/images/bfa7831c-8c3b-405d-97ca-ce3fd6c6c84d.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51136": {
+   "desc": "幅広い視野の獲得に役立つ書籍をビジネスパーソン向けに厳選し、10分で読めるダイジェストにして配信する「SERENDIP（セレンディップ）」。この連載では、SERENDIP編集部が、とくにニュースイッチ読者にお勧めする書...",
+   "img": "https://images.newswitch.jp/images/783bf341-b96e-4967-806b-0f44ece47a39.jpg",
    "tries": 0
   }
  },
@@ -836,9 +841,6 @@
  "monoque": {},
  "newswitch": {
   "https://newswitch.jp/p/50868": "2026-12-11T00:58:06.902270+09:00",
-  "https://newswitch.jp/p/51071": "2026-12-14T12:17:14.190619+09:00",
-  "https://newswitch.jp/p/51072": "2026-12-14T06:17:09.718771+09:00",
-  "https://newswitch.jp/p/51077": "2026-12-14T06:17:09.718771+09:00",
   "https://newswitch.jp/p/51079": "2026-12-14T16:17:09.570930+09:00",
   "https://newswitch.jp/p/51081": "2026-12-15T06:17:09.434122+09:00",
   "https://newswitch.jp/p/51082": "2026-12-15T06:17:09.434122+09:00",
@@ -885,7 +887,10 @@
   "https://newswitch.jp/p/51128": "2026-12-18T12:17:20.308133+09:00",
   "https://newswitch.jp/p/51129": "2026-12-18T16:17:09.679873+09:00",
   "https://newswitch.jp/p/51130": "2026-12-19T09:17:08.511347+09:00",
-  "https://newswitch.jp/p/51135": "2026-12-18T06:17:10.444898+09:00"
+  "https://newswitch.jp/p/51131": "2026-12-20T06:17:10.123531+09:00",
+  "https://newswitch.jp/p/51133": "2026-12-20T06:17:10.123531+09:00",
+  "https://newswitch.jp/p/51135": "2026-12-18T06:17:10.444898+09:00",
+  "https://newswitch.jp/p/51136": "2026-12-20T06:17:10.123531+09:00"
  },
  "uomo": {}
 }

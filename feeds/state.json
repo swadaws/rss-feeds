@@ -585,19 +585,9 @@
    "img": "https://images.newswitch.jp/images/eab255cb-b22b-461f-b3d0-9a445a95d4fb.jpg",
    "tries": 0
   },
-  "https://newswitch.jp/p/51079": {
-   "desc": "京都大学の廣谷潤准教授とＩ―ＰＥＸ（京都市下京区、小西玲仁社長）は、半導体や電子基板を樹脂で包んで強制的に水で冷やす技術を開発した。空冷よりも冷却能力が高い。絶縁性冷媒を使わず、水で冷やせる。電磁波シ...",
-   "img": "https://images.newswitch.jp/images/662430db-d631-4ab3-87cb-b25ea3403357.jpg",
-   "tries": 0
-  },
   "https://newswitch.jp/p/51081": {
    "desc": "ロボットや産業機械をＡＩ（人工知能）で動かす「フィジカルＡＩ」を工作機械に実装する研究開発が進んでいる。特徴は複雑な工場の意思決定や、機械加工の物理現象をＡＩモデルに取り入れる点だ。物理を理解するＡＩ...",
    "img": "https://images.newswitch.jp/images/88416cce-e75b-41f7-80b8-55239bad6ade.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51082": {
-   "desc": "東洋紡はＡＩ（人工知能）サーバー需要の急拡大を受け、積層セラミックコンデンサー（ＭＬＣＣ）用離型フィルムの増産計画が２年前倒しの２０２８年度に到達する見通しとなった。２５年度に生産を始めた新設備のフル...",
-   "img": "https://images.newswitch.jp/images/171b1fe3-046c-41e2-92af-cecc77d6012d.jpg",
    "tries": 0
   },
   "https://newswitch.jp/p/51083": {
@@ -765,6 +755,16 @@
    "img": "https://images.newswitch.jp/images/e1f742e2-6403-47b3-bf90-d271c0a0fc53.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/51117": {
+   "desc": "ホンダは１５日、新たなブランド発信拠点「ホンダウエルカムプラザ：ハブ」を、旧本社ビルに近い東京・南青山の商業施設内に開設すると発表した。２０２７年１月２３日のオープンを予定する。同拠点をハブとして、人...",
+   "img": "https://images.newswitch.jp/images/fd03ad7e-ecb5-4208-a8ec-cdf197201224.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51118": {
+   "desc": "ＵＢＥは米国で高機能ポリウレタンの原料として使用されるポリオールの一種であるポリカーボネートジオール（ＰＣＤ）の製造設備を新設する。新設備の生産能力は年４０００トンで、２０２８年度内の商業運転開始を予...",
+   "img": "https://images.newswitch.jp/images/9fc71a46-670c-411d-aad2-b491ab1cb4e1.png",
+   "tries": 0
+  },
   "https://newswitch.jp/p/51121": {
    "desc": "ＨＡＲＥ（福岡市博多区、早川豪最高経営責任者〈ＣＥＯ〉）は、企業の魅力を学生に伝え、応募や入社につなげる採用支援事業の成果事例を公表した。富山県の企業を支援したケースでは、「若手が意見を言いやすい社風...",
    "img": "https://images.newswitch.jp/images/a2126a73-9709-4a4c-9d38-51e1bab556bb.jpg",
@@ -841,9 +841,7 @@
  "monoque": {},
  "newswitch": {
   "https://newswitch.jp/p/50868": "2026-12-11T00:58:06.902270+09:00",
-  "https://newswitch.jp/p/51079": "2026-12-14T16:17:09.570930+09:00",
   "https://newswitch.jp/p/51081": "2026-12-15T06:17:09.434122+09:00",
-  "https://newswitch.jp/p/51082": "2026-12-15T06:17:09.434122+09:00",
   "https://newswitch.jp/p/51083": "2026-12-15T06:17:09.434122+09:00",
   "https://newswitch.jp/p/51084": "2026-12-15T06:17:09.434122+09:00",
   "https://newswitch.jp/p/51085": "2026-12-15T12:17:08.984072+09:00",
@@ -877,6 +875,8 @@
   "https://newswitch.jp/p/51113": "2026-12-19T09:17:08.511347+09:00",
   "https://newswitch.jp/p/51114": "2026-12-19T14:17:09.530465+09:00",
   "https://newswitch.jp/p/51115": "2026-12-19T09:17:08.511347+09:00",
+  "https://newswitch.jp/p/51117": "2026-12-20T11:17:10.743145+09:00",
+  "https://newswitch.jp/p/51118": "2026-12-20T11:17:10.743145+09:00",
   "https://newswitch.jp/p/51121": "2026-12-18T06:17:10.444898+09:00",
   "https://newswitch.jp/p/51122": "2026-12-18T06:17:10.444898+09:00",
   "https://newswitch.jp/p/51123": "2026-12-18T06:17:10.444898+09:00",

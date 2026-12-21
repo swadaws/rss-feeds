@@ -175,11 +175,6 @@
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/10181142/CRUISE-2026-27-COLLECTION-CAMPAIGN-1-1-e1794301962782.jpg",
    "tries": 0
   },
-  "https://fashionpost.jp/news/407898": {
-   "desc": "KIKO KOSTADINOV (キコ・コスタディノフ) と Crocs (クロックス) のコラボレーションモデル「VAALS」が発売。Crocs の伝統的な素材や技法と、KIKO KOSTADINOV ならではのテクニカルなデザイン言語を融合させた新しい一足となる。",
-   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/12142428/5x4-AW26-KKxCrocs-1.jpg",
-   "tries": 0
-  },
   "https://fashionpost.jp/news/407917": {
    "desc": "Acne Studios (アクネ ストゥディオズ) が、英国系キプロス人デザイナー Hussein Chalayan (フセイン・チャラヤン) とのコラボレーションコレクションを発表した。哲学的な作品作りを行う Chalayan の代表作から着想を得た全12アイテムが展開。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/12153650/Acne-Studios-x-Chalayan_Collaboration_Image_2-1-e1794465443612.jpg",
@@ -463,6 +458,11 @@
   "https://fashionpost.jp/news/410608": {
    "desc": "日々の暮らしにおける余白の美しさを追求する韓国・ソウル発のブランド、MONOHA (モノハ) が2026年ウィンターキャンペーン「Across the Snow」を公開。一面を雪に覆われた広大な大地を舞台に、衣服の多彩なシルエットや素材の表情が浮かび上がるビジュアルが披露された。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/16202315/img8497-e1797582695528.jpg",
+   "tries": 0
+  },
+  "https://fashionpost.jp/news/410632": {
+   "desc": "MIU MIU (ミュウミュウ) が、一粒万倍日と天赦日が重なる12月16日に合わせ、日本限定のスモールレザーグッズを展開。アイコニックな「マテラッセ」のアイテムをはじめ、繊細な色彩やディテールが目を引く財布やカードケースがラインナップする。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/18165146/MIU-MIU-Super-Lucky-Day-1-1_Nologo-16.jpg",
    "tries": 0
   },
   "https://fashionpost.jp/news/410645": {

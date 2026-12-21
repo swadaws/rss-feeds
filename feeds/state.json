@@ -50,11 +50,6 @@
    "img": "https://bt.imgix.net/magazine/33444/main/1796876497153_ea8a186ff17b4333031f770d02bef49d.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/exhibition/33449": {
-   "desc": "フィンセント・ファン・ゴッホの晩年の画業に焦点を当てる「大ゴッホ展 アルルの跳ね橋」が2027年2月から28年1月にかけて、神戸市立博物館、福島県立美術館、上野の森美術館の各館で開…",
-   "img": "https://bt.imgix.net/magazine/33449/main/1796956358478_c9490df0c44094d39b31406a59c3d956.jpg?v=22&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/exhibition/33452": {
    "desc": "東京・駒場の東京大学駒場博物館で、「AI for All アジアから問い直す社会と芸術」展が開催される。会期は12月19日〜2027年1月24日。",
    "img": "https://bt.imgix.net/magazine/33452/main/1796975239132_06bac9c9968b66f83646325966bd3206.jpg?v=22&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -125,6 +120,11 @@
    "img": "https://bt.imgix.net/magazine/33401/main/1796023761292_b3df76e894006c30c1b522dc38667723.png?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
+  "https://bijutsutecho.com/magazine/news/report/33272": {
+   "desc": "大阪・吹田の国立民族学博物館で、特別展・令和8年度アイヌ工芸品展「沙流川（さるがわ）に生きる ──サルンクㇽの近代 Nupursar kotan ta: sinrit orwano…",
+   "img": "https://bt.imgix.net/magazine/33272/main/1793346187755_1a2d87dd284059a0260c4bbdcd2f2a39.jpg?v=50&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
   "https://bijutsutecho.com/magazine/news/report/33398": {
    "desc": "群馬県の太田市美術館・図書館で、近藤聡乃の個展「近藤聡乃 夢のタイトル」が開幕した。会期は2027年1月24日まで。会場の様子をレポートする。",
    "img": "https://bt.imgix.net/magazine/33398/main/1796004136777_866a2a5b697be36da79e02ee6e0b46b7.jpg?v=34&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -165,6 +165,11 @@
    "img": "https://bt.imgix.net/magazine/33451/main/1796970425986_b3f746c9ee4d437a935a7b2f3d8e83c1.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
+  "https://bijutsutecho.com/magazine/news/report/33489": {
+   "desc": "東京・六本木の21_21 DESIGN SIGHTギャラリー3で、奥能登のやきものの魅力とつくり手たちの現在を紹介する展覧会「珠洲（すず）のこと ―中世・奥能登のやきもの」が開幕し…",
+   "img": "https://bt.imgix.net/magazine/33489/main/1797578119328_01d2587b3fa35ce93ec0f3a47ada463b.jpg?v=23&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
   "https://bijutsutecho.com/magazine/news/report/33497": {
    "desc": "AI（人工知能）をめぐる諸問題をアジアの視点から考察する展覧会「AI for All アジアから問い直す社会と芸術」が、東京大学駒場博物館で開幕した。国内外の12組のアーティストが…",
    "img": "https://bt.imgix.net/magazine/33497/main/1797686267799_c7f3fe2b3ec13afb4a58711e0b5a9599.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -173,11 +178,6 @@
   "https://fashionpost.jp/news/407765": {
    "desc": "Matthieu Blazy (マチュー・ブレイジー) が CHANEL (シャネル) で手がける初のクルーズコレクションのキャンペーンビジュアルが公開された。撮影を手掛けたのは Alec soth (アレック・ソス)。フランス・ビアリッツの海岸にサロンの世界が広がる。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/10181142/CRUISE-2026-27-COLLECTION-CAMPAIGN-1-1-e1794301962782.jpg",
-   "tries": 0
-  },
-  "https://fashionpost.jp/news/407917": {
-   "desc": "Acne Studios (アクネ ストゥディオズ) が、英国系キプロス人デザイナー Hussein Chalayan (フセイン・チャラヤン) とのコラボレーションコレクションを発表した。哲学的な作品作りを行う Chalayan の代表作から着想を得た全12アイテムが展開。",
-   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/12153650/Acne-Studios-x-Chalayan_Collaboration_Image_2-1-e1794465443612.jpg",
    "tries": 0
   },
   "https://fashionpost.jp/news/408150": {
@@ -458,6 +458,11 @@
   "https://fashionpost.jp/news/410608": {
    "desc": "日々の暮らしにおける余白の美しさを追求する韓国・ソウル発のブランド、MONOHA (モノハ) が2026年ウィンターキャンペーン「Across the Snow」を公開。一面を雪に覆われた広大な大地を舞台に、衣服の多彩なシルエットや素材の表情が浮かび上がるビジュアルが披露された。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/16202315/img8497-e1797582695528.jpg",
+   "tries": 0
+  },
+  "https://fashionpost.jp/news/410624": {
+   "desc": "DIOR (ディオール) のスキンケアライン「ディオール カプチュール」から、新たな肌補正乳液「ディオール カプチュール ドリームスキン ル パーフェクター」が誕生。先進のスキンケア研究と独自の光学技術を融合し、毛穴や色ムラをカバーしながら、なめらかで輝きに満ちた肌へと導く。2027年1月1日(金・祝)より発売される。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/18121418/main-1.jpg",
    "tries": 0
   },
   "https://fashionpost.jp/news/410632": {

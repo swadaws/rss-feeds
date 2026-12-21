@@ -40,6 +40,11 @@
    "img": "https://bt.imgix.net/magazine/33438/main/1796720968211_78652cb2c6b060dfcdf8e2d45c91cb12.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
+  "https://bijutsutecho.com/magazine/news/exhibition/33440": {
+   "desc": "今週から来週にかけて閉幕／開幕する展覧会のなかから、とくに注目したいものをピックアップしてお届け。なお、最新情報は各館公式サイトを参照してほしい。",
+   "img": "https://bt.imgix.net/magazine/33440/main/1796831163973_dc7612595616f88f733d4d8ae78d69d8.jpg?v=42&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
   "https://bijutsutecho.com/magazine/news/exhibition/33444": {
    "desc": "京都芸術センターで、写真家・アーティストの金サジが企画する展覧会「サハリンアンソロジー」が開催される。日本、朝鮮半島、ロシアの歴史と文化が交差するサハリンを舞台に、写真や映像、音声…",
    "img": "https://bt.imgix.net/magazine/33444/main/1796876497153_ea8a186ff17b4333031f770d02bef49d.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -85,6 +90,11 @@
    "img": "https://bt.imgix.net/magazine/33478/main/1797484058154_8a132240bce481344445bfa4f33c4de3.png?v=5&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
+  "https://bijutsutecho.com/magazine/news/exhibition/33487": {
+   "desc": "建築家・伊東豊雄が設計し、妹島和世が設計を担当した住宅建築「花小金井の家」（東京都小平市）が、2027年1月15日〜3月21日に特別公開される。伊東の初期の住宅作品を紹介する資料展…",
+   "img": "https://bt.imgix.net/magazine/33487/main/1797568913657_b4742930a6254fa04ce94aba91517932.jpg?v=2&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
   "https://bijutsutecho.com/magazine/news/headline/33454": {
    "desc": "イギリスを代表する現代美術賞「ターナー賞」の2026年の受賞者が発表され、人種や階級、男性性などをテーマに制作するシメオン・バークレーが選ばれた。脱工業化が進んだイングランド北部で…",
    "img": "https://bt.imgix.net/magazine/33454/main/1797211880907_425422972fe35349256197bbd3711d4f.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -113,11 +123,6 @@
   "https://bijutsutecho.com/magazine/news/promotion/33401": {
    "desc": "富山県美術館が3年に一度開催する国際公募ポスター展「第15回世界ポスタートリエンナーレトヤマ 2027（IPT2027）」の作品募集が、2027年1月14日〜3月12日に行われる。…",
    "img": "https://bt.imgix.net/magazine/33401/main/1796023761292_b3df76e894006c30c1b522dc38667723.png?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/report/33272": {
-   "desc": "大阪・吹田の国立民族学博物館で、特別展・令和8年度アイヌ工芸品展「沙流川（さるがわ）に生きる ──サルンクㇽの近代 Nupursar kotan ta: sinrit orwano…",
-   "img": "https://bt.imgix.net/magazine/33272/main/1793346187755_1a2d87dd284059a0260c4bbdcd2f2a39.jpg?v=48&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/report/33398": {

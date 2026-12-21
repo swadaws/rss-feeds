@@ -105,6 +105,11 @@
    "img": "https://bt.imgix.net/magazine/33454/main/1797211880907_425422972fe35349256197bbd3711d4f.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
+  "https://bijutsutecho.com/magazine/news/headline/33500": {
+   "desc": "広島市中区の7会場を舞台に、「Hiroshima Art Book Fair 2027」が初開催される。国内外の出版社や書店、アーティストなど90組が参加する。会期は2027年2月…",
+   "img": "https://bt.imgix.net/magazine/33500/main/1797818753032_44e6f4d734a62f226e3e993770e4da76.jpg?v=3&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
   "https://bijutsutecho.com/magazine/news/market/33439": {
    "desc": "毎日オークションとSBIアートオークションが、2027年4月1日付でオークション事業を統合。新会社「SBI毎日オークション株式会社」（サービス名称：MSBIオークション）として事業…",
    "img": "https://bt.imgix.net/magazine/33439/main/1796788566815_73d97074daf3da5f6dac90c96342ee68.jpg?v=3&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -155,11 +160,6 @@
    "img": "https://bt.imgix.net/magazine/33431/main/1796440342274_16ced7cda90c2a46a8f136c466f0f77b.jpg?v=10&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/report/33434": {
-   "desc": "広島県の広島市現代美術館で、呉市出身のアーティスト・千崎千恵夫（1953〜）の個展「眼差しの奥にむかって」が開催されている。会期は12月13日まで。会場の様子をレポートする。",
-   "img": "https://bt.imgix.net/magazine/33434/main/1796956734918_db3b9c67562fe2c1d5ff01e0fad4288b.jpg?v=24&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/report/33448": {
    "desc": "東京・恵比寿の東京都写真美術館で「岡田敦｜幻の馬 Yururi Island 1950-2026」が12月1日、開幕した。会期は2027年1月17日まで。会場の様子をレポートする。",
    "img": "https://bt.imgix.net/magazine/33448/main/1796927219096_13a0a819cf4ac3e9f1a61beac77fd42e.jpg?v=36&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -168,6 +168,11 @@
   "https://bijutsutecho.com/magazine/news/report/33450": {
    "desc": "東京の府中市美術館で、郵便事業の発達を美術的な視点から紹介する展覧会「郵便と／の美術」が開幕した。会期は2027年2月21日まで。会場の様子をレポートする。",
    "img": "https://bt.imgix.net/magazine/33450/main/1796987776485_c686baeba85a7791c93e233b799ae1de.jpg?v=29&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/report/33451": {
+   "desc": "中国・上海の上海外灘美術館で、ウォン・キット・イーとジョタ・モンバサの個展が同時開催されている。カラオケとオペラをそれぞれ出発点とし、美術館の空間や機能を変容させるふたつの展覧会を…",
+   "img": "https://bt.imgix.net/magazine/33451/main/1796970425986_b3f746c9ee4d437a935a7b2f3d8e83c1.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/report/33489": {
@@ -605,41 +610,6 @@
    "img": "https://images.newswitch.jp/images/eab255cb-b22b-461f-b3d0-9a445a95d4fb.jpg",
    "tries": 0
   },
-  "https://newswitch.jp/p/51090": {
-   "desc": "内閣府でＡＩ（人工知能）基本計画の改定作業が始まった。基本計画の初版は２０２５年１２月に策定され、その場で改定が決まった。この第２版は２６年７月に策定され、その３カ月後の１０月に改定が決まった。ＡＩ技...",
-   "img": "https://images.newswitch.jp/images/767af9a5-9810-4ff1-95a3-d5aeaf61347c.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51091": {
-   "desc": "日産自動車は１４日、都内で新型スポーツセダン「スカイライン」を公開した。２０２７年春の発売を予定する。走りの楽しさを体現し、人の心を動かしブランドをけん引する「ハートビートモデル」の代表であり、日産復...",
-   "img": "https://images.newswitch.jp/images/6c5996f3-62af-4061-8586-9905f97bfbe8.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51095": {
-   "desc": "HVなど増強 トヨタ自動車、ホンダ、日産自動車が２０２６年中に明らかにした米国での大規模投資計画の総額は１兆５０００億円を超えた。トランプ政権による電気自動車（ＥＶ）への補助終了や環境規制の緩和、地産...",
-   "img": "https://images.newswitch.jp/images/1537dd9b-1690-4ac2-8a57-6a192d09ae42.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51096": {
-   "desc": "トヨタ車体（愛知県刈谷市、松尾勝博社長）は１４日、アフリカのモロッコなどで２０２７年１月に開催する「ダカールラリー」に参戦すると発表した。トヨタ自動車のスポーツ多目的車（ＳＵＶ）「ランドクルーザー３０...",
-   "img": "https://images.newswitch.jp/images/813dd6fa-faf2-4235-9ca4-a762bf47c3d9.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51097": {
-   "desc": "大阪メトロ、丸紅、大阪府、大阪市などは１４日、大阪港バーティポート（大阪市港区）を拠点とした空飛ぶクルマの商用運航推進コンソーシアムの設立総会を同ポートで開いた（写真）。複数の運航事業者が同ポートを共...",
-   "img": "https://images.newswitch.jp/images/c9493e7c-57fd-4b1d-928a-b7f2becdccea.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51098": {
-   "desc": "東京大学の小菅敦丈准教授らの研究チームは、チップへの穴あけのいらない３次元メモリー積層技術を開発し、メモリーチップ４８枚を積層した試作品を実証した。チップを基板に対し垂直に立てて並べる直交積層構造とし...",
-   "img": "https://images.newswitch.jp/images/1f287208-286c-457f-963b-a53484b8c70e.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51099": {
-   "desc": "―生命保険を取り巻く経営環境が大きく変化しています。 「生命保険に求められる役割は大きく変わらない。ただ、人口減少や高齢化が進む中、地域コミュニティーの維持や担い手不足、健康課題の深刻化といった問題が...",
-   "img": "https://images.newswitch.jp/images/0fd338ce-f445-4c31-8c0e-ba88197b0bfc.jpg",
-   "tries": 0
-  },
   "https://newswitch.jp/p/51100": {
    "desc": "政治的妥協「リスクベース」どこへ 政府がＡＩ法（人工知能関連技術の研究開発及び活用の推進に関する法律）に罰則を導入する。政府のＡＩ・デジタル改革推進会議で間接罰を盛り込むとりまとめ...",
    "img": "https://images.newswitch.jp/images/a9752fea-41bd-4044-9ba1-722d80dd7fdc.jpg",
@@ -854,6 +824,41 @@
    "desc": "高市早苗首相は南鳥島（東京都小笠原村）沖の深海底に眠るレアアース（希土類）泥の開発で、商業利用に向けた生産を２０３１年に始める目標を打ち出した。政府の２７年度予算で新設する「強く豊かな日本投資枠」も活...",
    "img": "https://images.newswitch.jp/images/f9e4a0e7-ca69-4dcd-b9a0-2773aeb90d17.jpg",
    "tries": 0
+  },
+  "https://newswitch.jp/p/51151": {
+   "desc": "街乗りや旅にいいサイズ感 トイファクトリー（岐阜県可児市、藤井昭文社長）の新型キャンピングカー「ポルタ・ジェノヴァ」の販売が好調だ。７月に発売した後の初月の受注台数は同社で過去最...",
+   "img": "https://images.newswitch.jp/images/8c669680-136b-45d9-a6b2-eac0ae76847d.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51152": {
+   "desc": "防衛省は２０２７―３１年度の防衛力整備計画を策定した。５年間の防衛費の総額は６６兆３０００億円と、現行計画の４３兆円から約１・５倍に増加。ＡＩ（人工知能）・指揮統制・通信・インテリジェンスと無人アセッ...",
+   "img": "https://images.newswitch.jp/images/8890d4e9-bce3-4b83-9092-855ee697c08f.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51153": {
+   "desc": "２０２７年度の与党税制改正大綱がまとまった。焦点だった中小企業関連の租税特別措置（租特）の見直しでは、即時廃止こそ見送られたものの軒並み規模縮小が決まり、産業界にとっては苦い結末となった。一方では事業...",
+   "img": "https://images.newswitch.jp/images/cebe5ba0-94dd-4398-81ad-e49a58b7e041.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51154": {
+   "desc": "ニデックは子会社のニデックインスツルメンツ（長野県下諏訪町）が製造した冷蔵庫製氷機用給水ポンプの一部部品が、食品衛生法の材質規格に適合していなかったと明らかにした。樹脂製ギアから基準値を超えるビスフェ...",
+   "img": "https://images.newswitch.jp/images/fd4aca8e-4ad4-457e-aa3e-4669b0d11950.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51155": {
+   "desc": "セイコーウオッチは米メジャーリーガーの大谷翔平選手に贈呈した機械式腕時計「Ｓｅｉｋｏ Ｓｔａｒ Ｔｉｍｅ（セイコースタータイム）」のデザインを基にした限定モデル「同 “Ｔｈｅ Ｍｏｍｅｎｔ”」を２０２７...",
+   "img": "https://images.newswitch.jp/images/ca3c90ad-de44-4a27-befc-ff49d2c6a6fc.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51156": {
+   "desc": "ルネサスエレクトロニクスは製品ライフサイクル管理（ＰＬＭ）などのソリューションを手がける米アラスを買収する。ルネサスは電子機器設計などソフトウエア分野を強化しており、アラスの買収で製品の構想から廃止に...",
+   "img": "https://images.newswitch.jp/images/7f9a18fc-6af2-4ae3-b513-a2e427b64fa7.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51158": {
+   "desc": "エムケー精工は生成ＡＩ（人工知能）を活用して天候や季節、地域の特性に応じた洗車コースを提案するドライブスルー洗車機「クレント」を発売した。洗車機のコース選択にＡＩ技術を国内メーカーで初めて採用した。販...",
+   "img": "https://images.newswitch.jp/images/83c1acea-f231-432b-bb41-941346f9b41c.jpg",
+   "tries": 0
   }
  },
  "bijutsutecho": {},
@@ -861,13 +866,6 @@
  "monoque": {},
  "newswitch": {
   "https://newswitch.jp/p/50868": "2026-12-11T00:58:06.902270+09:00",
-  "https://newswitch.jp/p/51090": "2026-12-16T06:17:08.104489+09:00",
-  "https://newswitch.jp/p/51091": "2026-12-16T06:17:08.104489+09:00",
-  "https://newswitch.jp/p/51095": "2026-12-16T12:17:08.263630+09:00",
-  "https://newswitch.jp/p/51096": "2026-12-16T16:17:08.541253+09:00",
-  "https://newswitch.jp/p/51097": "2026-12-16T12:17:08.263630+09:00",
-  "https://newswitch.jp/p/51098": "2026-12-16T06:17:08.104489+09:00",
-  "https://newswitch.jp/p/51099": "2026-12-16T06:17:08.104489+09:00",
   "https://newswitch.jp/p/51100": "2026-12-17T06:17:09.212764+09:00",
   "https://newswitch.jp/p/51101": "2026-12-17T06:17:09.212764+09:00",
   "https://newswitch.jp/p/51102": "2026-12-17T12:17:09.831491+09:00",
@@ -910,7 +908,14 @@
   "https://newswitch.jp/p/51143": "2026-12-21T12:17:10.646656+09:00",
   "https://newswitch.jp/p/51144": "2026-12-21T06:17:08.061311+09:00",
   "https://newswitch.jp/p/51145": "2026-12-21T06:17:08.061311+09:00",
-  "https://newswitch.jp/p/51150": "2026-12-21T06:17:08.061311+09:00"
+  "https://newswitch.jp/p/51150": "2026-12-21T06:17:08.061311+09:00",
+  "https://newswitch.jp/p/51151": "2026-12-22T06:17:10.421010+09:00",
+  "https://newswitch.jp/p/51152": "2026-12-22T06:17:10.421010+09:00",
+  "https://newswitch.jp/p/51153": "2026-12-22T06:17:10.421010+09:00",
+  "https://newswitch.jp/p/51154": "2026-12-22T06:17:10.421010+09:00",
+  "https://newswitch.jp/p/51155": "2026-12-22T06:17:10.421010+09:00",
+  "https://newswitch.jp/p/51156": "2026-12-22T06:17:10.421010+09:00",
+  "https://newswitch.jp/p/51158": "2026-12-22T06:17:10.421010+09:00"
  },
  "uomo": {}
 }

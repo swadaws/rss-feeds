@@ -185,11 +185,6 @@
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/12153650/Acne-Studios-x-Chalayan_Collaboration_Image_2-1-e1794465443612.jpg",
    "tries": 0
   },
-  "https://fashionpost.jp/news/408103": {
-   "desc": "Burberry (バーバリー) が俳優の菊地凛子と Kōki, を起用した新キャンペーンを発表した。アイコニックな Burberry のバッグにフォーカスしたこのキャンペーンでは、菊地凛子と Kōki、それぞれの視点からワードローブを表現した。",
-   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/16170120/BURBERRY_2026_JAPAN_BAGS_sRGB_CROPPED_CLEAN_01_16x9-1920x1080.jpg",
-   "tries": 0
-  },
   "https://fashionpost.jp/news/408150": {
    "desc": "TOD’S (トッズ) が、11月24日(火)まで伊勢丹新宿店にてメンズポップアップを開催中。2026年秋冬コレクションのシューズやバッグをはじめ、期間限定展開でウェアが並ぶ。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/17122741/a93e1535e7309c66031f458b5105e04a-1-e1794886077369.jpg",
@@ -470,6 +465,11 @@
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/16202315/img8497-e1797582695528.jpg",
    "tries": 0
   },
+  "https://fashionpost.jp/news/410645": {
+   "desc": "1853年創業のスイス時計ブランド TISSOT (ティソ) が、人気コレクション「PRX」にフォーカスしたストラップキャンペーンを開催。12月31日(木)までの期間中、全国の直営店舗にて対象の機械式モデルを購入すると、専用ストラップが手に入るホリデーならではの特別な機会となっている。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/18172510/854bebe6edaf2f45fa65fa612c93df46.jpg",
+   "tries": 0
+  },
   "https://monoque.jp/news/065ae5c3845119a038a8572a328af56ad0fed0b3/": {
    "desc": "日東工器（東京都大田区仲池上 2-9-4 、 TEL.03-3755-1111 ）は空気式グラインダー「マイトンシリーズ」に小型・軽量の「 MYG-25R 」（砥石外径 58mm 、本体質量 0.7kg ）と中研削用の「 MYG-50R 」（ 125mm 、 2.2kg ）を追加し、 11 月 2 日に発売した。",
    "img": "https://monoque.jp/assets/images/favicon.png",
@@ -605,16 +605,6 @@
    "img": "https://images.newswitch.jp/images/6c5996f3-62af-4061-8586-9905f97bfbe8.jpg",
    "tries": 0
   },
-  "https://newswitch.jp/p/51092": {
-   "desc": "カシオ計算機は耐衝撃ウオッチ「Ｇ―ＳＨＯＣＫ」の新製品「ＧＭＣ―２５００」「ＧＡＣ―２５００」を発売した。初号機の機能美をアナログ時計に落とし込んだ。外装は初号機から続く角型の形状を継承しつつも丸みを帯...",
-   "img": "https://images.newswitch.jp/images/1b68edac-b5a0-4644-adfa-c9f4a5e8979b.png",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51093": {
-   "desc": "三菱重工業はベトナム南部のカントー市に建設されるオモン第３発電所向けに、最新鋭のМ７０１ＪＡＣ形ガスタービン（写真）２台を受注した。最大１１５万５０００キロワット級の出力を見込む、ガスタービン・コンバ...",
-   "img": "https://images.newswitch.jp/images/f420ce36-70f9-48b2-a293-b9fb5a68f1d5.jpg",
-   "tries": 0
-  },
   "https://newswitch.jp/p/51094": {
    "desc": "ジャパンマリンユナイテッド（ＪＭＵ、横浜市西区、広瀬崇社長）は、МＯＯＮＲＩＳＥ МＡＲＩＮＥ向けに建造した載貨重量１５万８９６８トンのスエズマックスタンカー「МＹＴＨＩＣ（ミシック）＝写真」を津事業所...",
    "img": "https://images.newswitch.jp/images/4997f046-a738-418e-a0c4-b6dc23231980.jpg",
@@ -735,6 +725,11 @@
    "img": "https://images.newswitch.jp/images/9fc71a46-670c-411d-aad2-b491ab1cb4e1.png",
    "tries": 0
   },
+  "https://newswitch.jp/p/51119": {
+   "desc": "日本ケミコンはＡＩ（人工知能）サーバーやデータセンター（ＤＣ）向けにアルミ電解コンデンサーと積層セラミックコンデンサー（ＭＬＣＣ）の計９シリーズのラインアップを拡充する。高容量化に対応。一部製品のサン...",
+   "img": "https://images.newswitch.jp/images/4e33585f-976f-456e-9a07-4ddc0d977ebd.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/51121": {
    "desc": "ＨＡＲＥ（福岡市博多区、早川豪最高経営責任者〈ＣＥＯ〉）は、企業の魅力を学生に伝え、応募や入社につなげる採用支援事業の成果事例を公表した。富山県の企業を支援したケースでは、「若手が意見を言いやすい社風...",
    "img": "https://images.newswitch.jp/images/a2126a73-9709-4a4c-9d38-51e1bab556bb.jpg",
@@ -830,6 +825,11 @@
    "img": "https://images.newswitch.jp/images/9472eec1-855a-44e1-9f9e-2db85f38b15b.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/51143": {
+   "desc": "慶応義塾大学医学部循環器内科の家田真樹教授、貞広威太郎専任講師らは、東京大学、筑波大学、京都大学と共同で、マウス体内で多能性幹細胞から機能的な心臓を丸ごと作製することに成功した。「胚盤胞補完」技術を用...",
+   "img": "https://images.newswitch.jp/images/806124a4-fdba-4c7f-9210-924e2402d4b5.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/51144": {
    "desc": "買収・協業で開拓 建設機械各社が世界最大の建機市場である北米で、製品ラインアップを拡充している。２０２６年は買収や協業を通じ、手薄だった機種を補完する動きが相次いだ。顧客が必要な機械を１社で調達できる...",
    "img": "https://images.newswitch.jp/images/022a11e1-95a8-4d7c-ae5c-5913afbb23ac.jpg",
@@ -853,8 +853,6 @@
   "https://newswitch.jp/p/50868": "2026-12-11T00:58:06.902270+09:00",
   "https://newswitch.jp/p/51090": "2026-12-16T06:17:08.104489+09:00",
   "https://newswitch.jp/p/51091": "2026-12-16T06:17:08.104489+09:00",
-  "https://newswitch.jp/p/51092": "2026-12-16T06:17:08.104489+09:00",
-  "https://newswitch.jp/p/51093": "2026-12-16T06:17:08.104489+09:00",
   "https://newswitch.jp/p/51094": "2026-12-16T06:17:08.104489+09:00",
   "https://newswitch.jp/p/51095": "2026-12-16T12:17:08.263630+09:00",
   "https://newswitch.jp/p/51096": "2026-12-16T16:17:08.541253+09:00",
@@ -879,6 +877,7 @@
   "https://newswitch.jp/p/51115": "2026-12-19T09:17:08.511347+09:00",
   "https://newswitch.jp/p/51117": "2026-12-20T11:17:10.743145+09:00",
   "https://newswitch.jp/p/51118": "2026-12-20T11:17:10.743145+09:00",
+  "https://newswitch.jp/p/51119": "2026-12-21T12:17:10.646656+09:00",
   "https://newswitch.jp/p/51121": "2026-12-18T06:17:10.444898+09:00",
   "https://newswitch.jp/p/51122": "2026-12-18T06:17:10.444898+09:00",
   "https://newswitch.jp/p/51123": "2026-12-18T06:17:10.444898+09:00",
@@ -898,6 +897,7 @@
   "https://newswitch.jp/p/51139": "2026-12-21T06:17:08.061311+09:00",
   "https://newswitch.jp/p/51140": "2026-12-21T06:17:08.061311+09:00",
   "https://newswitch.jp/p/51141": "2026-12-21T06:17:08.061311+09:00",
+  "https://newswitch.jp/p/51143": "2026-12-21T12:17:10.646656+09:00",
   "https://newswitch.jp/p/51144": "2026-12-21T06:17:08.061311+09:00",
   "https://newswitch.jp/p/51145": "2026-12-21T06:17:08.061311+09:00",
   "https://newswitch.jp/p/51150": "2026-12-21T06:17:08.061311+09:00"

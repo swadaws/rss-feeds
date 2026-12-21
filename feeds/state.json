@@ -175,11 +175,6 @@
    "img": "https://bt.imgix.net/magazine/33497/main/1797686267799_c7f3fe2b3ec13afb4a58711e0b5a9599.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://fashionpost.jp/news/407765": {
-   "desc": "Matthieu Blazy (マチュー・ブレイジー) が CHANEL (シャネル) で手がける初のクルーズコレクションのキャンペーンビジュアルが公開された。撮影を手掛けたのは Alec soth (アレック・ソス)。フランス・ビアリッツの海岸にサロンの世界が広がる。",
-   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/10181142/CRUISE-2026-27-COLLECTION-CAMPAIGN-1-1-e1794301962782.jpg",
-   "tries": 0
-  },
   "https://fashionpost.jp/news/408150": {
    "desc": "TOD’S (トッズ) が、11月24日(火)まで伊勢丹新宿店にてメンズポップアップを開催中。2026年秋冬コレクションのシューズやバッグをはじめ、期間限定展開でウェアが並ぶ。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/17122741/a93e1535e7309c66031f458b5105e04a-1-e1794886077369.jpg",
@@ -473,6 +468,11 @@
   "https://fashionpost.jp/news/410645": {
    "desc": "1853年創業のスイス時計ブランド TISSOT (ティソ) が、人気コレクション「PRX」にフォーカスしたストラップキャンペーンを開催。12月31日(木)までの期間中、全国の直営店舗にて対象の機械式モデルを購入すると、専用ストラップが手に入るホリデーならではの特別な機会となっている。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/18172510/854bebe6edaf2f45fa65fa612c93df46.jpg",
+   "tries": 0
+  },
+  "https://fashionpost.jp/news/410659": {
+   "desc": "agnès b. (アニエスベー) が、フランス・パリのオルセー美術館の開館40周年を記念したコラボレーションコレクションを発表。Édouard Manet (エドゥアール・マネ) の名画「笛を吹く少年」と、同美術館のシンボルである大時計をモチーフにしたアイテムが、一部直営店舗および公式オンラインブティックにて展開されている。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/18180156/agnesb_Orsay_PC.jpg",
    "tries": 0
   },
   "https://monoque.jp/news/065ae5c3845119a038a8572a328af56ad0fed0b3/": {

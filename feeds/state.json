@@ -190,11 +190,6 @@
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/17190430/main-2.jpg",
    "tries": 0
   },
-  "https://fashionpost.jp/news/408262": {
-   "desc": "1984年に東京・代官山で誕生したアイウェアブランド Lunetta BADA (ルネッタ バダ) が、「屈折 (Refraction)」をテーマにした9thコレクションを発表。11月20日(金)より順次発売する。光の当たり方や見る角度によって変化するフレームの造形に着目し、異なる素材の質感や立体的なフォルムを生かした新作が登場する。",
-   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/18183912/20260829_lunettabada77202-1-1920x1080.jpg",
-   "tries": 0
-  },
   "https://fashionpost.jp/news/408489": {
    "desc": "鯖江発のアイウェアブランド LineArt CHARMANT (ラインアート シャルマン) が、「Core (コア)」シリーズの新しいビジュアルとムービーを公開。俳優の井浦新、女優の中条あやみがモデルを務め、新型となるフレームを華やかにまとう。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/24141338/CL_mix_A_yoko_jp_0911.png",
@@ -478,6 +473,11 @@
   "https://fashionpost.jp/news/410812": {
    "desc": "Salomon (サロモン) が、ホリデーカプセルコレクション「ALL-WEATHER HOLIDAY SEASON ESSENTIALS (オールウェザー ホリデーシーズン エッセンシャルズ)」を発売。ブランドを代表する3つのシューズを全天候型に仕上げたほか、12月25日(金)までの期間、特別なギフトボックスやノベルティを取り揃えたホリデーキャンペーンを開催している。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/21145423/a088be977a110fb939cbf0b904768a4d.jpg",
+   "tries": 0
+  },
+  "https://fashionpost.jp/news/410967": {
+   "desc": "Acne Studios (アクネ ストゥディオズ) が、ホリデーシーズンを彩るポップアップストアを12月26日 (土) から31日 (木) まで、伊勢丹新宿店 本館1階 ザ・ステージにて開催する。Crosby Studios (クロスビー・スタジオ) とともに作り上げた遊び心あふれる空間には、桜に着想を得た限定アイテムや人気バッグの新色が揃う。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/21212035/AS_FW26_HOLIDAY_CAMPAIGN_PAINTINGS_2880x4320_1_Frame.jpg",
    "tries": 0
   },
   "https://monoque.jp/news/065ae5c3845119a038a8572a328af56ad0fed0b3/": {

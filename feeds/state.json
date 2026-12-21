@@ -175,16 +175,6 @@
    "img": "https://bt.imgix.net/magazine/33497/main/1797686267799_c7f3fe2b3ec13afb4a58711e0b5a9599.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://fashionpost.jp/news/408150": {
-   "desc": "TOD’S (トッズ) が、11月24日(火)まで伊勢丹新宿店にてメンズポップアップを開催中。2026年秋冬コレクションのシューズやバッグをはじめ、期間限定展開でウェアが並ぶ。",
-   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/17122741/a93e1535e7309c66031f458b5105e04a-1-e1794886077369.jpg",
-   "tries": 0
-  },
-  "https://fashionpost.jp/news/408184": {
-   "desc": "Marc Jacobs (マーク ジェイコブス) が、ホリデーシーズンに向けて最新キャンペーン「Let It Joy」を発表。アメリカの俳優・コメディアンの Megan Stalter (ミーガン・ステルター) を起用し、まるで映画のような華やかなストーリーが描かれた。さらに11月24日(火)まで、阪急うめだ本店にてホリデーポップアップが開催される。",
-   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/17163622/Marc-Jacobs_RE26-Campaign.jpg",
-   "tries": 0
-  },
   "https://fashionpost.jp/news/408201": {
    "desc": "DIOR (ディオール) から、2026年のホリデーシーズンに向けた「ディオール アドヴェント カレンダー」が登場。全国の対象店舗および公式オンラインブティックにて数量限定で販売されている。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/17184718/main-1.jpg",
@@ -475,6 +465,16 @@
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/18180156/agnesb_Orsay_PC.jpg",
    "tries": 0
   },
+  "https://fashionpost.jp/news/410763": {
+   "desc": "THE NORTH FACE (ザ・ノース・フェイス) が、アートを通じて障害に対する社会のイメージ変容を目指す HERALBONY (ヘラルボニー) と初のコラボレーションを実現。2名の作家による色彩豊かなアートをまとった、ベビー・キッズ向けアイテムが展開された。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/21134407/20261021THFkids_00116_fix.jpg",
+   "tries": 0
+  },
+  "https://fashionpost.jp/news/410812": {
+   "desc": "Salomon (サロモン) が、ホリデーカプセルコレクション「ALL-WEATHER HOLIDAY SEASON ESSENTIALS (オールウェザー ホリデーシーズン エッセンシャルズ)」を発売。ブランドを代表する3つのシューズを全天候型に仕上げたほか、12月25日(金)までの期間、特別なギフトボックスやノベルティを取り揃えたホリデーキャンペーンを開催している。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/21145423/a088be977a110fb939cbf0b904768a4d.jpg",
+   "tries": 0
+  },
   "https://monoque.jp/news/065ae5c3845119a038a8572a328af56ad0fed0b3/": {
    "desc": "日東工器（東京都大田区仲池上 2-9-4 、 TEL.03-3755-1111 ）は空気式グラインダー「マイトンシリーズ」に小型・軽量の「 MYG-25R 」（砥石外径 58mm 、本体質量 0.7kg ）と中研削用の「 MYG-50R 」（ 125mm 、 2.2kg ）を追加し、 11 月 2 日に発売した。",
    "img": "https://monoque.jp/assets/images/favicon.png",
@@ -608,11 +608,6 @@
   "https://newswitch.jp/p/51091": {
    "desc": "日産自動車は１４日、都内で新型スポーツセダン「スカイライン」を公開した。２０２７年春の発売を予定する。走りの楽しさを体現し、人の心を動かしブランドをけん引する「ハートビートモデル」の代表であり、日産復...",
    "img": "https://images.newswitch.jp/images/6c5996f3-62af-4061-8586-9905f97bfbe8.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51094": {
-   "desc": "ジャパンマリンユナイテッド（ＪＭＵ、横浜市西区、広瀬崇社長）は、МＯＯＮＲＩＳＥ МＡＲＩＮＥ向けに建造した載貨重量１５万８９６８トンのスエズマックスタンカー「МＹＴＨＩＣ（ミシック）＝写真」を津事業所...",
-   "img": "https://images.newswitch.jp/images/4997f046-a738-418e-a0c4-b6dc23231980.jpg",
    "tries": 0
   },
   "https://newswitch.jp/p/51095": {
@@ -830,6 +825,11 @@
    "img": "https://images.newswitch.jp/images/9472eec1-855a-44e1-9f9e-2db85f38b15b.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/51142": {
+   "desc": "三菱ケミカルは１７日、日本製鋼所と協力し、「低圧酸性アモノサーマル技術」を用いた低欠陥な６インチ窒化ガリウム（ＧａＮ）基板を開発したと発表した。ＧａＮは、低オン抵抗と高速スイッチングを両立し、電力損失...",
+   "img": "https://images.newswitch.jp/images/f0c3a467-fa34-48a9-aa84-07146f3c9568.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/51143": {
    "desc": "慶応義塾大学医学部循環器内科の家田真樹教授、貞広威太郎専任講師らは、東京大学、筑波大学、京都大学と共同で、マウス体内で多能性幹細胞から機能的な心臓を丸ごと作製することに成功した。「胚盤胞補完」技術を用...",
    "img": "https://images.newswitch.jp/images/806124a4-fdba-4c7f-9210-924e2402d4b5.jpg",
@@ -858,7 +858,6 @@
   "https://newswitch.jp/p/50868": "2026-12-11T00:58:06.902270+09:00",
   "https://newswitch.jp/p/51090": "2026-12-16T06:17:08.104489+09:00",
   "https://newswitch.jp/p/51091": "2026-12-16T06:17:08.104489+09:00",
-  "https://newswitch.jp/p/51094": "2026-12-16T06:17:08.104489+09:00",
   "https://newswitch.jp/p/51095": "2026-12-16T12:17:08.263630+09:00",
   "https://newswitch.jp/p/51096": "2026-12-16T16:17:08.541253+09:00",
   "https://newswitch.jp/p/51097": "2026-12-16T12:17:08.263630+09:00",
@@ -902,6 +901,7 @@
   "https://newswitch.jp/p/51139": "2026-12-21T06:17:08.061311+09:00",
   "https://newswitch.jp/p/51140": "2026-12-21T06:17:08.061311+09:00",
   "https://newswitch.jp/p/51141": "2026-12-21T06:17:08.061311+09:00",
+  "https://newswitch.jp/p/51142": "2026-12-21T16:17:11.680482+09:00",
   "https://newswitch.jp/p/51143": "2026-12-21T12:17:10.646656+09:00",
   "https://newswitch.jp/p/51144": "2026-12-21T06:17:08.061311+09:00",
   "https://newswitch.jp/p/51145": "2026-12-21T06:17:08.061311+09:00",

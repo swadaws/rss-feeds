@@ -5,7 +5,17 @@
 <link>https://newswitch.jp/articles/latest</link>
 <description>ニュースイッチの新着記事一覧（非公式RSS、日付は初回検出時刻で代用）</description>
 <language>ja</language>
-<lastBuildDate>Mon, 21 Dec 2026 15:17:10 +0900</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 16:17:12 +0900</lastBuildDate>
+<item>
+<title>次世代パワー半導体材料「GaN」6インチ基板開発…三菱ケミカルと日本製鋼所、低欠陥量産化目指す</title>
+<link>https://newswitch.jp/p/51142</link>
+<guid isPermaLink="true">https://newswitch.jp/p/51142</guid>
+<pubDate>Mon, 21 Dec 2026 16:17:11 +0900</pubDate>
+<category>GaN</category>
+<description>&lt;img src="https://images.newswitch.jp/images/f0c3a467-fa34-48a9-aa84-07146f3c9568.jpg" alt=""&gt;&lt;p&gt;三菱ケミカルは１７日、日本製鋼所と協力し、「低圧酸性アモノサーマル技術」を用いた低欠陥な６インチ窒化ガリウム（ＧａＮ）基板を開発したと発表した。ＧａＮは、低オン抵抗と高速スイッチングを両立し、電力損失...&lt;/p&gt;&lt;p&gt;GaN&lt;/p&gt;</description>
+<media:content url="https://images.newswitch.jp/images/f0c3a467-fa34-48a9-aa84-07146f3c9568.jpg" medium="image"/>
+<media:thumbnail url="https://images.newswitch.jp/images/f0c3a467-fa34-48a9-aa84-07146f3c9568.jpg"/>
+</item>
 <item>
 <title>心臓丸ごと作製…慶應義塾大など、マウス多能性幹細胞で成功</title>
 <link>https://newswitch.jp/p/51143</link>
@@ -295,16 +305,6 @@
 <description>&lt;img src="https://images.newswitch.jp/images/6891210f-349d-4ab5-8ee3-23caf818c180.jpg" alt=""&gt;&lt;p&gt;ニデックは１６日、提出が遅れていた２０２７年３月期半期報告書を関東財務局に提出したと発表した。ただ、監査を実施したＰｗＣ Ｊａｐａｎ有限責任監査法人は同報告書について期中レビューを「結論不表明」とした...&lt;/p&gt;&lt;p&gt;ニデック&lt;/p&gt;</description>
 <media:content url="https://images.newswitch.jp/images/6891210f-349d-4ab5-8ee3-23caf818c180.jpg" medium="image"/>
 <media:thumbnail url="https://images.newswitch.jp/images/6891210f-349d-4ab5-8ee3-23caf818c180.jpg"/>
-</item>
-<item>
-<title>JR東日本が来年4月運行開始、特別夜行列車の全容…品川―青森間で自然・食など体感</title>
-<link>https://newswitch.jp/p/51122</link>
-<guid isPermaLink="true">https://newswitch.jp/p/51122</guid>
-<pubDate>Fri, 18 Dec 2026 06:17:10 +0900</pubDate>
-<category>JR東日本</category>
-<description>&lt;img src="https://images.newswitch.jp/images/fd88411e-7911-4a7b-aea5-6478d29dfef7.jpg" alt=""&gt;&lt;p&gt;ＪＲ東日本は夜行運転に対応する特別列車「ルナ・アズール＝写真」を２０２７年４月１６日から品川駅―青森駅間で運行を始める。沿線地域と連携して、出発から到着までの旅全体を演出し、自然や食、文化の魅力を体感...&lt;/p&gt;&lt;p&gt;JR東日本&lt;/p&gt;</description>
-<media:content url="https://images.newswitch.jp/images/fd88411e-7911-4a7b-aea5-6478d29dfef7.jpg" medium="image"/>
-<media:thumbnail url="https://images.newswitch.jp/images/fd88411e-7911-4a7b-aea5-6478d29dfef7.jpg"/>
 </item>
 </channel>
 </rss>

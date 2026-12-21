@@ -40,9 +40,9 @@
    "img": "https://bt.imgix.net/magazine/33438/main/1796720968211_78652cb2c6b060dfcdf8e2d45c91cb12.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/exhibition/33440": {
-   "desc": "今週から来週にかけて閉幕／開幕する展覧会のなかから、とくに注目したいものをピックアップしてお届け。なお、最新情報は各館公式サイトを参照してほしい。",
-   "img": "https://bt.imgix.net/magazine/33440/main/1796831163973_dc7612595616f88f733d4d8ae78d69d8.jpg?v=42&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+  "https://bijutsutecho.com/magazine/news/exhibition/33444": {
+   "desc": "京都芸術センターで、写真家・アーティストの金サジが企画する展覧会「サハリンアンソロジー」が開催される。日本、朝鮮半島、ロシアの歴史と文化が交差するサハリンを舞台に、写真や映像、音声…",
+   "img": "https://bt.imgix.net/magazine/33444/main/1796876497153_ea8a186ff17b4333031f770d02bef49d.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/exhibition/33449": {
@@ -158,6 +158,11 @@
   "https://bijutsutecho.com/magazine/news/report/33451": {
    "desc": "中国・上海の上海外灘美術館で、ウォン・キット・イーとジョタ・モンバサの個展が同時開催されている。カラオケとオペラをそれぞれ出発点とし、美術館の空間や機能を変容させるふたつの展覧会を…",
    "img": "https://bt.imgix.net/magazine/33451/main/1796970425986_b3f746c9ee4d437a935a7b2f3d8e83c1.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/report/33497": {
+   "desc": "AI（人工知能）をめぐる諸問題をアジアの視点から考察する展覧会「AI for All アジアから問い直す社会と芸術」が、東京大学駒場博物館で開幕した。国内外の12組のアーティストが…",
+   "img": "https://bt.imgix.net/magazine/33497/main/1797686267799_c7f3fe2b3ec13afb4a58711e0b5a9599.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://fashionpost.jp/news/407765": {
@@ -460,6 +465,11 @@
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/16202315/img8497-e1797582695528.jpg",
    "tries": 0
   },
+  "https://monoque.jp/news/065ae5c3845119a038a8572a328af56ad0fed0b3/": {
+   "desc": "日東工器（東京都大田区仲池上 2-9-4 、 TEL.03-3755-1111 ）は空気式グラインダー「マイトンシリーズ」に小型・軽量の「 MYG-25R 」（砥石外径 58mm 、本体質量 0.7kg ）と中研削用の「 MYG-50R 」（ 125mm 、 2.2kg ）を追加し、 11 月 2 日に発売した。",
+   "img": "https://monoque.jp/assets/images/favicon.png",
+   "tries": 0
+  },
   "https://monoque.jp/news/19cbb77b1caa751f6313d5cae4de0143b0e90f3b/": {
    "desc": "山善の協力工事会社などで組織する「山善安衛会」は 11 月 27 日、大阪市西区の山善第 3 ビルにて西日本支部第 3 回安全大会を開催した。会員企業 37 社 42 人が参集し、施工現場における安全意識の高揚を図ったほか、終了後の情報交換会では活発な意見交換を行い、今後のさらなる発展と無事故・無災害を誓い合った。",
    "img": "https://monoque.jp/assets/images/favicon.png",
@@ -477,11 +487,6 @@
   },
   "https://monoque.jp/news/33dc92e105d89e6a67186ba20f24028e656643ab/": {
    "desc": "日進工具はこのほど、半導体製造装置などを中心にアルミ材の加工ニーズが増えていることを受け、 3 枚刃エンドミル「 AL4D-3 」「 AL5D-3 」（ = 写真）を発売すると発表した。刃長が外径の 4 倍と 5 倍のロングタイプで、外径は 1~6 ㍉の全 8 サイズをそろえる。標準価格は 1 万 2600~3 万 800 円。",
-   "img": "https://monoque.jp/assets/images/favicon.png",
-   "tries": 0
-  },
-  "https://monoque.jp/news/3809a217da4fb87d8591582bd14ba00a92bd7f2f/": {
-   "desc": "安川電機は12月1日、人協働型の双腕AIロボット「MOTOMAN NEXT-NHC10DE」を発売した。左右各7軸のアームと腰部旋回1軸の計15軸を備え、人のように両手を使った複雑な作業に対応する。可搬質量は片腕10㌔、1091㍉メートルのリーチをもつ。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
@@ -522,6 +527,11 @@
   },
   "https://monoque.jp/news/7bd3a587e01414d9da9831eba8788b7cfcc009aa/": {
    "desc": "プラスチック・ゴムの専門展「 IPF Japan 2026 」が 12 月 5 日、幕張メッセでの 5 日間の会期を終えた。 3 万 4243 人（速報値、前回展 3 万 8115 人）が来場し賑わった。会場では欧州の ELV 規制や世界情勢の悪化などを受け、再生材の活用やリペレット化を提案する企業が多く見られた。一方で、データセンター投資で注目の MT フェルールや、テスラが先行している型内塗装成形など、付加価値の高い加工へのシフトを促す提案も各所で見られた。",
+   "img": "https://monoque.jp/assets/images/favicon.png",
+   "tries": 0
+  },
+  "https://monoque.jp/news/7fd948ec488bd81f5c2064353581e64814f37d06/": {
+   "desc": "大阪ラセン管工業（大阪市西淀川区、小泉星児社長）は 11 月 24 日、自社で設計・製造・販売する金属製フレキシブルチューブ「ナノフレックス」が、「最小の金属製フレキシブルチューブ」としてギネス世界記録に認定されたと発表した。内径は 0.9 ㍉メートル（実測値 0 ・ 894 ㍉）で、昨年認定を受けた「マイクロミニフレックス」（内径 1.6 ㍉）の自己記録を塗り替え、 2 年連続で世界一を更新した。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
@@ -572,11 +582,6 @@
   },
   "https://monoque.jp/news/f808521f3f2dde844e92f028bf3477bc0fb518c2/": {
    "desc": "鎌倉製作所は、 11 月 18~20 日にインテックス大阪で開かれた「 Japan IT Week 関西」で、コンテナ型・モジュール型データセンター（ DC ）向け空調ブランド「 AirX （エアーエックス）」の新モデルを提案した。昨年 10 月に発表した地下水利用型「 AirX AQUA 」に加え、新たに顕熱交換方式の「 AirX CROSS （クロス）」を開発。設置環境に応じた選択肢を広げ、急成長する次世代 DC 市場の開拓を本格化する。",
-   "img": "https://monoque.jp/assets/images/favicon.png",
-   "tries": 0
-  },
-  "https://monoque.jp/news/fafd9f1c9bde89eff82a3b2e6d0f55c30f671dc1/": {
-   "desc": "三菱電機は 10 月 22 日、今年 1 月に完全子会社化した米 Nozomi Networks が有するグローバルトップクラスの OT （ Operational Technology ）セキュリティー技術を活用し、産業機器上で OT セキュリティーを実現する新しいソリューションを開発したと発表した。これにより産業機器メーカーのセキュリティー対策を支援するとともに、それらの機器を使用するユーザーの安全で信頼性の高い設備運用に貢献するという。このソリューションは「 Nozomi Arc （ノゾミ・アーク）」の拡張機能として 2027 年度中の提供を始める予定。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },

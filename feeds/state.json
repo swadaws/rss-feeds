@@ -20,11 +20,6 @@
    "img": "https://bt.imgix.net/magazine/33424/main/1796308373176_e2d60d8c626fc0a01a6631c70952b547.jpg?v=8&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/exhibition/33427": {
-   "desc": "長野県立美術館で、善光寺御開帳を記念した展覧会「善光寺御開帳記念―祈りの美 国宝、重文が紡ぐ名刀物語」が開催される。会期は2027年4月17日〜6月15日。",
-   "img": "https://bt.imgix.net/magazine/33427/main/1796346013392_62e0eb24d4d1aa9ab2b37ce7aa0244c1.jpg?v=5&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/exhibition/33432": {
    "desc": "福島県北塩原村の諸橋近代美術館が、設備改修工事に伴う約1年半の休館を経て、2027年4月に再開館する。再開館にあわせ、展示室の空調や照明の刷新、カフェ・ショップの拡充、高校生以下の…",
    "img": "https://bt.imgix.net/magazine/33432/main/1796604231609_4f019f48bcc9b336748dc31dc7a96626.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -65,6 +60,11 @@
    "img": "https://bt.imgix.net/magazine/33449/main/1796956358478_c9490df0c44094d39b31406a59c3d956.jpg?v=22&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
+  "https://bijutsutecho.com/magazine/news/exhibition/33452": {
+   "desc": "東京・駒場の東京大学駒場博物館で、「AI for All アジアから問い直す社会と芸術」展が開催される。会期は12月19日〜2027年1月24日。",
+   "img": "https://bt.imgix.net/magazine/33452/main/1796975239132_06bac9c9968b66f83646325966bd3206.jpg?v=24&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
   "https://bijutsutecho.com/magazine/news/exhibition/33453": {
    "desc": "大阪・網島町の藤田美術館で、特別展示「宙～宇宙遊泳～」が開催される。会期は2027年1月6日〜3月31日。",
    "img": "https://bt.imgix.net/magazine/33453/main/1797209640167_d648241bbf638cdfcd0f24c8688160e6.jpg?v=17&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -100,14 +100,19 @@
    "img": "https://bt.imgix.net/magazine/33487/main/1797568913657_b4742930a6254fa04ce94aba91517932.jpg?v=2&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/headline/33454": {
-   "desc": "イギリスを代表する現代美術賞「ターナー賞」の2026年の受賞者が発表され、人種や階級、男性性などをテーマに制作するシメオン・バークレーが選ばれた。脱工業化が進んだイングランド北部で…",
-   "img": "https://bt.imgix.net/magazine/33454/main/1797211880907_425422972fe35349256197bbd3711d4f.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+  "https://bijutsutecho.com/magazine/news/exhibition/33507": {
+   "desc": "東京・上野の国立西洋美術館で、「マティス 黒と白の詩学 ピエール＆タナ・マティス財団の版画コレクションを中心に」が開催される。会期は2027年3月20日〜7月19日。",
+   "img": "https://bt.imgix.net/magazine/33507/main/1797852781102_6863b522ebb16e5960e7f5639d3d06fe.jpg?v=22&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/headline/33500": {
    "desc": "広島市中区の7会場を舞台に、「Hiroshima Art Book Fair 2027」が初開催される。国内外の出版社や書店、アーティストなど90組が参加する。会期は2027年2月…",
    "img": "https://bt.imgix.net/magazine/33500/main/1797818753032_44e6f4d734a62f226e3e993770e4da76.jpg?v=3&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/headline/33504": {
+   "desc": "20世紀アメリカを代表する画家、エドワード・ホッパーの絵画13点を実写で再現した映画『シャーリーの瞳』が、ホッパーの没後60年となる2027年4月17日よりシアター・イメージフォー…",
+   "img": "https://bt.imgix.net/magazine/33504/main/1797838995950_fda1d321030862892e203053afcce280.jpg?v=4&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/market/33439": {
@@ -138,11 +143,6 @@
   "https://bijutsutecho.com/magazine/news/report/33272": {
    "desc": "大阪・吹田の国立民族学博物館で、特別展・令和8年度アイヌ工芸品展「沙流川（さるがわ）に生きる ──サルンクㇽの近代 Nupursar kotan ta: sinrit orwano…",
    "img": "https://bt.imgix.net/magazine/33272/main/1793346187755_1a2d87dd284059a0260c4bbdcd2f2a39.jpg?v=50&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/report/33398": {
-   "desc": "群馬県の太田市美術館・図書館で、近藤聡乃の個展「近藤聡乃 夢のタイトル」が開幕した。会期は2027年1月24日まで。会場の様子をレポートする。",
-   "img": "https://bt.imgix.net/magazine/33398/main/1796004136777_866a2a5b697be36da79e02ee6e0b46b7.jpg?v=34&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/report/33423": {

@@ -190,29 +190,9 @@
    "img": "https://bt.imgix.net/magazine/33497/main/1797686267799_c7f3fe2b3ec13afb4a58711e0b5a9599.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://fashionpost.jp/news/408201": {
-   "desc": "DIOR (ディオール) から、2026年のホリデーシーズンに向けた「ディオール アドヴェント カレンダー」が登場。全国の対象店舗および公式オンラインブティックにて数量限定で販売されている。",
-   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/17184718/main-1.jpg",
-   "tries": 0
-  },
-  "https://fashionpost.jp/news/408489": {
-   "desc": "鯖江発のアイウェアブランド LineArt CHARMANT (ラインアート シャルマン) が、「Core (コア)」シリーズの新しいビジュアルとムービーを公開。俳優の井浦新、女優の中条あやみがモデルを務め、新型となるフレームを華やかにまとう。",
-   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/24141338/CL_mix_A_yoko_jp_0911.png",
-   "tries": 0
-  },
-  "https://fashionpost.jp/news/408524": {
-   "desc": "CHANEL (シャネル) が、京都の四条通に、国内有数の大型店舗となる「シャネル 京都」をオープン。アメリカの建築家 Peter Marino (ピーター マリノ) 手がける特別な空間で、京都の歴史と現代の息吹が穏やかに交差する。",
-   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/24150112/chanel_0w4a4630_furtherretouched-HD-1920x1232.jpg",
-   "tries": 0
-  },
   "https://fashionpost.jp/news/408551": {
    "desc": "スペインの名門クラブ レアル･マドリードのオフィシャル･パートナーである Louis Vuitton (ルイ ･ヴィトン) が、男女サッカーチームおよび男子バスケットボールチーム向けの新たなフォーマルウェア・遠征用の公式ウェアを発表。世界中に影響を与えるアスリートたちを、メゾンの伝統と技術で支えていく。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/24160744/Key-visual-Carlos-Espi-Aurelien-Tchouameni-Jude-Bellingham-Yan-Diomande-Arda-Guler-Eduardo-Camavingha-Louis-Vuitton.jpg",
-   "tries": 0
-  },
-  "https://fashionpost.jp/news/408605": {
-   "desc": "Miu Miu Beauty (ミュウミュウ ビューティー) から、型にはまらない精神と女性らしさをブラックベリーで表現した新たなウィメンズフレグランス「Miutine Intense (ミューティン インテンス) 」が登場。発売を記念し、東京と大阪でポップアップストアを開催する。",
-   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/24185512/miumiu_fraw_miutine_INTENSE_in-hand_1080x1350px_rgb-1-e1795514127975.jpg",
    "tries": 0
   },
   "https://fashionpost.jp/news/408680": {
@@ -470,6 +450,11 @@
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/18180156/agnesb_Orsay_PC.jpg",
    "tries": 0
   },
+  "https://fashionpost.jp/news/410702": {
+   "desc": "Officine Universelle Buly (オフィシーヌ・ユニヴェルセル・ビュリー) のフレグランスキャンドル「ブジー・パルフュメ」が、大理石のベースに新たなカラーパレットを携え、容量もアップしてリニューアル。大切な人への贈り物にはもちろん、自宅で過ごす時間を贅沢に演出したいこれからの季節にもぴったりだ。なお、同アイテムは公式オンラインストアおよび全直営店舗にて展開されている。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/18182543/Bougie-odoriferante.jpg",
+   "tries": 0
+  },
   "https://fashionpost.jp/news/410763": {
    "desc": "THE NORTH FACE (ザ・ノース・フェイス) が、アートを通じて障害に対する社会のイメージ変容を目指す HERALBONY (ヘラルボニー) と初のコラボレーションを実現。2名の作家による色彩豊かなアートをまとった、ベビー・キッズ向けアイテムが展開された。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/21134407/20261021THFkids_00116_fix.jpg",
@@ -478,6 +463,21 @@
   "https://fashionpost.jp/news/410812": {
    "desc": "Salomon (サロモン) が、ホリデーカプセルコレクション「ALL-WEATHER HOLIDAY SEASON ESSENTIALS (オールウェザー ホリデーシーズン エッセンシャルズ)」を発売。ブランドを代表する3つのシューズを全天候型に仕上げたほか、12月25日(金)までの期間、特別なギフトボックスやノベルティを取り揃えたホリデーキャンペーンを開催している。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/21145423/a088be977a110fb939cbf0b904768a4d.jpg",
+   "tries": 0
+  },
+  "https://fashionpost.jp/news/410830": {
+   "desc": "A.P.C. (アー・ペー・セー) と GREGORY (グレゴリー) による日本限定のコラボレーションが再び実現。第2弾となる今回は、ブラックデニムをアクセントに効かせたバックパック2型に加え、新たにダッフルバッグが登場した。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/21155043/A.P.C._GREGORY_2026_3x4_8-e1797836873318.jpg",
+   "tries": 0
+  },
+  "https://fashionpost.jp/news/410848": {
+   "desc": "sacai (サカイ) のグループ会社が、12月21日(月)、東京・中目黒にカフェ「s (エス)」をオープン。日本の喫茶文化に着想を得て、こだわりのコーヒーや多彩なフードメニューを提供する。さまざまな分野で活躍するクリエイターや職人たちがそれぞれの感性と技術を持ち寄り、世代を問わず誰もが気軽に足を運べる、新たな憩いの場が誕生した。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/21163236/S_001.jpg",
+   "tries": 0
+  },
+  "https://fashionpost.jp/news/410904": {
+   "desc": "DIESEL (ディーゼル) のファッションアクセサリーさながらの存在感を放つ「WIRED EARBUDS (ワイヤーイヤホン)」に、新色「Golden Brass (ゴールデンブラス)」が登場。2026年秋冬コレクションで披露されたアイコンバッグ「D-ONE (ディーワン)」に着想を得た同限定エディションは、一部の DIESEL ストアおよび公式オンラインストアにて販売されている。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/21174839/401d7bc9bbf0e14e3f33e4834de97a91-e1797843392239.jpg",
    "tries": 0
   },
   "https://fashionpost.jp/news/410967": {

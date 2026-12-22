@@ -5,7 +5,17 @@
 <link>https://newswitch.jp/articles/latest</link>
 <description>ニュースイッチの新着記事一覧（非公式RSS、日付は初回検出時刻で代用）</description>
 <language>ja</language>
-<lastBuildDate>Tue, 22 Dec 2026 15:17:07 +0900</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 16:17:10 +0900</lastBuildDate>
+<item>
+<title>不具合対応AIで洗練、まず小型エンジン…ヤンマーHDが現場の暗黙知継承へ模索</title>
+<link>https://newswitch.jp/p/51159</link>
+<guid isPermaLink="true">https://newswitch.jp/p/51159</guid>
+<pubDate>Tue, 22 Dec 2026 16:17:10 +0900</pubDate>
+<category>ヤンマーホールディングス</category>
+<description>&lt;img src="https://images.newswitch.jp/images/904306c1-f3e4-4157-8e15-65e43efb4b82.jpg" alt=""&gt;&lt;p&gt;各製品に拡大 ヤンマーホールディングス（ＨＤ）は、製品の過去の不具合に関する知見をＡＩ（人工知能）で分析し、顧客からの問い合わせ対応などに生かす取り組みを始めた。小型産業用エンジンを手がける子会社ヤン...&lt;/p&gt;&lt;p&gt;ヤンマーホールディングス&lt;/p&gt;</description>
+<media:content url="https://images.newswitch.jp/images/904306c1-f3e4-4157-8e15-65e43efb4b82.jpg" medium="image"/>
+<media:thumbnail url="https://images.newswitch.jp/images/904306c1-f3e4-4157-8e15-65e43efb4b82.jpg"/>
+</item>
 <item>
 <title>「機械振興賞」受賞…トヨタとアイシンが共同開発、スポーツ車向けATの性能</title>
 <link>https://newswitch.jp/p/51157</link>
@@ -295,16 +305,6 @@
 <description>&lt;img src="https://images.newswitch.jp/images/e1f742e2-6403-47b3-bf90-d271c0a0fc53.jpg" alt=""&gt;&lt;p&gt;ロームは携帯型オーディオ機器向け３２ビットＤ／Ａ（デジタル／アナログ）コンバーター集積回路（ＩＣ）を開発し、量産を始めた。設計の工夫により、従来品に比べてパッケージ面積を約６６％小型化したほか、外付け...&lt;/p&gt;&lt;p&gt;ローム&lt;/p&gt;</description>
 <media:content url="https://images.newswitch.jp/images/e1f742e2-6403-47b3-bf90-d271c0a0fc53.jpg" medium="image"/>
 <media:thumbnail url="https://images.newswitch.jp/images/e1f742e2-6403-47b3-bf90-d271c0a0fc53.jpg"/>
-</item>
-<item>
-<title>FIA「イノベーション会長賞」、豊田トヨタ会長が受賞…「いいクルマづくり」評価</title>
-<link>https://newswitch.jp/p/51113</link>
-<guid isPermaLink="true">https://newswitch.jp/p/51113</guid>
-<pubDate>Sat, 19 Dec 2026 09:17:08 +0900</pubDate>
-<category>トヨタ</category>
-<description>&lt;img src="https://images.newswitch.jp/images/156d533d-cb62-4c55-a8b4-b4defb828178.jpg" alt=""&gt;&lt;p&gt;トヨタ自動車の豊田章男会長が、モータースポーツを統括する国際自動車連盟（ＦＩＡ）の表彰式で「イノベーション会長賞」を受賞した。トヨタが掲げる「もっといいクルマづくり」をけん引し、レースやラリーに参戦し...&lt;/p&gt;&lt;p&gt;トヨタ&lt;/p&gt;</description>
-<media:content url="https://images.newswitch.jp/images/156d533d-cb62-4c55-a8b4-b4defb828178.jpg" medium="image"/>
-<media:thumbnail url="https://images.newswitch.jp/images/156d533d-cb62-4c55-a8b4-b4defb828178.jpg"/>
 </item>
 </channel>
 </rss>

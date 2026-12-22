@@ -620,11 +620,6 @@
    "img": "https://images.newswitch.jp/images/a9752fea-41bd-4044-9ba1-722d80dd7fdc.jpg",
    "tries": 0
   },
-  "https://newswitch.jp/p/51101": {
-   "desc": "脱炭素電源後押し 経済産業省は地熱資源の開発を加速するシナリオ（戦略）を策定する。商業化に向けた各段階ごとに試算した発電容量（資源容量）を踏まえ、支援の方向性などを盛り込むことを想定する。国内の潜在的...",
-   "img": "https://images.newswitch.jp/images/9a21c379-7e41-4217-b12b-cc4875418fb3.jpg",
-   "tries": 0
-  },
   "https://newswitch.jp/p/51102": {
    "desc": "政府は２０２７年４月に行う飲食料品の消費税率引き下げと、中低所得者向けの給付制度「就業者負担軽減支援金」の導入に向けた準備を急ぐ。減税の影響を受ける外食産業のため、飲食代を７％割り引くクーポン券の発行...",
    "img": "https://images.newswitch.jp/images/fd4aca8e-4ad4-457e-aa3e-4669b0d11950.jpg",
@@ -860,6 +855,11 @@
    "img": "https://images.newswitch.jp/images/7f9a18fc-6af2-4ae3-b513-a2e427b64fa7.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/51157": {
+   "desc": "トヨタ自動車とアイシンが共同開発したスポーツ車向け自動変速機（ＡＴ）「ＧＲ―ＤＡＴ」が、機械振興協会（東京都港区、釡和明会長）の「機械振興賞」を受賞した。ドライバー自身がシフトを操作するのではなく、車...",
+   "img": "https://images.newswitch.jp/images/92832764-b300-48a7-a81e-316893420ad5.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/51158": {
    "desc": "エムケー精工は生成ＡＩ（人工知能）を活用して天候や季節、地域の特性に応じた洗車コースを提案するドライブスルー洗車機「クレント」を発売した。洗車機のコース選択にＡＩ技術を国内メーカーで初めて採用した。販...",
    "img": "https://images.newswitch.jp/images/83c1acea-f231-432b-bb41-941346f9b41c.jpg",
@@ -872,7 +872,6 @@
  "newswitch": {
   "https://newswitch.jp/p/50868": "2026-12-11T00:58:06.902270+09:00",
   "https://newswitch.jp/p/51100": "2026-12-17T06:17:09.212764+09:00",
-  "https://newswitch.jp/p/51101": "2026-12-17T06:17:09.212764+09:00",
   "https://newswitch.jp/p/51102": "2026-12-17T12:17:09.831491+09:00",
   "https://newswitch.jp/p/51103": "2026-12-17T06:17:09.212764+09:00",
   "https://newswitch.jp/p/51104": "2026-12-17T06:17:09.212764+09:00",
@@ -920,6 +919,7 @@
   "https://newswitch.jp/p/51154": "2026-12-22T06:17:10.421010+09:00",
   "https://newswitch.jp/p/51155": "2026-12-22T06:17:10.421010+09:00",
   "https://newswitch.jp/p/51156": "2026-12-22T06:17:10.421010+09:00",
+  "https://newswitch.jp/p/51157": "2026-12-22T12:17:10.031736+09:00",
   "https://newswitch.jp/p/51158": "2026-12-22T06:17:10.421010+09:00"
  },
  "uomo": {}

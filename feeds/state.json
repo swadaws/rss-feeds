@@ -505,11 +505,6 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://monoque.jp/news/49f49c575393b601cf53e1ab79902689d9af994e/": {
-   "desc": "旺盛な AI 需要を背景とする半導体、地政学リスクの高まりにより存在感と投資が拡大している航空・防衛産業。成長産業の最前線で需要が大きく増加している安田工業は、作り込まれた高剛性・高精度な機械を提供するだけでなく、独自ノウハウを注ぎ、チューニングが必要な加工領域まで伴走する姿勢にも力を注ぐ。",
-   "img": "https://monoque.jp/assets/images/favicon.png",
-   "tries": 0
-  },
   "https://monoque.jp/news/4d4aa825ed92856640eacf73253aea72e724e736/": {
    "desc": "鍛鋼品及び熱交換器の一貫生産体制を強みに創業 100 年を迎えた瀬尾高圧工業は、新たに「 AM 事業課」を発足させ、金属 3D プリンターによる受託製造事業に本格参入した。導入設備は、サポートレスや高アスペクト比造形に強みを持つ米 Velo3D 社製金属 3D プリンター「 Sapphire 」。材料切断から鍛造、熱処理、機械加工、検査まで自社で完結する一貫製造体制と、原子力発電向け部品などで培った厳格な品質保証体制を組み合わせ、航空宇宙産業をはじめとする高付加価値分野の需要開拓を狙う。",
    "img": "https://monoque.jp/assets/images/favicon.png",
@@ -527,6 +522,11 @@
   },
   "https://monoque.jp/news/6687292309907771f8b77121229265d1a2c3e16f/": {
    "desc": "作業着やユニフォームの開発・販売を手掛ける TAMAYURA （本社 : 大阪府枚方市、岡本哲社長）は、 11 月 16 日に大阪府枚方市新町の「 HirakataWoven 」 5 階へ本社機能を一部移転した。旧本社を営業・物流拠点としつつ、新本社の「 TAMAYURA HeadOffice 」は管理や商品部、 EC などの部門を集約した。",
+   "img": "https://monoque.jp/assets/images/favicon.png",
+   "tries": 0
+  },
+  "https://monoque.jp/news/72d71b9de053fa7cc73ac627a2bd7bb7403a4fb1/": {
+   "desc": "富士ソフト、アドバンテック、オリエンタルモーターの 3 社は、モバイルマニピュレータ（自律移動型作業ロボット）を用いたロボットシステムの構築・検証で協業を始めた。富士ソフトが参画する NEDO の研究開発プロジェクトを起点に、製造・物流現場でのフィジカル AI の社会実装を目指す。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },

@@ -195,11 +195,6 @@
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/17184718/main-1.jpg",
    "tries": 0
   },
-  "https://fashionpost.jp/news/408205": {
-   "desc": "DIOR (ディオール) から、メゾンの創設者 Christian Dior (クリスチャン・ディオール) と過ごした日々を振り返る書籍『A Season at Dior』が登場。フランスの出版社 Flammarion (フラマリオン) より刊行され、全国の対象ブティックおよび公式オンラインブティックにて取り扱われている。",
-   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/17190430/main-2.jpg",
-   "tries": 0
-  },
   "https://fashionpost.jp/news/408489": {
    "desc": "鯖江発のアイウェアブランド LineArt CHARMANT (ラインアート シャルマン) が、「Core (コア)」シリーズの新しいビジュアルとムービーを公開。俳優の井浦新、女優の中条あやみがモデルを務め、新型となるフレームを華やかにまとう。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/24141338/CL_mix_A_yoko_jp_0911.png",
@@ -490,6 +485,11 @@
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/21212035/AS_FW26_HOLIDAY_CAMPAIGN_PAINTINGS_2880x4320_1_Frame.jpg",
    "tries": 0
   },
+  "https://fashionpost.jp/news/410978": {
+   "desc": "Hender Scheme (エンダースキーマ) が、アメリカ発のアウトドアブランド MERRELL (メレル) とのコラボレーションシューズ「JUNGLE MOC SE X HENDER SCHEME」を発表。2027年1月2日 (土) より、Hender Scheme の直営店「スキマ」各店および公式オンラインショップ、韓国・ソウルのセレクトショップ Khakis にて発売する。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/22160448/merrell_HS_01.jpg",
+   "tries": 0
+  },
   "https://monoque.jp/news/065ae5c3845119a038a8572a328af56ad0fed0b3/": {
    "desc": "日東工器（東京都大田区仲池上 2-9-4 、 TEL.03-3755-1111 ）は空気式グラインダー「マイトンシリーズ」に小型・軽量の「 MYG-25R 」（砥石外径 58mm 、本体質量 0.7kg ）と中研削用の「 MYG-50R 」（ 125mm 、 2.2kg ）を追加し、 11 月 2 日に発売した。",
    "img": "https://monoque.jp/assets/images/favicon.png",
@@ -502,6 +502,11 @@
   },
   "https://monoque.jp/news/27e321ca359aadb6a5da9b632796962ea5ea04d0/": {
    "desc": "11 月 21 日に奈良県生駒市の製造業各社が一斉に現場を公開する「生駒オープンファクトリー 2026 」が開催された。 2 回目となる今回は参加企業が 9 社に拡大、用意していた受け入れ数 506 枠がほぼすべて埋まり、体験型イベントを通して地域のものづくりの魅力に触れた。",
+   "img": "https://monoque.jp/assets/images/favicon.png",
+   "tries": 0
+  },
+  "https://monoque.jp/news/49f49c575393b601cf53e1ab79902689d9af994e/": {
+   "desc": "旺盛な AI 需要を背景とする半導体、地政学リスクの高まりにより存在感と投資が拡大している航空・防衛産業。成長産業の最前線で需要が大きく増加している安田工業は、作り込まれた高剛性・高精度な機械を提供するだけでなく、独自ノウハウを注ぎ、チューニングが必要な加工領域まで伴走する姿勢にも力を注ぐ。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
@@ -572,11 +577,6 @@
   },
   "https://monoque.jp/news/b11b0cd43ffb72c785e0db62375a1db1bc99a142/": {
    "desc": "リンナイは 11 月 27 日、室蘭市が代表事業者を務める「室蘭市を供給ハブとした地域間連携による再エネ由来水素サプライチェーンモデル構築・実証事業」に協力事業者として参画すると発表した。自社開発の水素給湯器を提供し、再エネ由来水素の給湯用途での利活用を実証する。",
-   "img": "https://monoque.jp/assets/images/favicon.png",
-   "tries": 0
-  },
-  "https://monoque.jp/news/b38ea690b56b170f5db1d8f71eeecf77d55c5f8a/": {
-   "desc": "ソディックは 11 月 24 日、ミツトヨと協業して MT フェルール専用の画像測定・クラス判定システム「 FPM-300 」（ = 写真）を開発したと発表した。 2027 年 1 月に販売を始める。価格はオープンで、生産目標は年 20 台。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },

@@ -510,11 +510,6 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://monoque.jp/news/58e587814593c913a6a442357e591b86898840e5/": {
-   "desc": "中村留精密工業は 2 タレット複合精密 CNC 旋盤「 WT-100V 」を 11 月 24 日に発売した。高速加工を重視した「 V シリーズ」の最新機。ミーリング性能の強化とアイドルタイム短縮機能の搭載により、従来機で 180 秒かかる部品（バルブスプール）の加工を 161 秒に短縮、約 10.5% サイクルタイムを縮める。月 20 台の販売を目指す。",
-   "img": "https://monoque.jp/assets/images/favicon.png",
-   "tries": 0
-  },
   "https://monoque.jp/news/5a6ace8ef4ae00cfa90f4937bfc387e4577438ad/": {
    "desc": "サンドビック・コロマントは 11 月 10 日から 2 日間、名古屋市内で「 TechDays 2026 」を開催した。同展は世界各地の主要拠点で開催され日本では初。工具に加えてプログラム作成やシミュレーション、測定など加工の前後工程を様々な製品やソフトで支援し、サイクルタイムを短縮する提案が行われた。",
    "img": "https://monoque.jp/assets/images/favicon.png",
@@ -550,8 +545,18 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
+  "https://monoque.jp/news/8312b8b72dfd5158abb7cc9fe997c3dc91b202ac/": {
+   "desc": "髙丸工業は 10 月 30 日、独自開発した遠隔溶接ロボットシステム「 WELDEMOTO （ウェルデモート）」を使い、横浜市の就労継続支援 B 型事業所「テクノベース」の利用者が約 400 ㌔離れた同社西宮工場のロボットを遠隔操作して大型部品を溶接する様子を公開した。髙丸泰幸専務は「当社のツールを使うことで、就労機会に恵まれなかった人が自由に働ける環境になれば」と力を込める。",
+   "img": "https://monoque.jp/assets/images/favicon.png",
+   "tries": 0
+  },
   "https://monoque.jp/news/88f5d465307090073b7cbc9fa42df921690e8bac/": {
    "desc": "大同生命保険は 11 月 29 日、職業体験イベント「おしごと体験はどうだい？ｉｎ岡山」をコンベックス岡山（岡山市北区）で開いた。地元の中小企業 18 社が出展し、小学生と家族ら 1600 人以上が参加した。東京、仙台に続く３回目で、岡山市では初開催。",
+   "img": "https://monoque.jp/assets/images/favicon.png",
+   "tries": 0
+  },
+  "https://monoque.jp/news/927a4897a607a486e7fa29443ca11c35ccc018c9/": {
+   "desc": "三菱電機は 11 月 18 日、新たなソリューションブランド「 Serendie Automation 」を発表し、メディア向けにプライベートイベントを都内で開いた。 Serendie は同社が 2024 年に打ち出した、グループ横断でデータや技術を活用し新たな価値を創出するデジタル基盤。 03 年に打ち出した e-F@ctory （ FA 技術と IT 技術を融合した統合ソリューション）を発展させたかたちだ。同社 FA システム事業本部の川副真生 FA Serendie 事業開発センター長は Serendie の特長を「整理したデータ 1 つひとつを意味づけし、より突っ込んで自律化ができる」…",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
@@ -567,11 +572,6 @@
   },
   "https://monoque.jp/news/aafc4b1efa28b97746d5a392411ffa5f186b38cc/": {
    "desc": "エンドエフェクターなどの搬送ソリューションを提供するシュマルツグループの「電動バランサー NEO30 」が（公財）日本デザイン振興会主催の 2026 年度グッドデザイン賞を受賞した。シュマルツ（神奈川県横浜市）と Binar Handling AB 社（スウェーデンに本社を置くグループの中核企業）による共同受賞。",
-   "img": "https://monoque.jp/assets/images/favicon.png",
-   "tries": 0
-  },
-  "https://monoque.jp/news/b11b0cd43ffb72c785e0db62375a1db1bc99a142/": {
-   "desc": "リンナイは 11 月 27 日、室蘭市が代表事業者を務める「室蘭市を供給ハブとした地域間連携による再エネ由来水素サプライチェーンモデル構築・実証事業」に協力事業者として参画すると発表した。自社開発の水素給湯器を提供し、再エネ由来水素の給湯用途での利活用を実証する。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },

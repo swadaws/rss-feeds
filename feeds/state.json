@@ -190,16 +190,6 @@
    "img": "https://bt.imgix.net/magazine/33497/main/1797686267799_c7f3fe2b3ec13afb4a58711e0b5a9599.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://fashionpost.jp/news/408551": {
-   "desc": "スペインの名門クラブ レアル･マドリードのオフィシャル･パートナーである Louis Vuitton (ルイ ･ヴィトン) が、男女サッカーチームおよび男子バスケットボールチーム向けの新たなフォーマルウェア・遠征用の公式ウェアを発表。世界中に影響を与えるアスリートたちを、メゾンの伝統と技術で支えていく。",
-   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/24160744/Key-visual-Carlos-Espi-Aurelien-Tchouameni-Jude-Bellingham-Yan-Diomande-Arda-Guler-Eduardo-Camavingha-Louis-Vuitton.jpg",
-   "tries": 0
-  },
-  "https://fashionpost.jp/news/408680": {
-   "desc": "写真家、小見山峻による一晩限りのオールナイト写真展「冴えない夜の処方箋 第三夜」が、11月28日(土) の日没から翌29日(日) の夜明けにかけて、MIDORI.so Nakameguro Gallery (ミドリソウ ナカメグロ ギャラリー) にて開催される。2018年に第一夜、2019年に第二夜が開催された本展は、コロナ禍での開催中止を経て、今回7年ぶり、3度目の開催を迎える。",
-   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/25193123/main-visual-2-e1795603002996.jpg",
-   "tries": 0
-  },
   "https://fashionpost.jp/news/408692": {
    "desc": "デンマークのオーディオ・ビジュアルブランド Bang & Olufsen (バング ＆ オルフセン) が、韓国現代アートを代表する Woo Kukwon (ウ・グクウォン) とのコラボレーションを発表。韓国と日本のみの99台限定となる「Beosound A9 Wookukwon Edition (ベオサウンド A9 ウ・グクウォン エディション)」が発売された。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/26121451/Woo-Kukwon15.jpg",
@@ -488,6 +478,16 @@
   "https://fashionpost.jp/news/410978": {
    "desc": "Hender Scheme (エンダースキーマ) が、アメリカ発のアウトドアブランド MERRELL (メレル) とのコラボレーションシューズ「JUNGLE MOC SE X HENDER SCHEME」を発表。2027年1月2日 (土) より、Hender Scheme の直営店「スキマ」各店および公式オンラインショップ、韓国・ソウルのセレクトショップ Khakis にて発売する。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/22160448/merrell_HS_01.jpg",
+   "tries": 0
+  },
+  "https://fashionpost.jp/news/411017": {
+   "desc": "JIMMY CHOO (ジミー チュウ) が、2026 年ウィンターキャンペーン「PLEASURE & JOY」を公開。ホリデーシーズンの喜びをテーマに、人と人とが惹かれ合い、心踊るときめく瞬間たちが映し出される。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/23124018/HOLIDAY-26_HERO-IMAGES_FOOTSIE_A_4x5_BRANDED-1-e1797997241637.jpg",
+   "tries": 0
+  },
+  "https://fashionpost.jp/news/411084": {
+   "desc": "ARC'TERYX (アークテリクス) が、19年の歴史を持つ山岳体験プログラム「ARC'TERYX ACADEMY (アークテリクス アカデミー) 」を長野県・白馬エリアにて日本初開催。2027年1月29日 (金) から31日 (日) までの3日間、ウィンターアクティビティのクリニックやセミナーが開催される。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/23183435/main-3.jpg",
    "tries": 0
   },
   "https://monoque.jp/news/065ae5c3845119a038a8572a328af56ad0fed0b3/": {

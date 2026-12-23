@@ -5,7 +5,17 @@
 <link>https://newswitch.jp/articles/latest</link>
 <description>ニュースイッチの新着記事一覧（非公式RSS、日付は初回検出時刻で代用）</description>
 <language>ja</language>
-<lastBuildDate>Wed, 23 Dec 2026 15:17:08 +0900</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 16:17:08 +0900</lastBuildDate>
+<item>
+<title>燃料電池大型トラック量産型…日通、国内第1号車導入</title>
+<link>https://newswitch.jp/p/51182</link>
+<guid isPermaLink="true">https://newswitch.jp/p/51182</guid>
+<pubDate>Wed, 23 Dec 2026 16:17:08 +0900</pubDate>
+<category>日本通運</category>
+<description>&lt;img src="https://images.newswitch.jp/images/17b2ca72-e9f5-43fd-bd72-45d3bf9bb256.jpg" alt=""&gt;&lt;p&gt;日本通運は物流事業の脱炭素化に向けた取り組みの一環として、日野自動車が開発した国内初の燃料電池大型トラック量産モデル「日野プロフィア Ｚ ＦＣＶ」の第１号車（写真）を導入した。実際の物流業務で活用し、...&lt;/p&gt;&lt;p&gt;日本通運&lt;/p&gt;</description>
+<media:content url="https://images.newswitch.jp/images/17b2ca72-e9f5-43fd-bd72-45d3bf9bb256.jpg" medium="image"/>
+<media:thumbnail url="https://images.newswitch.jp/images/17b2ca72-e9f5-43fd-bd72-45d3bf9bb256.jpg"/>
+</item>
 <item>
 <title>ペロブスカイト太陽電池導入1000店…イオン、商業施設・コンビニなど</title>
 <link>https://newswitch.jp/p/51181</link>
@@ -295,16 +305,6 @@
 <description>&lt;img src="https://images.newswitch.jp/images/342bdc7a-b99a-4f08-b7b1-f7e4fed02d3c.jpg" alt=""&gt;&lt;p&gt;ａｉＥＳＧ（福岡市博多区、馬奈木俊介社長）は、世界のメディアがウェブサイトで発信した報道内容からＥＳＧ（環境・社会・企業統治）領域での好感度やリスクを分析するＡＩ（人工知能）システムを開発した。企業は...&lt;/p&gt;&lt;p&gt;ａｉＥＳＧ&lt;/p&gt;</description>
 <media:content url="https://images.newswitch.jp/images/342bdc7a-b99a-4f08-b7b1-f7e4fed02d3c.jpg" medium="image"/>
 <media:thumbnail url="https://images.newswitch.jp/images/342bdc7a-b99a-4f08-b7b1-f7e4fed02d3c.jpg"/>
-</item>
-<item>
-<title>三菱自動車、「パジェロ」国内販売開始…事前受注7000台超</title>
-<link>https://newswitch.jp/p/51140</link>
-<guid isPermaLink="true">https://newswitch.jp/p/51140</guid>
-<pubDate>Mon, 21 Dec 2026 06:17:08 +0900</pubDate>
-<category>パジェロ</category>
-<description>&lt;img src="https://images.newswitch.jp/images/0239e122-e059-43af-b13b-1ae41855800e.jpg" alt=""&gt;&lt;p&gt;三菱自動車は１７日、新型クロスカントリースポーツ多目的車（ＳＵＶ）「パジェロ＝写真」の国内販売を開始した。日本市場では７年ぶりの復活となる。三菱自のフラッグシップ（旗艦）車としての上級仕様２モデルと、...&lt;/p&gt;&lt;p&gt;パジェロ&lt;/p&gt;</description>
-<media:content url="https://images.newswitch.jp/images/0239e122-e059-43af-b13b-1ae41855800e.jpg" medium="image"/>
-<media:thumbnail url="https://images.newswitch.jp/images/0239e122-e059-43af-b13b-1ae41855800e.jpg"/>
 </item>
 </channel>
 </rss>

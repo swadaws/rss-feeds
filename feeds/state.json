@@ -510,11 +510,6 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://monoque.jp/news/5a6ace8ef4ae00cfa90f4937bfc387e4577438ad/": {
-   "desc": "サンドビック・コロマントは 11 月 10 日から 2 日間、名古屋市内で「 TechDays 2026 」を開催した。同展は世界各地の主要拠点で開催され日本では初。工具に加えてプログラム作成やシミュレーション、測定など加工の前後工程を様々な製品やソフトで支援し、サイクルタイムを短縮する提案が行われた。",
-   "img": "https://monoque.jp/assets/images/favicon.png",
-   "tries": 0
-  },
   "https://monoque.jp/news/6687292309907771f8b77121229265d1a2c3e16f/": {
    "desc": "作業着やユニフォームの開発・販売を手掛ける TAMAYURA （本社 : 大阪府枚方市、岡本哲社長）は、 11 月 16 日に大阪府枚方市新町の「 HirakataWoven 」 5 階へ本社機能を一部移転した。旧本社を営業・物流拠点としつつ、新本社の「 TAMAYURA HeadOffice 」は管理や商品部、 EC などの部門を集約した。",
    "img": "https://monoque.jp/assets/images/favicon.png",
@@ -522,6 +517,11 @@
   },
   "https://monoque.jp/news/72d71b9de053fa7cc73ac627a2bd7bb7403a4fb1/": {
    "desc": "富士ソフト、アドバンテック、オリエンタルモーターの 3 社は、モバイルマニピュレータ（自律移動型作業ロボット）を用いたロボットシステムの構築・検証で協業を始めた。富士ソフトが参画する NEDO の研究開発プロジェクトを起点に、製造・物流現場でのフィジカル AI の社会実装を目指す。",
+   "img": "https://monoque.jp/assets/images/favicon.png",
+   "tries": 0
+  },
+  "https://monoque.jp/news/753ca3e3ce4ae93a3afb313255bf386273231b64/": {
+   "desc": "主要な半導体メーカーで構成する世界半導体市場統計（WSTS）12月1日、今年の世界半導体市場が前年比126.6%増の1兆8032億㌦（158円換算で約286兆円）と、前年の2倍超に拡大するとの予測を発表した。AIデータセンター向け投資の活発化が背景で、6月の前回予測から3000億㌦近く上方修正した。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },

@@ -10,11 +10,6 @@
    "img": "https://bt.imgix.net/magazine/33418/main/1796358958053_b4a4e18b5842d4f2f7a79f6faf3b7783.jpg?v=17&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/exhibition/33424": {
-   "desc": "東京・六本木の森美術館で、展覧会「世界はあそびでできている：アート・子ども・社会」が開催される。会期は2027年4月29日〜9月23日。マーティン・クリードやソ・ドホ、具体美術協会…",
-   "img": "https://bt.imgix.net/magazine/33424/main/1796308373176_e2d60d8c626fc0a01a6631c70952b547.jpg?v=8&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/exhibition/33433": {
    "desc": "長野・軽井沢の軽井沢安東美術館で、秋田県立美術館との交流展「藤田嗣治が愛したマドレーヌ・ルクー」が2027年2月13日より開催される。藤田の代表作《秋田の行事》誕生から90周年の節…",
    "img": "https://bt.imgix.net/magazine/33433/main/1796625558967_edc1bc393e4a47f6b628d1792de3b1df.png?v=5&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -120,9 +115,19 @@
    "img": "https://bt.imgix.net/magazine/33504/main/1797838995950_fda1d321030862892e203053afcce280.jpg?v=4&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
+  "https://bijutsutecho.com/magazine/news/headline/33510": {
+   "desc": "『楽園のカンヴァス』や『暗幕のゲルニカ』など、数々の美術を題材とした小説を手がけてきた作家・原田マハの初監督作品となる映画『無用の人』が、2027年1月29日より全国公開される。主…",
+   "img": "https://bt.imgix.net/magazine/33510/main/1797913582525_e8b07b6952049b488df3409d787ed64d.jpg?v=4&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
   "https://bijutsutecho.com/magazine/news/market/33439": {
    "desc": "毎日オークションとSBIアートオークションが、2027年4月1日付でオークション事業を統合。新会社「SBI毎日オークション株式会社」（サービス名称：MSBIオークション）として事業…",
    "img": "https://bt.imgix.net/magazine/33439/main/1796788566815_73d97074daf3da5f6dac90c96342ee68.jpg?v=3&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/market/33458": {
+   "desc": "12月11日、フランス・パリで行われたオークションで、葛飾北斎の《冨嶽三十六景 神奈川沖浪裏》が274万3280ユーロ（約4億7700万円）で落札され、日本の版画作品として世界最高…",
+   "img": "https://bt.imgix.net/magazine/33458/main/1797223359608_8489cb7ac8049b5ac8fd230fea41d760.jpg?v=7&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/market/33460": {
@@ -143,11 +148,6 @@
   "https://bijutsutecho.com/magazine/news/report/33272": {
    "desc": "大阪・吹田の国立民族学博物館で、特別展・令和8年度アイヌ工芸品展「沙流川（さるがわ）に生きる ──サルンクㇽの近代 Nupursar kotan ta: sinrit orwano…",
    "img": "https://bt.imgix.net/magazine/33272/main/1793346187755_1a2d87dd284059a0260c4bbdcd2f2a39.jpg?v=50&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/report/33423": {
-   "desc": "青森県弘前市の弘前れんが倉庫美術館で、「⼤正⇄令和アヴァンギャルド展」が開幕した。会期は2027年5月16日まで。会場の様子をレポートする。",
-   "img": "https://bt.imgix.net/magazine/33423/main/1797043760479_9f354c68cc5e3865b11a06eb75690350.jpg?v=48&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/report/33430": {
@@ -615,11 +615,6 @@
    "img": "https://images.newswitch.jp/images/eab255cb-b22b-461f-b3d0-9a445a95d4fb.jpg",
    "tries": 0
   },
-  "https://newswitch.jp/p/51110": {
-   "desc": "研究スタイル・インフラ構築 日本のＡＩ駆動科学（ＡＩ４Ｓ）の旗艦プロジェクトが動き出す。文部科学省と科学技術振興機構（ＪＳＴ）の「ＡＩ ｆｏｒ Ｓｃｉｅｎｃｅ革新的研究推進事業（...",
-   "img": "https://images.newswitch.jp/images/15b264b5-a4b4-4c19-8c2a-0b2e0d163b1f.jpg",
-   "tries": 0
-  },
   "https://newswitch.jp/p/51111": {
    "desc": "井関農機はアジア市場向け農業機械の売上高を２０３０年度に２６年度見込み比５割強増の１００億円以上に引き上げる。東南アジアでは価格競争力を高めたコンバインやトラクターを投入する一方、韓国と台湾では高能率...",
    "img": "https://images.newswitch.jp/images/7c265ca8-5a8d-413a-89e5-226c2e494b8d.jpg",
@@ -660,31 +655,6 @@
    "img": "https://images.newswitch.jp/images/4e33585f-976f-456e-9a07-4ddc0d977ebd.jpg",
    "tries": 0
   },
-  "https://newswitch.jp/p/51124": {
-   "desc": "曙ブレーキ工業は１６日、インドの自動車部品大手マザーサン傘下に入ると発表した。競争法当局の承認を前提に、マザーサンは２０２７年６月上旬にも子会社を通じてＴＯＢ（株式公開買い付け）を実施。優先株を普通株...",
-   "img": "https://images.newswitch.jp/images/682a35d2-6546-4f65-ab98-1d8af7d24c1f.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51125": {
-   "desc": "「リサイクル」構築に時間 切削工具業界は、超硬主原料であるタングステンの調達難を極めた。中国の輸出規制強化で需給がタイトになり、中間原料のＡＰＴ（パラタングステン酸アンモニウム）の相場価格は２０２５年...",
-   "img": "https://images.newswitch.jp/images/b550f962-d36d-44fa-8251-c21b9e0d1b95.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51126": {
-   "desc": "三井化学は１６日、自動車関連を主とする「モビリティソリューション事業」について、非経常的な損益を除くコア営業利益の２０２９年３月期の目標を２５年１１月公表値から７０億円引き下げると発表した。２６年３月...",
-   "img": "https://images.newswitch.jp/images/896aacc9-4f67-4620-ac34-ecf4a2f89c56.png",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51128": {
-   "desc": "日立建機は大規模鉱山向けのリジッドダンプトラック「ＥＨ３５００ＡＣ―５」の受注を始めた。従来機を全面刷新し、油圧ショベルの製造で培った製缶技術を活用してフレームの溶接構造といった車体構造を最適化。車体...",
-   "img": "https://images.newswitch.jp/images/7931aa01-247c-46ab-8f3f-64b479f7d680.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51129": {
-   "desc": "世界最高の研究水準を目指す「国際卓越研究大学」制度の第２期公募は、東京科学大学と京都大学を採択し、国内最高峰の東京大学は落選に終わった。制度の旗振り役であり、審査を担う有識者会議座長の上山隆大内閣府本...",
-   "img": "https://images.newswitch.jp/images/99b23e57-43d1-4547-be7f-6dd34950d697.jpg",
-   "tries": 0
-  },
   "https://newswitch.jp/p/51130": {
    "desc": "光発電素子関連製品の開発を手がけていたｉｎＱｓは、１０月２８日に東京地裁から破産手続き開始決定を受けた。 同社は関係会社が保有する技術を用いた製品を開発・製造する目的で２０１１年６月に設立された。取り...",
    "img": "https://images.newswitch.jp/images/e300d41e-5c3e-4ef3-9384-1a844e5ea442.jpg",
@@ -703,11 +673,6 @@
   "https://newswitch.jp/p/51133": {
    "desc": "カナデビアは橋梁事業を手がける向島工場（広島県尾道市）の土地、建物、設備などを常石グループの常石鉄工（同福山市）に売却する。２０２７年３月末に引き渡す。売却額は非公表。既存受注案件の工場製作が２７年３...",
    "img": "https://images.newswitch.jp/images/fd4aca8e-4ad4-457e-aa3e-4669b0d11950.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51135": {
-   "desc": "三菱グループが共有する理念や歴史を次世代へいかに伝え、各社の事業や社員の行動に根付かせるか。三菱広報委員会の常任幹事を務める８社の広報担当部長らに、継承の意義と発信・浸透のあり方を聞く。 三菱商事広...",
-   "img": "https://images.newswitch.jp/images/bfa7831c-8c3b-405d-97ca-ce3fd6c6c84d.jpg",
    "tries": 0
   },
   "https://newswitch.jp/p/51136": {
@@ -864,6 +829,41 @@
    "desc": "ＤＭＡ（檞将彦代表取締役、名古屋市南区）は、男性向けＵＶ化粧品のＯＥＭ（相手先ブランド）生産・ＯＤＭ（相手先ブランドによる設計・生産）に関する２０２６年２―５月の問い合わせ件数が前年同期間比で２倍にな...",
    "img": "https://images.newswitch.jp/images/51e183aa-29be-4c03-813c-14d69ead0258.jpg",
    "tries": 0
+  },
+  "https://newswitch.jp/p/51184": {
+   "desc": "ダイハツ工業は２２日、軽自動車用ストロングハイブリッドシステムを搭載した新モデルを２０２７年春ごろに発売すると発表した。ストロングハイブリッドはモーター単独で走行可能だが、大型化・複雑化しやすく軽自動...",
+   "img": "https://images.newswitch.jp/images/1be4cd6d-e873-4bd9-a7e7-a04f9441b16a.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51185": {
+   "desc": "ソニーはタムロンに対する買収提案を撤回した。２１日付でタムロンに通知した。ソニーは買収を通じ、カメラ関連事業の強化とタムロンの企業価値向上を狙っていた。ソニーはタムロンとの協議について、企業価値向上に...",
+   "img": "https://images.newswitch.jp/images/1c2869ec-5d18-41be-908a-43b7e0d98360.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51187": {
+   "desc": "明光電子（横浜市港北区、野毛田晃二社長）は、太陽光発電と全固体電池、障害物があっても安定通信が期待できる無線モジュールを組み合わせた「インフラ・防災監視向け通信システム＝写真」を開発した。発電した電気...",
+   "img": "https://images.newswitch.jp/images/39240e9a-8b5f-4bdc-b0e1-db9086ef31a3.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51189": {
+   "desc": "ＡＩサーバー向け需要好調 半導体市場における需要拡大を背景に、関連材料を手がける機能化学各社は供給体制の強化を急ぐ。住友ベークライトや日産化学など、中国で供給網を強化する動きも活発...",
+   "img": "https://images.newswitch.jp/images/13188e0e-a343-4945-9186-eff9dafe49e2.png",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51190": {
+   "desc": "海外産供給制限に備え 木造賃貸住宅 拡販弾み 大東建託が国産木材の調達網の拡充を推し進めている。住友林業グループで製材を手がける木環の杜（こわのもり、福島県いわき市）を新たな調達...",
+   "img": "https://images.newswitch.jp/images/51084a91-0b92-47e7-b7c4-a74d54d06d05.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51193": {
+   "desc": "愛知県蒲郡市を拠点に遺品整理・生前整理・空き家整理業務を手がけるピアルカ（愛知県蒲郡市、広浜直樹代表取締役）。本部・直営における遺品整理や解体、買い取りなどの２０２６年の年間受注件数は、前年比約１・５...",
+   "img": "https://images.newswitch.jp/images/4e33585f-976f-456e-9a07-4ddc0d977ebd.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51194": {
+   "desc": "日本風力発電協会や太陽光発電協会、日本気候リーダーズ・パートナーシップ（ＪＣＬＰ）、ＳＥＭＩなど企業グループ８団体は１７日、再生可能エネルギーの導入拡大を求める共同声明を発表した。風力発電や太陽光発電...",
+   "img": "https://images.newswitch.jp/images/daf901f5-cfa5-4a32-9fe5-45a45dea084d.jpg",
+   "tries": 0
   }
  },
  "bijutsutecho": {},
@@ -871,7 +871,6 @@
  "monoque": {},
  "newswitch": {
   "https://newswitch.jp/p/50868": "2026-12-11T00:58:06.902270+09:00",
-  "https://newswitch.jp/p/51110": "2026-12-18T06:17:10.444898+09:00",
   "https://newswitch.jp/p/51111": "2026-12-19T09:17:08.511347+09:00",
   "https://newswitch.jp/p/51112": "2026-12-19T09:17:08.511347+09:00",
   "https://newswitch.jp/p/51113": "2026-12-19T09:17:08.511347+09:00",
@@ -880,16 +879,10 @@
   "https://newswitch.jp/p/51117": "2026-12-20T11:17:10.743145+09:00",
   "https://newswitch.jp/p/51118": "2026-12-20T11:17:10.743145+09:00",
   "https://newswitch.jp/p/51119": "2026-12-21T12:17:10.646656+09:00",
-  "https://newswitch.jp/p/51124": "2026-12-18T06:17:10.444898+09:00",
-  "https://newswitch.jp/p/51125": "2026-12-18T06:17:10.444898+09:00",
-  "https://newswitch.jp/p/51126": "2026-12-18T12:17:20.308133+09:00",
-  "https://newswitch.jp/p/51128": "2026-12-18T12:17:20.308133+09:00",
-  "https://newswitch.jp/p/51129": "2026-12-18T16:17:09.679873+09:00",
   "https://newswitch.jp/p/51130": "2026-12-19T09:17:08.511347+09:00",
   "https://newswitch.jp/p/51131": "2026-12-20T06:17:10.123531+09:00",
   "https://newswitch.jp/p/51132": "2026-12-20T14:04:52.864792+09:00",
   "https://newswitch.jp/p/51133": "2026-12-20T06:17:10.123531+09:00",
-  "https://newswitch.jp/p/51135": "2026-12-18T06:17:10.444898+09:00",
   "https://newswitch.jp/p/51136": "2026-12-20T06:17:10.123531+09:00",
   "https://newswitch.jp/p/51138": "2026-12-21T06:17:08.061311+09:00",
   "https://newswitch.jp/p/51139": "2026-12-21T06:17:08.061311+09:00",
@@ -920,7 +913,14 @@
   "https://newswitch.jp/p/51180": "2026-12-23T10:17:11.378866+09:00",
   "https://newswitch.jp/p/51181": "2026-12-23T12:17:08.798700+09:00",
   "https://newswitch.jp/p/51182": "2026-12-23T16:17:08.445352+09:00",
-  "https://newswitch.jp/p/51183": "2026-12-23T10:17:11.378866+09:00"
+  "https://newswitch.jp/p/51183": "2026-12-23T10:17:11.378866+09:00",
+  "https://newswitch.jp/p/51184": "2026-12-24T06:17:09.571079+09:00",
+  "https://newswitch.jp/p/51185": "2026-12-24T06:17:09.571079+09:00",
+  "https://newswitch.jp/p/51187": "2026-12-24T06:17:09.571079+09:00",
+  "https://newswitch.jp/p/51189": "2026-12-24T06:17:09.571079+09:00",
+  "https://newswitch.jp/p/51190": "2026-12-24T06:17:09.571079+09:00",
+  "https://newswitch.jp/p/51193": "2026-12-24T06:17:09.571079+09:00",
+  "https://newswitch.jp/p/51194": "2026-12-24T06:17:09.571079+09:00"
  },
  "uomo": {}
 }

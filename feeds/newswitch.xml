@@ -5,7 +5,17 @@
 <link>https://newswitch.jp/articles/latest</link>
 <description>ニュースイッチの新着記事一覧（非公式RSS、日付は初回検出時刻で代用）</description>
 <language>ja</language>
-<lastBuildDate>Thu, 24 Dec 2026 15:17:08 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 16:17:08 +0900</lastBuildDate>
+<item>
+<title>東大、熱間プレスでニッケル・リンメッキシート球面成形</title>
+<link>https://newswitch.jp/p/51191</link>
+<guid isPermaLink="true">https://newswitch.jp/p/51191</guid>
+<pubDate>Thu, 24 Dec 2026 16:17:07 +0900</pubDate>
+<category>東京大学</category>
+<description>&lt;img src="https://images.newswitch.jp/images/3fc317f4-62de-45ac-b6b2-0874be61d365.jpg" alt=""&gt;&lt;p&gt;東京大学の広川敦也大学院生と細畠拓也准教授、理化学研究所の山形豊チームディレクターらは、ニッケル・リンメッキシートを塑性加工することに成功した。厚さ３００マイクロメートル（マイクロは１００万分の１）の...&lt;/p&gt;&lt;p&gt;東京大学&lt;/p&gt;</description>
+<media:content url="https://images.newswitch.jp/images/3fc317f4-62de-45ac-b6b2-0874be61d365.jpg" medium="image"/>
+<media:thumbnail url="https://images.newswitch.jp/images/3fc317f4-62de-45ac-b6b2-0874be61d365.jpg"/>
+</item>
 <item>
 <title>中国で生産、ガソリン車並み価格に…EMTが来春軽EV投入</title>
 <link>https://newswitch.jp/p/51186</link>
@@ -294,16 +304,6 @@
 <description>&lt;img src="https://images.newswitch.jp/images/8c669680-136b-45d9-a6b2-eac0ae76847d.jpg" alt=""&gt;&lt;p&gt;街乗りや旅にいいサイズ感 トイファクトリー（岐阜県可児市、藤井昭文社長）の新型キャンピングカー「ポルタ・ジェノヴァ」の販売が好調だ。７月に発売した後の初月の受注台数は同社で過去最...&lt;/p&gt;&lt;p&gt;キャンピングカー&lt;/p&gt;</description>
 <media:content url="https://images.newswitch.jp/images/8c669680-136b-45d9-a6b2-eac0ae76847d.jpg" medium="image"/>
 <media:thumbnail url="https://images.newswitch.jp/images/8c669680-136b-45d9-a6b2-eac0ae76847d.jpg"/>
-</item>
-<item>
-<title>ニデック子会社、冷蔵庫部品で食品衛生法違反</title>
-<link>https://newswitch.jp/p/51154</link>
-<guid isPermaLink="true">https://newswitch.jp/p/51154</guid>
-<pubDate>Tue, 22 Dec 2026 06:17:10 +0900</pubDate>
-<category>ニデック</category>
-<description>&lt;img src="https://images.newswitch.jp/images/fd4aca8e-4ad4-457e-aa3e-4669b0d11950.jpg" alt=""&gt;&lt;p&gt;ニデックは子会社のニデックインスツルメンツ（長野県下諏訪町）が製造した冷蔵庫製氷機用給水ポンプの一部部品が、食品衛生法の材質規格に適合していなかったと明らかにした。樹脂製ギアから基準値を超えるビスフェ...&lt;/p&gt;&lt;p&gt;ニデック&lt;/p&gt;</description>
-<media:content url="https://images.newswitch.jp/images/fd4aca8e-4ad4-457e-aa3e-4669b0d11950.jpg" medium="image"/>
-<media:thumbnail url="https://images.newswitch.jp/images/fd4aca8e-4ad4-457e-aa3e-4669b0d11950.jpg"/>
 </item>
 </channel>
 </rss>

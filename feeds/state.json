@@ -230,11 +230,6 @@
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/26185851/1920x1080_LOGO.jpg",
    "tries": 0
   },
-  "https://fashionpost.jp/news/408971": {
-   "desc": "THOM BROWNE (トム ブラウン) が、英国の老舗ラグジュアリーラゲージブランド Globe-Trotter (グローブ・トロッター) とのカプセルコレクションを発表。THOM BROWNE のアメリカンクラシックなスタイルと、Globe-Trotter が125年以上にわたり培ってきたクラフツマンシップを融合させた、全3型のラゲージが登場した。",
-   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/27171355/Y9A4005-e1795769367312.jpg",
-   "tries": 0
-  },
   "https://fashionpost.jp/news/408980": {
    "desc": "sacai (サカイ) が、「All I want for Christmas is sacai」をテーマにホリデーカプセルコレクションを発表。ブランドのシグネチャーであるナイロンツイルブルゾンをはじめ、アーカイブのファブリックを再利用した人気の「Zantan」シリーズなど、ホリデーシーズンのギフトにもぴったりなアイテムが揃う。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/27160213/261028_sacai1732-1-retouch-e1795773303963.jpg",
@@ -463,6 +458,11 @@
   "https://fashionpost.jp/news/411017": {
    "desc": "JIMMY CHOO (ジミー チュウ) が、2026 年ウィンターキャンペーン「PLEASURE & JOY」を公開。ホリデーシーズンの喜びをテーマに、人と人とが惹かれ合い、心踊るときめく瞬間たちが映し出される。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/23124018/HOLIDAY-26_HERO-IMAGES_FOOTSIE_A_4x5_BRANDED-1-e1797997241637.jpg",
+   "tries": 0
+  },
+  "https://fashionpost.jp/news/411050": {
+   "desc": "TATRAS (タトラス) が、2027年1月6日(水)まで台湾・台北の新光三越 信義新天地 A9にて期間限定ポップアップストアをオープン。グローバルアンバサダーを務める俳優・坂口健太郎や台湾の俳優 アリス・クー (柯佳嬿) が来場し、2026年秋冬キャンペーンをはじめ、京都・西陣織の老舗 HOSOO (細尾) によるオリジナルファブリックを使用した限定コレクションが初披露された。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/24181456/TATRAS-12.17137806_3x4-1-e1798103712588.jpg",
    "tries": 0
   },
   "https://fashionpost.jp/news/411064": {

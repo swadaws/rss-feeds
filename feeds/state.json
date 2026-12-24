@@ -10,11 +10,6 @@
    "img": "https://bt.imgix.net/magazine/33437/main/1797843061597_6037f345e43f35fec6dc37e651508593.jpg?v=15&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/exhibition/33438": {
-   "desc": "東京・原宿の太田記念美術館で、展覧会「遊廓の美術史」が開催される。江戸から明治までの約300年間にわたる浮世絵など215点を通じて、遊廓の表現の変遷をたどるとともに、その美と虚構を…",
-   "img": "https://bt.imgix.net/magazine/33438/main/1796720968211_78652cb2c6b060dfcdf8e2d45c91cb12.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/exhibition/33440": {
    "desc": "今週から来週にかけて閉幕／開幕する展覧会のなかから、とくに注目したいものをピックアップしてお届け。なお、最新情報は各館公式サイトを参照してほしい。",
    "img": "https://bt.imgix.net/magazine/33440/main/1796831163973_dc7612595616f88f733d4d8ae78d69d8.jpg?v=42&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -55,9 +50,9 @@
    "img": "https://bt.imgix.net/magazine/33475/main/1797494082752_fe7f805e82f0514bbcbb4d8554a48e23.jpg?v=29&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/exhibition/33478": {
-   "desc": "大阪中之島美術館が、2027年度より同館のコレクションを紹介する新展覧会シリーズ「NAKKAセレクト」をスタートする。年2回の開催を予定しており、2027年は夏と冬にそれぞれテーマ…",
-   "img": "https://bt.imgix.net/magazine/33478/main/1797484058154_8a132240bce481344445bfa4f33c4de3.png?v=5&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+  "https://bijutsutecho.com/magazine/news/exhibition/33477": {
+   "desc": "2027年2月、京都駅東南部エリアに開業する体験型アートセンター「スーパーブルー 京都」。そのオープニング展「ジェームズ・タレル：Blue Sea Sky」の詳細が発表された。初期…",
+   "img": "https://bt.imgix.net/magazine/33477/main/1797481121671_9b8a71e9f3f30b8f0d78f0ea2dd29314.jpg?v=5&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/exhibition/33487": {
@@ -88,6 +83,11 @@
   "https://bijutsutecho.com/magazine/news/exhibition/33512": {
    "desc": "皇居三の丸尚蔵館で、皇居三の丸尚蔵館グランドオープン記念・「書道」ユネスコ無形文化遺産登録記念特別展「日本の書の美1300年」が開催される。会期は2027年3月25日〜5月16日。",
    "img": "https://bt.imgix.net/magazine/33512/main/1797990773757_179df6493c4761b0eb882f8f42b47627.jpg?v=17&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/exhibition/33524": {
+   "desc": "東京・上野の東京国立博物館で特別展「横尾忠則 生老病死・異」が開催される。会期は2027年4月20日〜7月4日。",
+   "img": "https://bt.imgix.net/magazine/33524/main/1798101340557_a5f221902cea0357123e18bfc80124ed.jpg?v=7&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/headline/33454": {
@@ -610,26 +610,6 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://newswitch.jp/p/51111": {
-   "desc": "井関農機はアジア市場向け農業機械の売上高を２０３０年度に２６年度見込み比５割強増の１００億円以上に引き上げる。東南アジアでは価格競争力を高めたコンバインやトラクターを投入する一方、韓国と台湾では高能率...",
-   "img": "https://images.newswitch.jp/images/7c265ca8-5a8d-413a-89e5-226c2e494b8d.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51112": {
-   "desc": "物質・材料研究機構（ＮＩＭＳ）とＩＢＭが材料研究のＡＩ（人工知能）基盤構築を進めている。ＮＩＭＳの材料データ、ＩＢＭのＡＩ技術を持ち寄り、ＡＩエージェントと研究する環境を作る。日本の国研はそれぞれの分...",
-   "img": "https://images.newswitch.jp/images/8dd1e5f6-4cd3-4164-a6a7-a0fe415fbd65.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51114": {
-   "desc": "日本とイタリアが液化天然ガス（ＬＮＧ）分野での連携を強化する。エネルギー・金属鉱物資源機構（ＪＯＧＭＥＣ）はイタリアの石油ガス大手Ｅｎｉから、緊急時にＬＮＧの供給を受けることで同社と合意した。日本貿易...",
-   "img": "https://images.newswitch.jp/images/fd4aca8e-4ad4-457e-aa3e-4669b0d11950.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51117": {
-   "desc": "ホンダは１５日、新たなブランド発信拠点「ホンダウエルカムプラザ：ハブ」を、旧本社ビルに近い東京・南青山の商業施設内に開設すると発表した。２０２７年１月２３日のオープンを予定する。同拠点をハブとして、人...",
-   "img": "https://images.newswitch.jp/images/fd03ad7e-ecb5-4208-a8ec-cdf197201224.jpg",
-   "tries": 0
-  },
   "https://newswitch.jp/p/51118": {
    "desc": "ＵＢＥは米国で高機能ポリウレタンの原料として使用されるポリオールの一種であるポリカーボネートジオール（ＰＣＤ）の製造設備を新設する。新設備の生産能力は年４０００トンで、２０２８年度内の商業運転開始を予...",
    "img": "https://images.newswitch.jp/images/9fc71a46-670c-411d-aad2-b491ab1cb4e1.png",
@@ -640,24 +620,9 @@
    "img": "https://images.newswitch.jp/images/4e33585f-976f-456e-9a07-4ddc0d977ebd.jpg",
    "tries": 0
   },
-  "https://newswitch.jp/p/51131": {
-   "desc": "ナス・キュウリ向け 井関農機は野菜苗を畝に植え付ける歩行型野菜移植機「ナウエルナナ」で、９―１２センチメートルの大苗に対応できる新機種「ＰＶＨ１０３―１２０ＶＬＬＸ＝写真」を発売し...",
-   "img": "https://images.newswitch.jp/images/8020fce5-a6f9-4c1c-82ff-4e83c2786434.jpg",
-   "tries": 0
-  },
   "https://newswitch.jp/p/51132": {
    "desc": "扶桑薬品工業は岡山工場（岡山県里庄町）と茨城工場（茨城県北茨城市）の輸液・注射剤生産ラインの更新計画を再精査する。当初は約１２０億円を投じ、２０３０年までに更新を完了する計画だったが、資材価格の高騰や...",
    "img": "https://images.newswitch.jp/images/0076d8f3-913b-4d63-a090-d54fa4dca5f1.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51133": {
-   "desc": "カナデビアは橋梁事業を手がける向島工場（広島県尾道市）の土地、建物、設備などを常石グループの常石鉄工（同福山市）に売却する。２０２７年３月末に引き渡す。売却額は非公表。既存受注案件の工場製作が２７年３...",
-   "img": "https://images.newswitch.jp/images/fd4aca8e-4ad4-457e-aa3e-4669b0d11950.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51136": {
-   "desc": "幅広い視野の獲得に役立つ書籍をビジネスパーソン向けに厳選し、10分で読めるダイジェストにして配信する「SERENDIP（セレンディップ）」。この連載では、SERENDIP編集部が、とくにニュースイッチ読者にお勧めする書...",
-   "img": "https://images.newswitch.jp/images/783bf341-b96e-4967-806b-0f44ece47a39.jpg",
    "tries": 0
   },
   "https://newswitch.jp/p/51138": {
@@ -859,22 +824,50 @@
    "desc": "日本風力発電協会や太陽光発電協会、日本気候リーダーズ・パートナーシップ（ＪＣＬＰ）、ＳＥＭＩなど企業グループ８団体は１７日、再生可能エネルギーの導入拡大を求める共同声明を発表した。風力発電や太陽光発電...",
    "img": "https://images.newswitch.jp/images/daf901f5-cfa5-4a32-9fe5-45a45dea084d.jpg",
    "tries": 0
+  },
+  "https://newswitch.jp/p/51195": {
+   "desc": "東京都荒川区で葬儀・法要向け仕出し料理を手がけるシービーサービス（東京都荒川区、藤代忠和社長）によると、通夜を行わない１日葬向けの料理「寿司懐石」の注文数が伸びているという。すしを中心に煮物や天ぷらを...",
+   "img": "https://images.newswitch.jp/images/4eb285a0-4fbd-40bd-90bd-eebf1703a4e5.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51196": {
+   "desc": "栗田工業は雨水を原料に使ったクラフトビールを製作した。東京都昭島市の研究拠点「クリタ・イノベーション・ハブ（ＫＩＨ）」に降った雨を集めて浄化し、近くのイサナブルーイング（昭島市）で醸造した。敷地内に降...",
+   "img": "https://images.newswitch.jp/images/5308a341-9ef3-4995-88a6-221ad48e36fa.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51198": {
+   "desc": "魅力的な商品やサービスの名前を読者の投票で決める、日刊工業新聞社主催の「第３７回 読者が選ぶネーミング大賞」が投票を受け付けている。２０２５年秋―２６年秋に発売・提供された話題の商品・サービスの中から...",
+   "img": "https://images.newswitch.jp/images/6a954528-0ac4-4ffc-9e3c-fb50d2cf42a9.png",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51200": {
+   "desc": "溶けるスピードまで計算 阪急阪神ホテルズ（大阪市福島区、小泉秀俊社長）は透明度の高い純氷をノミやのこぎりなどで造形した氷彫刻を宴会やパーティーなどの演出として制作している。国内の規定では高さ１メート...",
+   "img": "https://images.newswitch.jp/images/89911c70-e775-42a4-b1b9-a572553db93a.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51201": {
+   "desc": "トヨタ自動車は高級車ブランド「レクサス」において、３列シートの新型スポーツ多目的車（ＳＵＶ）「ＴＺ」を発売した。パワートレーン（駆動装置）は電気自動車（ＥＶ）を採用。特有の静粛性と力強い走りに加え、す...",
+   "img": "https://images.newswitch.jp/images/c8c62ef6-5c0c-40a8-928e-1c26b2150705.png",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51202": {
+   "desc": "スズキは２３日、パキスタンで新型軽トラック「キャリイ＝写真」を、２０２７年１月上旬に発売すると発表した。日本の軽トラックと同じ排気量６６０ｃｃのエンジン、同じボディーサイズを採用しており、子会社パック...",
+   "img": "https://images.newswitch.jp/images/35b31a72-1cee-49c4-b6e1-f246aa14947b.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51204": {
+   "desc": "三井不動産と竹中工務店は２３日、東京・日本橋で開発を進める国内最大級・最高層の木造賃貸オフィスビル「日本橋本町三井ビルディング ＆ｆｏｒｅｓｔ」を報道陣に公開した。地上１８階、高さ約８４メートル、延べ...",
+   "img": "https://images.newswitch.jp/images/a340cc77-55d1-470c-aed9-3a166ba564d6.jpg",
+   "tries": 0
   }
  },
  "bijutsutecho": {},
  "fashionpost": {},
  "monoque": {},
  "newswitch": {
-  "https://newswitch.jp/p/51111": "2026-12-19T09:17:08.511347+09:00",
-  "https://newswitch.jp/p/51112": "2026-12-19T09:17:08.511347+09:00",
-  "https://newswitch.jp/p/51114": "2026-12-19T14:17:09.530465+09:00",
-  "https://newswitch.jp/p/51117": "2026-12-20T11:17:10.743145+09:00",
   "https://newswitch.jp/p/51118": "2026-12-20T11:17:10.743145+09:00",
   "https://newswitch.jp/p/51119": "2026-12-21T12:17:10.646656+09:00",
-  "https://newswitch.jp/p/51131": "2026-12-20T06:17:10.123531+09:00",
   "https://newswitch.jp/p/51132": "2026-12-20T14:04:52.864792+09:00",
-  "https://newswitch.jp/p/51133": "2026-12-20T06:17:10.123531+09:00",
-  "https://newswitch.jp/p/51136": "2026-12-20T06:17:10.123531+09:00",
   "https://newswitch.jp/p/51138": "2026-12-21T06:17:08.061311+09:00",
   "https://newswitch.jp/p/51139": "2026-12-21T06:17:08.061311+09:00",
   "https://newswitch.jp/p/51140": "2026-12-21T06:17:08.061311+09:00",
@@ -914,7 +907,14 @@
   "https://newswitch.jp/p/51190": "2026-12-24T06:17:09.571079+09:00",
   "https://newswitch.jp/p/51191": "2026-12-24T16:17:07.967937+09:00",
   "https://newswitch.jp/p/51193": "2026-12-24T06:17:09.571079+09:00",
-  "https://newswitch.jp/p/51194": "2026-12-24T06:17:09.571079+09:00"
+  "https://newswitch.jp/p/51194": "2026-12-24T06:17:09.571079+09:00",
+  "https://newswitch.jp/p/51195": "2026-12-25T06:17:09.684285+09:00",
+  "https://newswitch.jp/p/51196": "2026-12-25T06:17:09.684285+09:00",
+  "https://newswitch.jp/p/51198": "2026-12-25T06:17:09.684285+09:00",
+  "https://newswitch.jp/p/51200": "2026-12-25T06:17:09.684285+09:00",
+  "https://newswitch.jp/p/51201": "2026-12-25T06:17:09.684285+09:00",
+  "https://newswitch.jp/p/51202": "2026-12-25T06:17:09.684285+09:00",
+  "https://newswitch.jp/p/51204": "2026-12-25T06:17:09.684285+09:00"
  },
  "uomo": {}
 }

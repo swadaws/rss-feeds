@@ -610,11 +610,6 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://newswitch.jp/p/50868": {
-   "desc": "日本キヤリアが、データセンター（ＤＣ）向けの冷却機器で攻勢をかけている。親会社の米キヤリアがグローバル展開してきた大型空冷式スクリューチラー（循環液温調装置）を国内市場に導入。一方、以前から日本展開し...",
-   "img": "https://images.newswitch.jp/images/eab255cb-b22b-461f-b3d0-9a445a95d4fb.jpg",
-   "tries": 0
-  },
   "https://newswitch.jp/p/51111": {
    "desc": "井関農機はアジア市場向け農業機械の売上高を２０３０年度に２６年度見込み比５割強増の１００億円以上に引き上げる。東南アジアでは価格競争力を高めたコンバインやトラクターを投入する一方、韓国と台湾では高能率...",
    "img": "https://images.newswitch.jp/images/7c265ca8-5a8d-413a-89e5-226c2e494b8d.jpg",
@@ -870,7 +865,6 @@
  "fashionpost": {},
  "monoque": {},
  "newswitch": {
-  "https://newswitch.jp/p/50868": "2026-12-11T00:58:06.902270+09:00",
   "https://newswitch.jp/p/51111": "2026-12-19T09:17:08.511347+09:00",
   "https://newswitch.jp/p/51112": "2026-12-19T09:17:08.511347+09:00",
   "https://newswitch.jp/p/51114": "2026-12-19T14:17:09.530465+09:00",

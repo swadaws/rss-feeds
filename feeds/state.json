@@ -10,11 +10,6 @@
    "img": "https://bt.imgix.net/magazine/33418/main/1796358958053_b4a4e18b5842d4f2f7a79f6faf3b7783.jpg?v=17&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/exhibition/33435": {
-   "desc": "大阪府の箕面市立市民ギャラリー「チカノバ」で、「大阪府20世紀美術コレクション 箕面新春移動展」と、神馬啓佑絵画展「タイムゾーン」が開催される。会期は2027年1月13日〜2月13…",
-   "img": "https://bt.imgix.net/magazine/33435/main/1796689121113_44195a3afc9b34d2d99e35e0164aa468.jpg?v=5&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/exhibition/33437": {
    "desc": "京都・東山の京都国立博物館で、特別展「大狩野派」が開催される。会期は2部制となっており、第1部は2027年4月20日～5月30日、第2部は6月8日～7月19日。",
    "img": "https://bt.imgix.net/magazine/33437/main/1797843061597_6037f345e43f35fec6dc37e651508593.jpg?v=15&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -48,11 +43,6 @@
   "https://bijutsutecho.com/magazine/news/exhibition/33453": {
    "desc": "大阪・網島町の藤田美術館で、特別展示「宙～宇宙遊泳～」が開催される。会期は2027年1月6日〜3月31日。",
    "img": "https://bt.imgix.net/magazine/33453/main/1797209640167_d648241bbf638cdfcd0f24c8688160e6.jpg?v=17&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/exhibition/33466": {
-   "desc": "横浜美術館で、「パブロ・ピカソ展 生きた、描いた、つながった（仮）」が開催される。会期は2028年2月5日〜5月7日。なお、本展は大阪にも巡回する。",
-   "img": "https://bt.imgix.net/magazine/33466/main/1797302490382_f934ce1ebdae2b29a4d7001b0a5c25f8.jpg?v=14&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/exhibition/33470": {
@@ -100,6 +90,11 @@
    "img": "https://bt.imgix.net/magazine/33509/main/1797920753306_288f6e50235d8770448cadba4cb42f99.jpg?v=4&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
+  "https://bijutsutecho.com/magazine/news/exhibition/33512": {
+   "desc": "皇居三の丸尚蔵館で、皇居三の丸尚蔵館グランドオープン記念・「書道」ユネスコ無形文化遺産登録記念特別展「日本の書の美1300年」が開催される。会期は2027年3月25日〜5月16日。",
+   "img": "https://bt.imgix.net/magazine/33512/main/1797990773757_179df6493c4761b0eb882f8f42b47627.jpg?v=17&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
   "https://bijutsutecho.com/magazine/news/headline/33454": {
    "desc": "イギリスを代表する現代美術賞「ターナー賞」の2026年の受賞者が発表され、人種や階級、男性性などをテーマに制作するシメオン・バークレーが選ばれた。脱工業化が進んだイングランド北部で…",
    "img": "https://bt.imgix.net/magazine/33454/main/1797211880907_425422972fe35349256197bbd3711d4f.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -128,6 +123,11 @@
   "https://bijutsutecho.com/magazine/news/market/33458": {
    "desc": "12月11日、フランス・パリで行われたオークションで、葛飾北斎の《冨嶽三十六景 神奈川沖浪裏》が274万3280ユーロ（約4億7700万円）で落札され、日本の版画作品として世界最高…",
    "img": "https://bt.imgix.net/magazine/33458/main/1797223359608_8489cb7ac8049b5ac8fd230fea41d760.jpg?v=7&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/market/33460": {
+   "desc": "クリスティーズが2026年の年間業績の見通しを発表した。世界全体の売上高は前年比38パーセント増の85億ドル（約1兆3700億円）となる見込み。大型コレクションのオークションが売上…",
+   "img": "https://bt.imgix.net/magazine/33460/main/1797239270982_bee260059bcf8fd239f4c77f2b8b0800.jpg?v=5&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/market/33484": {

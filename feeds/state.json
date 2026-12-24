@@ -5,11 +5,6 @@
    "img": "https://bt.imgix.net/magazine/33321/main/1794362764326_821b1c76c2dd111436569cf7c6c0ac41.jpg?v=25&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/exhibition/33418": {
-   "desc": "東京・両国の東京都江戸東京博物館で、企画展「徳川将軍家の幕末・明治―天璋院篤姫とその時代―」が開催される。会期は2027年1月2日〜2月14日。",
-   "img": "https://bt.imgix.net/magazine/33418/main/1796358958053_b4a4e18b5842d4f2f7a79f6faf3b7783.jpg?v=17&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/exhibition/33437": {
    "desc": "京都・東山の京都国立博物館で、特別展「大狩野派」が開催される。会期は2部制となっており、第1部は2027年4月20日～5月30日、第2部は6月8日～7月19日。",
    "img": "https://bt.imgix.net/magazine/33437/main/1797843061597_6037f345e43f35fec6dc37e651508593.jpg?v=15&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -45,6 +40,11 @@
    "img": "https://bt.imgix.net/magazine/33453/main/1797209640167_d648241bbf638cdfcd0f24c8688160e6.jpg?v=17&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
+  "https://bijutsutecho.com/magazine/news/exhibition/33466": {
+   "desc": "横浜美術館で、「パブロ・ピカソ展 生きた、描いた、つながった（仮）」が開催される。会期は2028年2月5日〜5月7日。なお、本展は大阪にも巡回する。",
+   "img": "https://bt.imgix.net/magazine/33466/main/1797302490382_f934ce1ebdae2b29a4d7001b0a5c25f8.jpg?v=14&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
   "https://bijutsutecho.com/magazine/news/exhibition/33470": {
    "desc": "広島市現代美術館でタイ出身作家のソム・スパパリンヤの日本初個展「ソム・スパパリンヤ：ノンフィクション」が開催される。会期は2027年2月13日〜5月23日。",
    "img": "https://bt.imgix.net/magazine/33470/main/1797413555830_4ad5f0a02a590a546f9956b7d8afc2f6.jpg?v=27&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -53,11 +53,6 @@
   "https://bijutsutecho.com/magazine/news/exhibition/33475": {
    "desc": "今週閉幕する／開幕した展覧会のなかから、とくに注目したいものをピックアップしてお届け。なお、最新情報は各館公式サイトを参照してほしい。",
    "img": "https://bt.imgix.net/magazine/33475/main/1797494082752_fe7f805e82f0514bbcbb4d8554a48e23.jpg?v=29&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/exhibition/33477": {
-   "desc": "2027年2月、京都駅東南部エリアに開業する体験型アートセンター「スーパーブルー 京都」。そのオープニング展「ジェームズ・タレル：Blue Sea Sky」の詳細が発表された。初期…",
-   "img": "https://bt.imgix.net/magazine/33477/main/1797481121671_9b8a71e9f3f30b8f0d78f0ea2dd29314.jpg?v=4&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/exhibition/33478": {
@@ -175,6 +170,11 @@
    "img": "https://bt.imgix.net/magazine/33451/main/1796970425986_b3f746c9ee4d437a935a7b2f3d8e83c1.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
+  "https://bijutsutecho.com/magazine/news/report/33464": {
+   "desc": "台湾・台北の台北当代芸術館（MoCA TAIPEI）にて、開館25周年と大規模改修に伴う3年間の休館を機に、美術館という制度そのものを問い直す展覧会「The Museum Afte…",
+   "img": "https://bt.imgix.net/magazine/33464/main/1797998623155_06918742270d7f2c96d16679259e6a81.jpg?v=25&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
   "https://bijutsutecho.com/magazine/news/report/33476": {
    "desc": "香港藝術館で、ヴァン クリーフ＆アーペルとの共同企画展「色彩の対話（Conversing Colours）」が開催されている。中国の伝統文化における五原色を軸に、東西の陶磁器や漆器…",
    "img": "https://bt.imgix.net/magazine/33476/main/1797478412524_b5f6809ab2434da4d2449419c7ba35ab.jpg?v=8&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -188,11 +188,6 @@
   "https://bijutsutecho.com/magazine/news/report/33497": {
    "desc": "AI（人工知能）をめぐる諸問題をアジアの視点から考察する展覧会「AI for All アジアから問い直す社会と芸術」が、東京大学駒場博物館で開幕した。国内外の12組のアーティストが…",
    "img": "https://bt.imgix.net/magazine/33497/main/1797686267799_c7f3fe2b3ec13afb4a58711e0b5a9599.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://fashionpost.jp/news/408692": {
-   "desc": "デンマークのオーディオ・ビジュアルブランド Bang & Olufsen (バング ＆ オルフセン) が、韓国現代アートを代表する Woo Kukwon (ウ・グクウォン) とのコラボレーションを発表。韓国と日本のみの99台限定となる「Beosound A9 Wookukwon Edition (ベオサウンド A9 ウ・グクウォン エディション)」が発売された。",
-   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/26121451/Woo-Kukwon15.jpg",
    "tries": 0
   },
   "https://fashionpost.jp/news/408705": {
@@ -225,11 +220,6 @@
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/26164126/main-3.jpg",
    "tries": 0
   },
-  "https://fashionpost.jp/news/408836": {
-   "desc": "PUMA (プーマ) と Jil Sander (ジル サンダー) によるコラボレーション第3弾が展開中。今回は、両ブランドのパートナーシップにおいて初となるアパレルに加え、PUMA を代表するシューズ「SPEEDCAT (スピードキャット)」と「SUEDE (スウェード)」がラインナップ。スポーツウェアの機能性と研ぎ澄まされた美意識が融合したコレクションに注目したい。",
-   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/26171100/29d3bc99193cb0b837fb8cc53f050ae5.jpg",
-   "tries": 0
-  },
   "https://fashionpost.jp/news/408845": {
    "desc": "SPERRY (スペリー) と Colbo (コルボ) の新作コラボレーションモデル「Sperry x Colbo Sirah Loafer」が発表された。クラシックなシルエットと柔らかな履き心地のレザーシューズが2色展開で発売。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/26180314/106208_LBE_ColboxSperryPocketbook_004_06.jpg",
@@ -238,11 +228,6 @@
   "https://fashionpost.jp/news/408899": {
    "desc": "CHANEL (シャネル) が、12月3日(木)から12月16日(水)の間、Warehouse TERRADA D HALL (寺田倉庫 D ホール) にてホリデー特別イベントを開催。今年はウィンター ヴィレッジの住人たちに招かれて、魔法のような冬の世界で心踊るひとときを。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/26185851/1920x1080_LOGO.jpg",
-   "tries": 0
-  },
-  "https://fashionpost.jp/news/408951": {
-   "desc": "Swarovski (スワロフスキー) が、ミュージカルの世界に着想を得たホリデーキャンペーン「JOY: The Swarovski Musical」を発表。グローバル ブランドアンバサダーを務める Ariana Grande (アリアナ・グランデ) を主演に迎え、歌やダンス、煌びやかなジュエリーが織りなす祝祭の舞台へと誘う。",
-   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/27134119/1_SW26_HOLIDAY_KV-OM-2-ME_CENTRAL_PRCROPS_A3_420X297_72DPI_RGB.jpg",
    "tries": 0
   },
   "https://fashionpost.jp/news/408971": {
@@ -488,6 +473,21 @@
   "https://fashionpost.jp/news/411084": {
    "desc": "ARC'TERYX (アークテリクス) が、19年の歴史を持つ山岳体験プログラム「ARC'TERYX ACADEMY (アークテリクス アカデミー) 」を長野県・白馬エリアにて日本初開催。2027年1月29日 (金) から31日 (日) までの3日間、ウィンターアクティビティのクリニックやセミナーが開催される。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/23183435/main-3.jpg",
+   "tries": 0
+  },
+  "https://fashionpost.jp/news/411143": {
+   "desc": "現在 Valentino (ヴァレンティノ) 銀座にて開催中のホリデーシーズンを祝した特別なフォトブース インスタレーションに、BE:FIRST (ビーファースト) の RYUHEI (リュウヘイ) 、AiNA THE END (アイナ・ジ・エンド) 、emma (エマ) 、ミチ、よしあきが来場した。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/24143027/RYUHEI_Holiday-Photobooth-installation-1.jpg",
+   "tries": 0
+  },
+  "https://fashionpost.jp/news/411144": {
+   "desc": "Valentino Garavani (ヴァレンティノ ガラヴァーニ) が、ホリデーシーズンに向けて、メゾンを象徴する「DeVain (ドゥ ヴェイン) 」バッグのカプセルコレクションを発表。フランス出身の Eloïse Labarbe-Lafon (エロイーズ・ラバルブ＝ラフォン) が撮影した幻想的なビジュアルに注目。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/24143522/Valentino_Cruise27-DevainHolidayCapsule_Logo_4x3_01.jpg",
+   "tries": 0
+  },
+  "https://fashionpost.jp/news/411193": {
+   "desc": "Hender Scheme (エンダースキーマ) が、2027年冬春コレクションを発表。「NEW CRAFT (ニュークラフト)」をキーワードに、素材の特徴を生かしながら構造や製法に新たなアプローチを加えた多様なアイテムがラインナップ。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/24170033/visual1_shoes.jpg",
    "tries": 0
   },
   "https://monoque.jp/news/065ae5c3845119a038a8572a328af56ad0fed0b3/": {

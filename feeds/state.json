@@ -195,11 +195,6 @@
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/26121451/Woo-Kukwon15.jpg",
    "tries": 0
   },
-  "https://fashionpost.jp/news/408697": {
-   "desc": "LEMAIRE (ルメール) が、写真展「A Box of Impressions, Tokyo」を LEMAIRE EBISU (ルメール エビス) にて開催。共同アーティスティック・ディレクターの Sarah-Linh Tran (サラ＝リン・トラン) とエディトリアルディレクターの深井佐和子がキュレーションを手がけ、Viviane Sassen (ヴィヴィアン・サッセン) やホンマタカシ、Agnès Varda (アニエス・ヴァルダ) ら、国内外の21名の作家が参加する。",
-   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/26124152/Poster-BOI-Japan_vertical-3x4-HD.jpg",
-   "tries": 0
-  },
   "https://fashionpost.jp/news/408705": {
    "desc": "JW ANDERSON (JW アンダーソン) が、UGG (アグ) とのコラボレーションコレクションのキャンペーンを公開。Tanya & Zhenya Posternak (ターニャ＆ジェーニャ・ポステルナク) が撮影を手がけ、モデルの Kaia Gerber (カイア・ガーバー) と音楽家 Dev Hynes (デヴ・ハインズ) が出演した。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/26125010/DIGITAL_ONLINE_ONLY_sRGB_3234_IMAGINE_260717_JWANDERSON_UGG_KG_01_121_F1.jpg",
@@ -485,6 +480,11 @@
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/23124018/HOLIDAY-26_HERO-IMAGES_FOOTSIE_A_4x5_BRANDED-1-e1797997241637.jpg",
    "tries": 0
   },
+  "https://fashionpost.jp/news/411064": {
+   "desc": "Bottega Veneta (ボッテガ・ヴェネタ) が、Spring 2027 フォトシリーズ「COLOURS OF VENICE」を発表。ロンドンに拠点を置く写真家 Chris Rhodes (クリス・ローズ) によるヴェネツィアに着想を得たカラーパレットが、来季コレクションへと視線を誘う。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/23173123/BOTTEGA-VENETA-COLOURS-OF-VENICE-SPRING-2027-16x9-2.jpg",
+   "tries": 0
+  },
   "https://fashionpost.jp/news/411084": {
    "desc": "ARC'TERYX (アークテリクス) が、19年の歴史を持つ山岳体験プログラム「ARC'TERYX ACADEMY (アークテリクス アカデミー) 」を長野県・白馬エリアにて日本初開催。2027年1月29日 (金) から31日 (日) までの3日間、ウィンターアクティビティのクリニックやセミナーが開催される。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/23183435/main-3.jpg",
@@ -625,19 +625,9 @@
    "img": "https://images.newswitch.jp/images/8dd1e5f6-4cd3-4164-a6a7-a0fe415fbd65.jpg",
    "tries": 0
   },
-  "https://newswitch.jp/p/51113": {
-   "desc": "トヨタ自動車の豊田章男会長が、モータースポーツを統括する国際自動車連盟（ＦＩＡ）の表彰式で「イノベーション会長賞」を受賞した。トヨタが掲げる「もっといいクルマづくり」をけん引し、レースやラリーに参戦し...",
-   "img": "https://images.newswitch.jp/images/156d533d-cb62-4c55-a8b4-b4defb828178.jpg",
-   "tries": 0
-  },
   "https://newswitch.jp/p/51114": {
    "desc": "日本とイタリアが液化天然ガス（ＬＮＧ）分野での連携を強化する。エネルギー・金属鉱物資源機構（ＪＯＧＭＥＣ）はイタリアの石油ガス大手Ｅｎｉから、緊急時にＬＮＧの供給を受けることで同社と合意した。日本貿易...",
    "img": "https://images.newswitch.jp/images/fd4aca8e-4ad4-457e-aa3e-4669b0d11950.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51115": {
-   "desc": "ロームは携帯型オーディオ機器向け３２ビットＤ／Ａ（デジタル／アナログ）コンバーター集積回路（ＩＣ）を開発し、量産を始めた。設計の工夫により、従来品に比べてパッケージ面積を約６６％小型化したほか、外付け...",
-   "img": "https://images.newswitch.jp/images/e1f742e2-6403-47b3-bf90-d271c0a0fc53.jpg",
    "tries": 0
   },
   "https://newswitch.jp/p/51117": {
@@ -840,9 +830,19 @@
    "img": "https://images.newswitch.jp/images/1c2869ec-5d18-41be-908a-43b7e0d98360.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/51186": {
+   "desc": "品質は日本基準／国内工場設立視野 ＥＭＴ（横浜市西区、山本浩二代表取締役）は、２０２７年春に日本市場に自社ブランドの軽電気自動車（ＥＶ）を投入する。中国江蘇省の塩城工場で量産準備を進めており、中国のサ...",
+   "img": "https://images.newswitch.jp/images/578decd8-c2f6-441c-adfb-07d91f82ed0e.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/51187": {
    "desc": "明光電子（横浜市港北区、野毛田晃二社長）は、太陽光発電と全固体電池、障害物があっても安定通信が期待できる無線モジュールを組み合わせた「インフラ・防災監視向け通信システム＝写真」を開発した。発電した電気...",
    "img": "https://images.newswitch.jp/images/39240e9a-8b5f-4bdc-b0e1-db9086ef31a3.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51188": {
+   "desc": "富士フイルムは先端レジストの開発・品質保証設備を増強する。富士フイルムエレクトロニクスマテリアルズの静岡工場（静岡県吉田町）で、ＡｒＦ（フッ化アルゴン）レジストの評価に使用するＡｒＦ液浸露光機などを更...",
+   "img": "https://images.newswitch.jp/images/95dde9b6-6d8c-41cc-8968-0dbcbf3f92cd.jpg",
    "tries": 0
   },
   "https://newswitch.jp/p/51189": {
@@ -873,9 +873,7 @@
   "https://newswitch.jp/p/50868": "2026-12-11T00:58:06.902270+09:00",
   "https://newswitch.jp/p/51111": "2026-12-19T09:17:08.511347+09:00",
   "https://newswitch.jp/p/51112": "2026-12-19T09:17:08.511347+09:00",
-  "https://newswitch.jp/p/51113": "2026-12-19T09:17:08.511347+09:00",
   "https://newswitch.jp/p/51114": "2026-12-19T14:17:09.530465+09:00",
-  "https://newswitch.jp/p/51115": "2026-12-19T09:17:08.511347+09:00",
   "https://newswitch.jp/p/51117": "2026-12-20T11:17:10.743145+09:00",
   "https://newswitch.jp/p/51118": "2026-12-20T11:17:10.743145+09:00",
   "https://newswitch.jp/p/51119": "2026-12-21T12:17:10.646656+09:00",
@@ -916,7 +914,9 @@
   "https://newswitch.jp/p/51183": "2026-12-23T10:17:11.378866+09:00",
   "https://newswitch.jp/p/51184": "2026-12-24T06:17:09.571079+09:00",
   "https://newswitch.jp/p/51185": "2026-12-24T06:17:09.571079+09:00",
+  "https://newswitch.jp/p/51186": "2026-12-24T12:17:10.577839+09:00",
   "https://newswitch.jp/p/51187": "2026-12-24T06:17:09.571079+09:00",
+  "https://newswitch.jp/p/51188": "2026-12-24T12:17:10.577839+09:00",
   "https://newswitch.jp/p/51189": "2026-12-24T06:17:09.571079+09:00",
   "https://newswitch.jp/p/51190": "2026-12-24T06:17:09.571079+09:00",
   "https://newswitch.jp/p/51193": "2026-12-24T06:17:09.571079+09:00",

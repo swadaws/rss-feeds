@@ -5,7 +5,7 @@
 <link>https://www.abeam.com/jp/ja/</link>
 <description>ABeam Consultingのインサイト新着一覧（非公式RSS、実機ブラウザ経由で定期取得）</description>
 <language>ja</language>
-<lastBuildDate>Fri, 25 Dec 2026 03:20:00 +0900</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 03:20:00 +0900</lastBuildDate>
 <item>
 <title>なぜ計画は経営に活かされないのか―意思決定を支える構造とAI時代への進化―</title>
 <link>https://www.abeam.com/jp/ja/insights/382/</link>
@@ -23,6 +23,15 @@
 <description>バックオフィス業務やSSC（シェアードサービスセンター）では、コスト削減の限界、人材不足、業務の属人化、デジタル・AI活用の停滞など、従来の業務集約や標準化だけでは解決が難しい課題が顕在化している。DXに取り組む多くの企業が一定の成果を実感する一方で、バックオフィスが抱える構造的な課題は、依然として解消しきれていない。</description>
 <media:thumbnail url="https://www.abeam.com/content/dam/abeam/image/16_outsourcing/mv/GettyImages-1272664337_mv.jpg"/>
 <media:content url="https://www.abeam.com/content/dam/abeam/image/16_outsourcing/mv/GettyImages-1272664337_mv.jpg" medium="image"/>
+</item>
+<item>
+<title>金利上昇時代にCFOが問われる「資金効率経営」 〜キャッシュ可視化と調達多様化を実現する財務DXとAI活用〜</title>
+<link>https://www.abeam.com/kr/ja/insights/383/</link>
+<guid isPermaLink="true">https://www.abeam.com/kr/ja/insights/383/</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
+<description>世界的な金融環境の変化により、企業財務を取り巻く状況は大きく変わりつつある。日本においても、長らく続いた低金利環境は転換点を迎え、金融政策の正常化が進みつつある。「金利のある世界」において、CFO及び財務部門に求められる役割は、資金コストを最小化し、資金効率の高い経営を実現することである。その実現に向けて重要となるのが、キャッシュの可視化による借入抑制と、資金調達手段の多様化である。本稿では、CFO・財務部門の責任者に向けて、キャッシュの可視化と調達多様化を阻む課題を整理し、AIエージェントとTMSを活用した財務DXの方向性を提示する。</description>
+<media:thumbnail url="https://www.abeam.com/content/dam/abeam/image/13_accounting-finance/mv/GettyImages-1457904918_mv.jpg"/>
+<media:content url="https://www.abeam.com/content/dam/abeam/image/13_accounting-finance/mv/GettyImages-1457904918_mv.jpg" medium="image"/>
 </item>
 <item>
 <title>GX-ETS時代におけるJCMクレジットの利用拡大に向けた検討：官民連携の可能性と民間企業の役割</title>

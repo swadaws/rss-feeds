@@ -5,7 +5,17 @@
 <link>https://newswitch.jp/articles/latest</link>
 <description>ニュースイッチの新着記事一覧（非公式RSS、日付は初回検出時刻で代用）</description>
 <language>ja</language>
-<lastBuildDate>Fri, 25 Dec 2026 15:17:12 +0900</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 16:17:10 +0900</lastBuildDate>
+<item>
+<title>使用済み太陽光パネル排出拡大に備え…MWCC、大阪に水平再生設備</title>
+<link>https://newswitch.jp/p/51203</link>
+<guid isPermaLink="true">https://newswitch.jp/p/51203</guid>
+<pubDate>Fri, 25 Dec 2026 16:17:10 +0900</pubDate>
+<category>太陽光パネル</category>
+<description>&lt;img src="https://images.newswitch.jp/images/872402a1-6596-4834-b972-dc781258f9c2.jpg" alt=""&gt;&lt;p&gt;ＭＷＣＣ（旧マイクロ波化学）は使用済み太陽光パネルガラスの水平リサイクルに向けた実証設備を大阪事業所（大阪市住之江区）に設置した。マイクロ波を活用し、ガラスに付着したＥＶＡ樹脂などの有機物を除去・低減...&lt;/p&gt;&lt;p&gt;太陽光パネル&lt;/p&gt;</description>
+<media:content url="https://images.newswitch.jp/images/872402a1-6596-4834-b972-dc781258f9c2.jpg" medium="image"/>
+<media:thumbnail url="https://images.newswitch.jp/images/872402a1-6596-4834-b972-dc781258f9c2.jpg"/>
+</item>
 <item>
 <title>トヨタの来年計画、世界生産1000万台…HVは過去最高に</title>
 <link>https://newswitch.jp/p/51199</link>
@@ -294,16 +304,6 @@
 <description>&lt;img src="https://images.newswitch.jp/images/cb91cc9e-11a9-4fda-b6e7-c516c553fc3b.jpg" alt=""&gt;&lt;p&gt;ＴＯＴＯの田村信也社長が日刊工業新聞社の取材に応じ、半導体市況は今後も好調を維持するとの認識を示した。好調な市況を踏まえ、半導体製造装置向け部品を手がけるセラミック事業の拡大に向け、積極的な設備投資と...&lt;/p&gt;&lt;p&gt;TOTO&lt;/p&gt;</description>
 <media:content url="https://images.newswitch.jp/images/cb91cc9e-11a9-4fda-b6e7-c516c553fc3b.jpg" medium="image"/>
 <media:thumbnail url="https://images.newswitch.jp/images/cb91cc9e-11a9-4fda-b6e7-c516c553fc3b.jpg"/>
-</item>
-<item>
-<title>「核融合」に資金供給強化…政府、パワーGX戦略の中身</title>
-<link>https://newswitch.jp/p/51174</link>
-<guid isPermaLink="true">https://newswitch.jp/p/51174</guid>
-<pubDate>Wed, 23 Dec 2026 10:17:11 +0900</pubDate>
-<category>核融合</category>
-<description>&lt;img src="https://images.newswitch.jp/images/f8474af6-0a96-4796-a862-c798b0b08ed2.jpg" alt=""&gt;&lt;p&gt;政府は２１日、ＧＸ（グリーン・トランスフォーメーション）実行会議を開き、次世代発電のフュージョンエネルギー（核融合）や原子力分野への資金供給を強化する方針を示した。新エネルギー・産業技術総合開発機構（...&lt;/p&gt;&lt;p&gt;核融合&lt;/p&gt;</description>
-<media:content url="https://images.newswitch.jp/images/f8474af6-0a96-4796-a862-c798b0b08ed2.jpg" medium="image"/>
-<media:thumbnail url="https://images.newswitch.jp/images/f8474af6-0a96-4796-a862-c798b0b08ed2.jpg"/>
 </item>
 </channel>
 </rss>

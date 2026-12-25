@@ -45,6 +45,11 @@
    "img": "https://bt.imgix.net/magazine/33470/main/1797413555830_4ad5f0a02a590a546f9956b7d8afc2f6.jpg?v=27&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
+  "https://bijutsutecho.com/magazine/news/exhibition/33475": {
+   "desc": "今週閉幕する／開幕した展覧会のなかから、とくに注目したいものをピックアップしてお届け。なお、最新情報は各館公式サイトを参照してほしい。",
+   "img": "https://bt.imgix.net/magazine/33475/main/1797494082752_fe7f805e82f0514bbcbb4d8554a48e23.jpg?v=29&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
   "https://bijutsutecho.com/magazine/news/exhibition/33477": {
    "desc": "2027年2月、京都駅東南部エリアに開業する体験型アートセンター「スーパーブルー 京都」。そのオープニング展「ジェームズ・タレル：Blue Sea Sky」の詳細が発表された。初期…",
    "img": "https://bt.imgix.net/magazine/33477/main/1797481121671_9b8a71e9f3f30b8f0d78f0ea2dd29314.jpg?v=5&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -90,6 +95,11 @@
    "img": "https://bt.imgix.net/magazine/33512/main/1797990773757_179df6493c4761b0eb882f8f42b47627.jpg?v=17&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
+  "https://bijutsutecho.com/magazine/news/exhibition/33519": {
+   "desc": "音楽家・渋谷慶一郎のサウンドインスタレーション《Abstract Music》が、ニュウマン高輪のLUFTBAUM（ルフトバウム）で展開される。約200台のスピーカーを用い、約80…",
+   "img": "https://bt.imgix.net/magazine/33519/main/1798074768072_1c89e0400e9e7d814d3e4fcd71ff134d.jpg?v=2&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
   "https://bijutsutecho.com/magazine/news/exhibition/33522": {
    "desc": "今週閉幕する／開幕した展覧会のなかから、とくに注目したいものをピックアップしてお届け。なお、最新情報は各館公式サイトを参照してほしい。",
    "img": "https://bt.imgix.net/magazine/33522/main/1798092733720_26d861440930d3bf16e901430215d66b.jpg?v=10&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -130,11 +140,6 @@
    "img": "https://bt.imgix.net/magazine/33460/main/1797239270982_bee260059bcf8fd239f4c77f2b8b0800.jpg?v=5&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/market/33484": {
-   "desc": "サザビーズが2026年の年間業績の見通しを発表した。世界全体の売上高は前年比36パーセント増の97億ドル（約1兆5700億円）となる見込み。大型コレクションの出品が売上高を押し上げ…",
-   "img": "https://bt.imgix.net/magazine/33484/main/1797554085358_1499203b8e716136ff29caa81dc2eb66.jpg?v=7&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/report/33272": {
    "desc": "大阪・吹田の国立民族学博物館で、特別展・令和8年度アイヌ工芸品展「沙流川（さるがわ）に生きる ──サルンクㇽの近代 Nupursar kotan ta: sinrit orwano…",
    "img": "https://bt.imgix.net/magazine/33272/main/1793346187755_1a2d87dd284059a0260c4bbdcd2f2a39.jpg?v=50&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -143,11 +148,6 @@
   "https://bijutsutecho.com/magazine/news/report/33423": {
    "desc": "青森県弘前市の弘前れんが倉庫美術館で、「⼤正⇄令和アヴァンギャルド展」が開幕した。会期は2027年5月16日まで。会場の様子をレポートする。",
    "img": "https://bt.imgix.net/magazine/33423/main/1797043760479_9f354c68cc5e3865b11a06eb75690350.jpg?v=48&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/report/33430": {
-   "desc": "青森県の十和田市現代美術館で「スティーヴ・ビショップ 建物をめぐる3つのフィルム」展が開幕した。会期は2027年3月31日まで。会場の様子をレポートする。",
-   "img": "https://bt.imgix.net/magazine/33430/main/1796818411807_55f1a2da11b62156a39ee1720a8751b4.jpg?v=35&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/report/33434": {
@@ -645,11 +645,6 @@
    "img": "https://images.newswitch.jp/images/022a11e1-95a8-4d7c-ae5c-5913afbb23ac.jpg",
    "tries": 0
   },
-  "https://newswitch.jp/p/51145": {
-   "desc": "ａｉＥＳＧ（福岡市博多区、馬奈木俊介社長）は、世界のメディアがウェブサイトで発信した報道内容からＥＳＧ（環境・社会・企業統治）領域での好感度やリスクを分析するＡＩ（人工知能）システムを開発した。企業は...",
-   "img": "https://images.newswitch.jp/images/342bdc7a-b99a-4f08-b7b1-f7e4fed02d3c.jpg",
-   "tries": 0
-  },
   "https://newswitch.jp/p/51150": {
    "desc": "高市早苗首相は南鳥島（東京都小笠原村）沖の深海底に眠るレアアース（希土類）泥の開発で、商業利用に向けた生産を２０３１年に始める目標を打ち出した。政府の２７年度予算で新設する「強く豊かな日本投資枠」も活...",
    "img": "https://images.newswitch.jp/images/f9e4a0e7-ca69-4dcd-b9a0-2773aeb90d17.jpg",
@@ -850,6 +845,11 @@
    "img": "https://images.newswitch.jp/images/35b31a72-1cee-49c4-b6e1-f246aa14947b.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/51203": {
+   "desc": "ＭＷＣＣ（旧マイクロ波化学）は使用済み太陽光パネルガラスの水平リサイクルに向けた実証設備を大阪事業所（大阪市住之江区）に設置した。マイクロ波を活用し、ガラスに付着したＥＶＡ樹脂などの有機物を除去・低減...",
+   "img": "https://images.newswitch.jp/images/872402a1-6596-4834-b972-dc781258f9c2.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/51204": {
    "desc": "三井不動産と竹中工務店は２３日、東京・日本橋で開発を進める国内最大級・最高層の木造賃貸オフィスビル「日本橋本町三井ビルディング ＆ｆｏｒｅｓｔ」を報道陣に公開した。地上１８階、高さ約８４メートル、延べ...",
    "img": "https://images.newswitch.jp/images/a340cc77-55d1-470c-aed9-3a166ba564d6.jpg",
@@ -872,7 +872,6 @@
   "https://newswitch.jp/p/51142": "2026-12-21T16:17:11.680482+09:00",
   "https://newswitch.jp/p/51143": "2026-12-21T12:17:10.646656+09:00",
   "https://newswitch.jp/p/51144": "2026-12-21T06:17:08.061311+09:00",
-  "https://newswitch.jp/p/51145": "2026-12-21T06:17:08.061311+09:00",
   "https://newswitch.jp/p/51150": "2026-12-21T06:17:08.061311+09:00",
   "https://newswitch.jp/p/51151": "2026-12-22T06:17:10.421010+09:00",
   "https://newswitch.jp/p/51152": "2026-12-22T06:17:10.421010+09:00",
@@ -913,6 +912,7 @@
   "https://newswitch.jp/p/51200": "2026-12-25T06:17:09.684285+09:00",
   "https://newswitch.jp/p/51201": "2026-12-25T06:17:09.684285+09:00",
   "https://newswitch.jp/p/51202": "2026-12-25T06:17:09.684285+09:00",
+  "https://newswitch.jp/p/51203": "2026-12-25T16:17:10.359634+09:00",
   "https://newswitch.jp/p/51204": "2026-12-25T06:17:09.684285+09:00",
   "https://newswitch.jp/p/51205": "2026-12-25T09:17:09.690638+09:00"
  },

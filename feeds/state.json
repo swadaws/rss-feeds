@@ -200,19 +200,9 @@
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/26135137/ASTRAL-SKY-e1796006734115.jpg",
    "tries": 0
   },
-  "https://fashionpost.jp/news/408728": {
-   "desc": "LE LABO (ル ラボ) のクラシックキャンドルコレクションに、新たな香り「PAPYRUS 20 (パピリュス 20)」が仲間入り。記憶を留めるという人類の普遍的な営みから生まれた、温もりと奥行きを感じさせる香り。ホリデーシーズンのギフトとしても注目してほしい逸品だ。",
-   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/26144940/FY26-Q4_Home_P20_Candle_Lighting_3072x2396.jpg",
-   "tries": 0
-  },
   "https://fashionpost.jp/news/408742": {
    "desc": "GANNI (ガニー) が、2027年の春夏コレクションを発表した。「Just Like You」をテーマに、私たちが身につける服の一着一着に宿る、パーソナルな物語と自己表現のあり方を見つめていく。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/26162323/GANNI_SS27_LOOKBOOK_4x5_LOOK_1-1-e1795677840454.jpg",
-   "tries": 0
-  },
-  "https://fashionpost.jp/news/408829": {
-   "desc": "LOUIS VUITTON (ルイ・ヴィトン) が、フランス人アーティスト Bruno Aveillan (ブルーノ・アヴェイヤン) による写真集『The Suitcase』を発表。Flammarion (フラマリオン) と NOIR (ノワール) の2社より刊行された本書は、メゾンを象徴するトランク「アルゼール」を主人公に、13年以上にわたる旅の軌跡を収めた一冊となっている。",
-   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/26164126/main-3.jpg",
    "tries": 0
   },
   "https://fashionpost.jp/news/408845": {
@@ -223,11 +213,6 @@
   "https://fashionpost.jp/news/408899": {
    "desc": "CHANEL (シャネル) が、12月3日(木)から12月16日(水)の間、Warehouse TERRADA D HALL (寺田倉庫 D ホール) にてホリデー特別イベントを開催。今年はウィンター ヴィレッジの住人たちに招かれて、魔法のような冬の世界で心踊るひとときを。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/26185851/1920x1080_LOGO.jpg",
-   "tries": 0
-  },
-  "https://fashionpost.jp/news/408980": {
-   "desc": "sacai (サカイ) が、「All I want for Christmas is sacai」をテーマにホリデーカプセルコレクションを発表。ブランドのシグネチャーであるナイロンツイルブルゾンをはじめ、アーカイブのファブリックを再利用した人気の「Zantan」シリーズなど、ホリデーシーズンのギフトにもぴったりなアイテムが揃う。",
-   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/27160213/261028_sacai1732-1-retouch-e1795773303963.jpg",
    "tries": 0
   },
   "https://fashionpost.jp/news/409048": {
@@ -490,8 +475,28 @@
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/24200000/IMGP1516-1-1920x1536.jpg",
    "tries": 0
   },
+  "https://fashionpost.jp/news/411280": {
+   "desc": "Louis Vuitton (ルイ･ヴィトン) が、｢パリ･フォト｣の開催に合わせ、フォトブック｢ファッション･アイ｣コレクションから2冊の新刊を発表した。タイ、上海の2つの土地それぞれで、写真家たちが「旅の真髄 (こころ)」を映し出す。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/25130926/main-4.jpg",
+   "tries": 0
+  },
+  "https://fashionpost.jp/news/411299": {
+   "desc": "Louis Vuitton (ルイ･ヴィトン) がストリートアーティスト Keith Haring (キース・ヘリング) とのコラボレーションコレクションを発表。日本限定アイテムを含む、バッグや財布、シューズ、アクセサリーなど、遊び心あふれるアイテムが2027年1月1日(金・祝)より発売。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/25141141/LO6B5B1-1-e1798175519453.jpg",
+   "tries": 0
+  },
+  "https://fashionpost.jp/news/411337": {
+   "desc": "今年 Dior (ディオール) から新たに登場した「BOOK COVERS (ブックカバーズ) 」コレクションに、村上春樹の『ノルウェイの森』の世界観を落とし込んだ新作が加わった。「Dior Book Tote (ディオール ブックトート)」の特別なデザインに加え、カードホルダーやパスポートケース、ジャケット、スウェットがラインナップ。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/25150413/261022_DIOR_M_PERLAKI_07_NORWEGIAN_WOOD_STILL_LIFE_0073_1x1-1-e1798178690411.jpg",
+   "tries": 0
+  },
   "https://monoque.jp/news/065ae5c3845119a038a8572a328af56ad0fed0b3/": {
    "desc": "日東工器（東京都大田区仲池上 2-9-4 、 TEL.03-3755-1111 ）は空気式グラインダー「マイトンシリーズ」に小型・軽量の「 MYG-25R 」（砥石外径 58mm 、本体質量 0.7kg ）と中研削用の「 MYG-50R 」（ 125mm 、 2.2kg ）を追加し、 11 月 2 日に発売した。",
+   "img": "https://monoque.jp/assets/images/favicon.png",
+   "tries": 0
+  },
+  "https://monoque.jp/news/0fe188cedce4459775e0c2b5dc751c378670aba0/": {
+   "desc": "高力ボルトの締結確認に欠かせない「合いマーク」。橋梁や建築現場で一次締めと本締めの2段階で締める際、一次締め後に線を引き、本締め後にナットだけが回って軸や座金が共回りしていないか確認するための不可欠な印だ。しかし高所や狭所で多くのボルトにペンで1本ずつ線を引く作業は、仕上がりのばらつきや膨大なマーキング点数による負担が長年の課題だった。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
@@ -512,11 +517,6 @@
   },
   "https://monoque.jp/news/5d22e649463cca2f73bc53f6be64f135b58db59a/": {
    "desc": "オーエスジー（OSG）のグループ会社であるオーエスジーダイヤモンドツール（ODT・滋賀県高島市）は12月4日全体会議を開き、2027年12月完成を目指す新工場計画と、ダイヤモンド切削工具事業の戦略を発表した。26年度はOSG、ODTともに過去最高業績を見込む一方、需要が広がるAIデータセンターや半導体、ロボットなどの微細精密分野へ事業を拡大する。",
-   "img": "https://monoque.jp/assets/images/favicon.png",
-   "tries": 0
-  },
-  "https://monoque.jp/news/6687292309907771f8b77121229265d1a2c3e16f/": {
-   "desc": "作業着やユニフォームの開発・販売を手掛ける TAMAYURA （本社 : 大阪府枚方市、岡本哲社長）は、 11 月 16 日に大阪府枚方市新町の「 HirakataWoven 」 5 階へ本社機能を一部移転した。旧本社を営業・物流拠点としつつ、新本社の「 TAMAYURA HeadOffice 」は管理や商品部、 EC などの部門を集約した。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },

@@ -495,13 +495,13 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://monoque.jp/news/19cbb77b1caa751f6313d5cae4de0143b0e90f3b/": {
-   "desc": "山善の協力工事会社などで組織する「山善安衛会」は 11 月 27 日、大阪市西区の山善第 3 ビルにて西日本支部第 3 回安全大会を開催した。会員企業 37 社 42 人が参集し、施工現場における安全意識の高揚を図ったほか、終了後の情報交換会では活発な意見交換を行い、今後のさらなる発展と無事故・無災害を誓い合った。",
+  "https://monoque.jp/news/11e9ab5368afaefb32467892d451f2714a44a637/": {
+   "desc": "独トルンプ（従業員1万7583人、1977年設立の日本法人は約250人）は12月10日、次世代ICチップ製造を支える2つの技術を開発したことを、SEMICON Japan出展にあわせて都内で発表した。ベルトルト・シュミットCTO（最高技術責任者）は「次世代ICチップをめぐる競争は、製造技術から始まっている。そこにトルンプが関われる」と言う。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://monoque.jp/news/27e321ca359aadb6a5da9b632796962ea5ea04d0/": {
-   "desc": "11 月 21 日に奈良県生駒市の製造業各社が一斉に現場を公開する「生駒オープンファクトリー 2026 」が開催された。 2 回目となる今回は参加企業が 9 社に拡大、用意していた受け入れ数 506 枠がほぼすべて埋まり、体験型イベントを通して地域のものづくりの魅力に触れた。",
+  "https://monoque.jp/news/19cbb77b1caa751f6313d5cae4de0143b0e90f3b/": {
+   "desc": "山善の協力工事会社などで組織する「山善安衛会」は 11 月 27 日、大阪市西区の山善第 3 ビルにて西日本支部第 3 回安全大会を開催した。会員企業 37 社 42 人が参集し、施工現場における安全意識の高揚を図ったほか、終了後の情報交換会では活発な意見交換を行い、今後のさらなる発展と無事故・無災害を誓い合った。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
@@ -565,13 +565,18 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://monoque.jp/news/aafc4b1efa28b97746d5a392411ffa5f186b38cc/": {
-   "desc": "エンドエフェクターなどの搬送ソリューションを提供するシュマルツグループの「電動バランサー NEO30 」が（公財）日本デザイン振興会主催の 2026 年度グッドデザイン賞を受賞した。シュマルツ（神奈川県横浜市）と Binar Handling AB 社（スウェーデンに本社を置くグループの中核企業）による共同受賞。",
+  "https://monoque.jp/news/b5144ee8b8abd69ce5814e81686c36ffe30d957e/": {
+   "desc": "大和ハウス工業の 2027 年 3 月期中間連結決算は、売上高が前年同期比 10.7% 増の約 2 兆 9126 億円と好調だった。今期から退職給付数理差異や M&A （合併・買収）に伴うのれん償却費などの影響を除き、事業の収益力や成長投資の成果を示す独自指標「 Non―GAAP （ノンギャップ）営業利益」を導入。同利益は 15.1% 増の約 2639 億円を確保し、通期予想も上方修正した。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://monoque.jp/news/b5144ee8b8abd69ce5814e81686c36ffe30d957e/": {
-   "desc": "大和ハウス工業の 2027 年 3 月期中間連結決算は、売上高が前年同期比 10.7% 増の約 2 兆 9126 億円と好調だった。今期から退職給付数理差異や M&A （合併・買収）に伴うのれん償却費などの影響を除き、事業の収益力や成長投資の成果を示す独自指標「 Non―GAAP （ノンギャップ）営業利益」を導入。同利益は 15.1% 増の約 2639 億円を確保し、通期予想も上方修正した。",
+  "https://monoque.jp/news/bd03c1780680c3738f1cf1905bc6fdf1559b9c71/": {
+   "desc": "ロブテックスは1月8日に上質工具ブランド「J-CRAFT99シリーズ」から、「ハイブリッドモンキレンチX W-ZEROショート JBUM-XGBS」を発売する。全長は140㍉・160㍉と手のひらに収まるサイズで、薄型化・軽量化を図りつつ口開きを広くした。また米国で同時発売する「JBUM-WZS」には同社として初めてインチ表記目盛を搭載する。",
+   "img": "https://monoque.jp/assets/images/favicon.png",
+   "tries": 0
+  },
+  "https://monoque.jp/news/c1b4ec6cb4bd83f8fd40048423fbfdcfa239dff3/": {
+   "desc": "シーメンス（独）は 12 月１日（現地時間）、 NVIDIA 、 STULZ と共同で、ハイパースケール AI データセンター向けの包括的な 100MW ブループリント（○○）を策定したと発表した。電力、熱管理、オートメーション、コンピュートを統合したリファレンスアーキテクチャで、 IEC （国際電気標準会議）規格を採用する市場向けに設計。ハイパースケーラーやコロケーション事業者が複数拠点で規模拡大する際、電力 1W あたりのトークン数を最適化しつつ、トークン生成までの時間を短縮できるという。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
@@ -595,11 +600,6 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://monoque.jp/news/df64504f0b277669c6801256372f6da0910aa145/": {
-   "desc": "（一社）日本電機工業会（ JEMA 、楠見雄規会長）は 11 月 19 日、電気機器の 2026 年度上期実績と下期の見通しを発表した。重電機器の上期国内生産額は 1 兆 9604 億円で、前年同期比 12 ・ 4% 増だった。",
-   "img": "https://monoque.jp/assets/images/favicon.png",
-   "tries": 0
-  },
   "https://monoque.jp/news/e02e1c1c928109c3420b748a29250395aee74f93/": {
    "desc": "ヤマザキマザックは 11 月 25 日から 3 日間、美濃加茂製作所で自社展「 DISCOVER2026 」を開催した。新製品 4 台を含む 30 台の工作機械を展示。 AI エージェントを活用し、自社ソフトの機能を拡充する提案も行われた。",
    "img": "https://monoque.jp/assets/images/favicon.png",
@@ -608,11 +608,6 @@
   "https://monoque.jp/news/e6a0239b9e72fbff19cface1f5ef6408c7fe4697/": {
    "desc": "Mujin は 12 月 18 日、米 Tesla や米 Symbotic の元幹部ジェフ・エバンソン（ Jeff Evanson ）氏がグローバル最高財務責任者（ CFO ）に就任したと発表した。財務戦略や IR を統括し、米国を中心とするグローバル資本市場へのアクセス強化を主導する。",
    "img": "https://monoque.jp/assets/images/favicon.png",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51118": {
-   "desc": "ＵＢＥは米国で高機能ポリウレタンの原料として使用されるポリオールの一種であるポリカーボネートジオール（ＰＣＤ）の製造設備を新設する。新設備の生産能力は年４０００トンで、２０２８年度内の商業運転開始を予...",
-   "img": "https://images.newswitch.jp/images/9fc71a46-670c-411d-aad2-b491ab1cb4e1.png",
    "tries": 0
   },
   "https://newswitch.jp/p/51119": {
@@ -859,13 +854,17 @@
    "desc": "三井不動産と竹中工務店は２３日、東京・日本橋で開発を進める国内最大級・最高層の木造賃貸オフィスビル「日本橋本町三井ビルディング ＆ｆｏｒｅｓｔ」を報道陣に公開した。地上１８階、高さ約８４メートル、延べ...",
    "img": "https://images.newswitch.jp/images/a340cc77-55d1-470c-aed9-3a166ba564d6.jpg",
    "tries": 0
+  },
+  "https://newswitch.jp/p/51205": {
+   "desc": "三菱電機広報部長・高橋真倫子氏 「処事光明」発信の土台に 三菱電機は総合電機メーカーとして人工衛星から家電まで手がける。人々の生活を幅広く支えており、誠実な社風が根付いている。４月には新理念を制定して...",
+   "img": "https://images.newswitch.jp/images/4d8548db-fddf-4c1c-a956-457ba090ffe3.jpg",
+   "tries": 0
   }
  },
  "bijutsutecho": {},
  "fashionpost": {},
  "monoque": {},
  "newswitch": {
-  "https://newswitch.jp/p/51118": "2026-12-20T11:17:10.743145+09:00",
   "https://newswitch.jp/p/51119": "2026-12-21T12:17:10.646656+09:00",
   "https://newswitch.jp/p/51132": "2026-12-20T14:04:52.864792+09:00",
   "https://newswitch.jp/p/51138": "2026-12-21T06:17:08.061311+09:00",
@@ -914,7 +913,8 @@
   "https://newswitch.jp/p/51200": "2026-12-25T06:17:09.684285+09:00",
   "https://newswitch.jp/p/51201": "2026-12-25T06:17:09.684285+09:00",
   "https://newswitch.jp/p/51202": "2026-12-25T06:17:09.684285+09:00",
-  "https://newswitch.jp/p/51204": "2026-12-25T06:17:09.684285+09:00"
+  "https://newswitch.jp/p/51204": "2026-12-25T06:17:09.684285+09:00",
+  "https://newswitch.jp/p/51205": "2026-12-25T09:17:09.690638+09:00"
  },
  "uomo": {}
 }

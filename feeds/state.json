@@ -45,14 +45,19 @@
    "img": "https://bt.imgix.net/magazine/33470/main/1797413555830_4ad5f0a02a590a546f9956b7d8afc2f6.jpg?v=27&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/exhibition/33475": {
-   "desc": "今週閉幕する／開幕した展覧会のなかから、とくに注目したいものをピックアップしてお届け。なお、最新情報は各館公式サイトを参照してほしい。",
-   "img": "https://bt.imgix.net/magazine/33475/main/1797494082752_fe7f805e82f0514bbcbb4d8554a48e23.jpg?v=29&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/exhibition/33477": {
    "desc": "2027年2月、京都駅東南部エリアに開業する体験型アートセンター「スーパーブルー 京都」。そのオープニング展「ジェームズ・タレル：Blue Sea Sky」の詳細が発表された。初期…",
    "img": "https://bt.imgix.net/magazine/33477/main/1797481121671_9b8a71e9f3f30b8f0d78f0ea2dd29314.jpg?v=5&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/exhibition/33478": {
+   "desc": "大阪中之島美術館が、2027年度より同館のコレクションを紹介する新展覧会シリーズ「NAKKAセレクト」をスタートする。年2回の開催を予定しており、2027年は夏と冬にそれぞれテーマ…",
+   "img": "https://bt.imgix.net/magazine/33478/main/1797484058154_8a132240bce481344445bfa4f33c4de3.png?v=5&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/exhibition/33483": {
+   "desc": "東京・広尾の山種美術館で、開館60周年記念特別展「速水御舟 ―炎舞から名樹散椿へ―」が開催される。会期は2027年3月20日〜5月16日。",
+   "img": "https://bt.imgix.net/magazine/33483/main/1798159815951_8188039a9855109a5b79d364780b9380.jpg?v=16&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/exhibition/33487": {
@@ -85,6 +90,11 @@
    "img": "https://bt.imgix.net/magazine/33512/main/1797990773757_179df6493c4761b0eb882f8f42b47627.jpg?v=17&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
+  "https://bijutsutecho.com/magazine/news/exhibition/33522": {
+   "desc": "今週閉幕する／開幕した展覧会のなかから、とくに注目したいものをピックアップしてお届け。なお、最新情報は各館公式サイトを参照してほしい。",
+   "img": "https://bt.imgix.net/magazine/33522/main/1798092733720_26d861440930d3bf16e901430215d66b.jpg?v=10&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
   "https://bijutsutecho.com/magazine/news/exhibition/33524": {
    "desc": "東京・上野の東京国立博物館で特別展「横尾忠則 生老病死・異」が開催される。会期は2027年4月20日〜7月4日。",
    "img": "https://bt.imgix.net/magazine/33524/main/1798101340557_a5f221902cea0357123e18bfc80124ed.jpg?v=7&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -110,11 +120,6 @@
    "img": "https://bt.imgix.net/magazine/33510/main/1797913582525_e8b07b6952049b488df3409d787ed64d.jpg?v=4&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/market/33439": {
-   "desc": "毎日オークションとSBIアートオークションが、2027年4月1日付でオークション事業を統合。新会社「SBI毎日オークション株式会社」（サービス名称：MSBIオークション）として事業…",
-   "img": "https://bt.imgix.net/magazine/33439/main/1796788566815_73d97074daf3da5f6dac90c96342ee68.jpg?v=3&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/market/33458": {
    "desc": "12月11日、フランス・パリで行われたオークションで、葛飾北斎の《冨嶽三十六景 神奈川沖浪裏》が274万3280ユーロ（約4億7700万円）で落札され、日本の版画作品として世界最高…",
    "img": "https://bt.imgix.net/magazine/33458/main/1797223359608_8489cb7ac8049b5ac8fd230fea41d760.jpg?v=7&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -128,11 +133,6 @@
   "https://bijutsutecho.com/magazine/news/market/33484": {
    "desc": "サザビーズが2026年の年間業績の見通しを発表した。世界全体の売上高は前年比36パーセント増の97億ドル（約1兆5700億円）となる見込み。大型コレクションの出品が売上高を押し上げ…",
    "img": "https://bt.imgix.net/magazine/33484/main/1797554085358_1499203b8e716136ff29caa81dc2eb66.jpg?v=7&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/promotion/33401": {
-   "desc": "富山県美術館が3年に一度開催する国際公募ポスター展「第15回世界ポスタートリエンナーレトヤマ 2027（IPT2027）」の作品募集が、2027年1月14日〜3月12日に行われる。…",
-   "img": "https://bt.imgix.net/magazine/33401/main/1796023761292_b3df76e894006c30c1b522dc38667723.png?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/report/33272": {

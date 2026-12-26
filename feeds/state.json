@@ -620,11 +620,6 @@
    "img": "https://images.newswitch.jp/images/f0c3a467-fa34-48a9-aa84-07146f3c9568.jpg",
    "tries": 0
   },
-  "https://newswitch.jp/p/51143": {
-   "desc": "慶応義塾大学医学部循環器内科の家田真樹教授、貞広威太郎専任講師らは、東京大学、筑波大学、京都大学と共同で、マウス体内で多能性幹細胞から機能的な心臓を丸ごと作製することに成功した。「胚盤胞補完」技術を用...",
-   "img": "https://images.newswitch.jp/images/806124a4-fdba-4c7f-9210-924e2402d4b5.jpg",
-   "tries": 0
-  },
   "https://newswitch.jp/p/51151": {
    "desc": "街乗りや旅にいいサイズ感 トイファクトリー（岐阜県可児市、藤井昭文社長）の新型キャンピングカー「ポルタ・ジェノヴァ」の販売が好調だ。７月に発売した後の初月の受注台数は同社で過去最...",
    "img": "https://images.newswitch.jp/images/8c669680-136b-45d9-a6b2-eac0ae76847d.jpg",
@@ -835,6 +830,11 @@
    "img": "https://images.newswitch.jp/images/4d8548db-fddf-4c1c-a956-457ba090ffe3.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/51206": {
+   "desc": "互いに尊重する社会へ 食品メーカーがＤＥ＆Ｉ（多様性・公平性・包摂性）に取り組んでいる。自社製品の改良や社外との交流を通じ、障がいの有無を問わず多様な人材が不自由を乗り越え、互いに尊重しながら過ごせる...",
+   "img": "https://images.newswitch.jp/images/bbee54ba-0ddc-4aca-8e54-f5c8a4304d74.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/51207": {
    "desc": "グンゼは半導体製造工程のテープ基材に使われるオレフィンシートの年間生産能力を現状比２・２―２・５倍の最大２５００トンに増強する。同シートを生産する守山工場（滋賀県守山市）に４０億円弱を投じて、別製品を...",
    "img": "https://images.newswitch.jp/images/022f9f9a-372b-4921-80ac-32cf2d0f0653.jpg",
@@ -867,7 +867,6 @@
  "newswitch": {
   "https://newswitch.jp/p/51137": "2026-12-26T06:17:08.219593+09:00",
   "https://newswitch.jp/p/51142": "2026-12-21T16:17:11.680482+09:00",
-  "https://newswitch.jp/p/51143": "2026-12-21T12:17:10.646656+09:00",
   "https://newswitch.jp/p/51151": "2026-12-22T06:17:10.421010+09:00",
   "https://newswitch.jp/p/51152": "2026-12-22T06:17:10.421010+09:00",
   "https://newswitch.jp/p/51153": "2026-12-22T06:17:10.421010+09:00",
@@ -910,6 +909,7 @@
   "https://newswitch.jp/p/51203": "2026-12-25T16:17:10.359634+09:00",
   "https://newswitch.jp/p/51204": "2026-12-25T06:17:09.684285+09:00",
   "https://newswitch.jp/p/51205": "2026-12-25T09:17:09.690638+09:00",
+  "https://newswitch.jp/p/51206": "2026-12-26T14:17:08.373709+09:00",
   "https://newswitch.jp/p/51207": "2026-12-26T06:17:08.219593+09:00",
   "https://newswitch.jp/p/51208": "2026-12-26T06:17:08.219593+09:00",
   "https://newswitch.jp/p/51209": "2026-12-26T06:17:08.219593+09:00",

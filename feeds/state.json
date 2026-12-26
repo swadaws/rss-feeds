@@ -15,11 +15,6 @@
    "img": "https://bt.imgix.net/magazine/33440/main/1796831163973_dc7612595616f88f733d4d8ae78d69d8.jpg?v=42&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/exhibition/33444": {
-   "desc": "京都芸術センターで、写真家・アーティストの金サジが企画する展覧会「サハリンアンソロジー」が開催される。日本、朝鮮半島、ロシアの歴史と文化が交差するサハリンを舞台に、写真や映像、音声…",
-   "img": "https://bt.imgix.net/magazine/33444/main/1796876497153_ea8a186ff17b4333031f770d02bef49d.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/exhibition/33449": {
    "desc": "フィンセント・ファン・ゴッホの晩年の画業に焦点を当てる「大ゴッホ展 アルルの跳ね橋」が2027年2月から28年1月にかけて、神戸市立博物館、福島県立美術館、上野の森美術館の各館で開…",
    "img": "https://bt.imgix.net/magazine/33449/main/1796956358478_c9490df0c44094d39b31406a59c3d956.jpg?v=22&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -110,6 +105,11 @@
    "img": "https://bt.imgix.net/magazine/33524/main/1798101340557_a5f221902cea0357123e18bfc80124ed.jpg?v=7&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
+  "https://bijutsutecho.com/magazine/news/exhibition/33527": {
+   "desc": "アメリカ・ロサンゼルスのハマー美術館のコレクションを紹介する展覧会が、東京都美術館で開催される。レンブラント、モネ、ゴッホらの作品約70点を通じ、創設者アーマンド・ハマーの美術品収…",
+   "img": "https://bt.imgix.net/magazine/33527/main/1798106526195_a1acb19fa144efcfdd8b9b318e7362be.jpg?v=12&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
   "https://bijutsutecho.com/magazine/news/headline/33454": {
    "desc": "イギリスを代表する現代美術賞「ターナー賞」の2026年の受賞者が発表され、人種や階級、男性性などをテーマに制作するシメオン・バークレーが選ばれた。脱工業化が進んだイングランド北部で…",
    "img": "https://bt.imgix.net/magazine/33454/main/1797211880907_425422972fe35349256197bbd3711d4f.jpg?v=9&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -138,6 +138,11 @@
   "https://bijutsutecho.com/magazine/news/market/33460": {
    "desc": "クリスティーズが2026年の年間業績の見通しを発表した。世界全体の売上高は前年比38パーセント増の85億ドル（約1兆3700億円）となる見込み。大型コレクションのオークションが売上…",
    "img": "https://bt.imgix.net/magazine/33460/main/1797239270982_bee260059bcf8fd239f4c77f2b8b0800.jpg?v=5&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/market/33484": {
+   "desc": "サザビーズが2026年の年間業績の見通しを発表した。世界全体の売上高は前年比36パーセント増の97億ドル（約1兆5700億円）となる見込み。大型コレクションの出品が売上高を押し上げ…",
+   "img": "https://bt.imgix.net/magazine/33484/main/1797554085358_1499203b8e716136ff29caa81dc2eb66.jpg?v=7&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/report/33272": {
@@ -183,11 +188,6 @@
   "https://bijutsutecho.com/magazine/news/report/33489": {
    "desc": "東京・六本木の21_21 DESIGN SIGHTギャラリー3で、奥能登のやきものの魅力とつくり手たちの現在を紹介する展覧会「珠洲（すず）のこと ―中世・奥能登のやきもの」が開幕し…",
    "img": "https://bt.imgix.net/magazine/33489/main/1797578119328_01d2587b3fa35ce93ec0f3a47ada463b.jpg?v=23&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/report/33497": {
-   "desc": "AI（人工知能）をめぐる諸問題をアジアの視点から考察する展覧会「AI for All アジアから問い直す社会と芸術」が、東京大学駒場博物館で開幕した。国内外の12組のアーティストが…",
-   "img": "https://bt.imgix.net/magazine/33497/main/1797686267799_c7f3fe2b3ec13afb4a58711e0b5a9599.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://fashionpost.jp/news/408705": {
@@ -615,34 +615,9 @@
    "img": "https://images.newswitch.jp/images/5c1be827-911d-4281-900d-4afb824b3bb3.jpg",
    "tries": 0
   },
-  "https://newswitch.jp/p/51142": {
-   "desc": "三菱ケミカルは１７日、日本製鋼所と協力し、「低圧酸性アモノサーマル技術」を用いた低欠陥な６インチ窒化ガリウム（ＧａＮ）基板を開発したと発表した。ＧａＮは、低オン抵抗と高速スイッチングを両立し、電力損失...",
-   "img": "https://images.newswitch.jp/images/f0c3a467-fa34-48a9-aa84-07146f3c9568.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51151": {
-   "desc": "街乗りや旅にいいサイズ感 トイファクトリー（岐阜県可児市、藤井昭文社長）の新型キャンピングカー「ポルタ・ジェノヴァ」の販売が好調だ。７月に発売した後の初月の受注台数は同社で過去最...",
-   "img": "https://images.newswitch.jp/images/8c669680-136b-45d9-a6b2-eac0ae76847d.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51152": {
-   "desc": "防衛省は２０２７―３１年度の防衛力整備計画を策定した。５年間の防衛費の総額は６６兆３０００億円と、現行計画の４３兆円から約１・５倍に増加。ＡＩ（人工知能）・指揮統制・通信・インテリジェンスと無人アセッ...",
-   "img": "https://images.newswitch.jp/images/8890d4e9-bce3-4b83-9092-855ee697c08f.jpg",
-   "tries": 0
-  },
   "https://newswitch.jp/p/51153": {
    "desc": "２０２７年度の与党税制改正大綱がまとまった。焦点だった中小企業関連の租税特別措置（租特）の見直しでは、即時廃止こそ見送られたものの軒並み規模縮小が決まり、産業界にとっては苦い結末となった。一方では事業...",
    "img": "https://images.newswitch.jp/images/cebe5ba0-94dd-4398-81ad-e49a58b7e041.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51154": {
-   "desc": "ニデックは子会社のニデックインスツルメンツ（長野県下諏訪町）が製造した冷蔵庫製氷機用給水ポンプの一部部品が、食品衛生法の材質規格に適合していなかったと明らかにした。樹脂製ギアから基準値を超えるビスフェ...",
-   "img": "https://images.newswitch.jp/images/fd4aca8e-4ad4-457e-aa3e-4669b0d11950.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51155": {
-   "desc": "セイコーウオッチは米メジャーリーガーの大谷翔平選手に贈呈した機械式腕時計「Ｓｅｉｋｏ Ｓｔａｒ Ｔｉｍｅ（セイコースタータイム）」のデザインを基にした限定モデル「同 “Ｔｈｅ Ｍｏｍｅｎｔ”」を２０２７...",
-   "img": "https://images.newswitch.jp/images/ca3c90ad-de44-4a27-befc-ff49d2c6a6fc.jpg",
    "tries": 0
   },
   "https://newswitch.jp/p/51156": {
@@ -859,6 +834,31 @@
    "desc": "中小企業の採用支援を行うユウミ（長野県諏訪市、小口正史代表取締役）は、設立当初から全社員を対象にフルリモート・フルフレックス制度を導入し、育児と仕事を両立できる環境を整えている。子育て中の女性社員は、...",
    "img": "https://images.newswitch.jp/images/050039f0-6731-4d84-98b2-17b6f7d55cbe.jpg",
    "tries": 0
+  },
+  "https://newswitch.jp/p/51212": {
+   "desc": "開発モデル 企業に提供 経済産業省はＡＩ（人工知能）がロボットや機器を自律的に制御・駆動する日本発の「フィジカルＡＩ」の実現に向けて、２０２６年度に「フロンティアプロジェクト」を始...",
+   "img": "https://images.newswitch.jp/images/1ed764d3-323a-47fb-86c9-ed9e8f31aa0b.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51214": {
+   "desc": "東北大学と三井不動産は１６日、都内最大級のオープンユース型の半導体共用施設「μＳＩＣ ＴＯＫＹＯ（ミュージック・トーキョー）」を２０２７年夏に開設すると発表した。アクセスの良さを生かし、半導体企業や半...",
+   "img": "https://images.newswitch.jp/images/b4999c3a-9a30-4137-bcc5-589c3e6e76ba.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51215": {
+   "desc": "東京モノレール（東京都港区、宮田久嗣社長）は、２０２７年３月１３日から、ＱＲコード（２次元コード）を使った乗車券サービスを開始する。自動券売機で販売する普通乗車券や企画乗車券などをＱＲコード方式に切り...",
+   "img": "https://images.newswitch.jp/images/4e33585f-976f-456e-9a07-4ddc0d977ebd.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51216": {
+   "desc": "長州産業（山口県山陽小野田市、岡本晋社長）は、太陽光パネルの新工場「東日本工場」の開所式を福島県楢葉町で開いた（写真）。生産能力は発電量換算で年２００メガワット（メガは１００万）。産業用太陽光パネルの...",
+   "img": "https://images.newswitch.jp/images/0d77989c-e73f-4587-ab72-f2684c022f79.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51217": {
+   "desc": "バッグや革製品の製造販売を手がけるイマイ（大阪府東大阪市、今井康之代表取締役）。近年は愛犬と飼い主がおそろいで身に着けられるペット関連用品が好調に推移しており、購入数は２０２５年１１月から２６年１０月...",
+   "img": "https://images.newswitch.jp/images/f8644f4a-0449-4d0c-a0ef-fcf3cf7652ed.jpg",
+   "tries": 0
   }
  },
  "bijutsutecho": {},
@@ -866,12 +866,7 @@
  "monoque": {},
  "newswitch": {
   "https://newswitch.jp/p/51137": "2026-12-26T06:17:08.219593+09:00",
-  "https://newswitch.jp/p/51142": "2026-12-21T16:17:11.680482+09:00",
-  "https://newswitch.jp/p/51151": "2026-12-22T06:17:10.421010+09:00",
-  "https://newswitch.jp/p/51152": "2026-12-22T06:17:10.421010+09:00",
   "https://newswitch.jp/p/51153": "2026-12-22T06:17:10.421010+09:00",
-  "https://newswitch.jp/p/51154": "2026-12-22T06:17:10.421010+09:00",
-  "https://newswitch.jp/p/51155": "2026-12-22T06:17:10.421010+09:00",
   "https://newswitch.jp/p/51156": "2026-12-22T06:17:10.421010+09:00",
   "https://newswitch.jp/p/51157": "2026-12-22T12:17:10.031736+09:00",
   "https://newswitch.jp/p/51158": "2026-12-22T06:17:10.421010+09:00",
@@ -914,7 +909,12 @@
   "https://newswitch.jp/p/51208": "2026-12-26T06:17:08.219593+09:00",
   "https://newswitch.jp/p/51209": "2026-12-26T06:17:08.219593+09:00",
   "https://newswitch.jp/p/51210": "2026-12-26T06:17:08.219593+09:00",
-  "https://newswitch.jp/p/51211": "2026-12-26T06:17:08.219593+09:00"
+  "https://newswitch.jp/p/51211": "2026-12-26T06:17:08.219593+09:00",
+  "https://newswitch.jp/p/51212": "2026-12-27T06:17:11.177617+09:00",
+  "https://newswitch.jp/p/51214": "2026-12-27T06:17:11.177617+09:00",
+  "https://newswitch.jp/p/51215": "2026-12-27T06:17:11.177617+09:00",
+  "https://newswitch.jp/p/51216": "2026-12-27T06:17:11.177617+09:00",
+  "https://newswitch.jp/p/51217": "2026-12-27T06:17:11.177617+09:00"
  },
  "uomo": {}
 }

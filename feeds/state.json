@@ -55,6 +55,11 @@
    "img": "https://bt.imgix.net/magazine/33483/main/1798159815951_8188039a9855109a5b79d364780b9380.jpg?v=16&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
+  "https://bijutsutecho.com/magazine/news/exhibition/33487": {
+   "desc": "建築家・伊東豊雄が設計し、妹島和世が設計を担当した住宅建築「花小金井の家」（東京都小平市）が、2027年1月15日〜3月21日に特別公開される。伊東の初期の住宅作品を紹介する資料展…",
+   "img": "https://bt.imgix.net/magazine/33487/main/1797568913657_b4742930a6254fa04ce94aba91517932.jpg?v=2&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
   "https://bijutsutecho.com/magazine/news/exhibition/33502": {
    "desc": "東京・竹橋の東京国立近代美術館で、「斬新！ 速水御舟」展が開催される。会期は2027年3月19日〜5月9日。",
    "img": "https://bt.imgix.net/magazine/33502/main/1797825415388_2783228b2d95237c83ff0eb74abe5dab.jpg?v=21&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -140,11 +145,6 @@
    "img": "https://bt.imgix.net/magazine/33484/main/1797554085358_1499203b8e716136ff29caa81dc2eb66.jpg?v=7&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/report/33272": {
-   "desc": "大阪・吹田の国立民族学博物館で、特別展・令和8年度アイヌ工芸品展「沙流川（さるがわ）に生きる ──サルンクㇽの近代 Nupursar kotan ta: sinrit orwano…",
-   "img": "https://bt.imgix.net/magazine/33272/main/1793346187755_1a2d87dd284059a0260c4bbdcd2f2a39.jpg?v=50&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/report/33423": {
    "desc": "青森県弘前市の弘前れんが倉庫美術館で、「⼤正⇄令和アヴァンギャルド展」が開幕した。会期は2027年5月16日まで。会場の様子をレポートする。",
    "img": "https://bt.imgix.net/magazine/33423/main/1797043760479_9f354c68cc5e3865b11a06eb75690350.jpg?v=48&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -180,14 +180,14 @@
    "img": "https://bt.imgix.net/magazine/33476/main/1797478412524_b5f6809ab2434da4d2449419c7ba35ab.jpg?v=8&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://bijutsutecho.com/magazine/news/report/33489": {
-   "desc": "東京・六本木の21_21 DESIGN SIGHTギャラリー3で、奥能登のやきものの魅力とつくり手たちの現在を紹介する展覧会「珠洲（すず）のこと ―中世・奥能登のやきもの」が開幕し…",
-   "img": "https://bt.imgix.net/magazine/33489/main/1797578119328_01d2587b3fa35ce93ec0f3a47ada463b.jpg?v=23&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/report/33497": {
    "desc": "AI（人工知能）をめぐる諸問題をアジアの視点から考察する展覧会「AI for All アジアから問い直す社会と芸術」が、東京大学駒場博物館で開幕した。国内外の12組のアーティストが…",
    "img": "https://bt.imgix.net/magazine/33497/main/1797686267799_c7f3fe2b3ec13afb4a58711e0b5a9599.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/report/33516": {
+   "desc": "2026年は、ポーランドを代表する映画監督アンジェイ・ワイダの生誕100周年、没後10年にあたる。ワイダをはじめ、ロマン・ポランスキーやクシシュトフ・キェシロフスキら、世界の映画史…",
+   "img": "https://bt.imgix.net/magazine/33516/main/1798054637139_84b09cd3b523d39924e2565cc2359bde.jpg?v=13&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://fashionpost.jp/news/408705": {

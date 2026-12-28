@@ -1,18 +1,8 @@
 {
  "__enrich__": {
-  "https://bijutsutecho.com/magazine/news/exhibition/33321": {
-   "desc": "東京・上野の東京国立博物館 平成館で、智証大師諡号1100年記念 特別展「国宝 三井寺のすべて」が開催される。会期は2027年4月20日〜6月13日。",
-   "img": "https://bt.imgix.net/magazine/33321/main/1794362764326_821b1c76c2dd111436569cf7c6c0ac41.jpg?v=25&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
   "https://bijutsutecho.com/magazine/news/exhibition/33437": {
    "desc": "京都・東山の京都国立博物館で、特別展「大狩野派」が開催される。会期は2部制となっており、第1部は2027年4月20日～5月30日、第2部は6月8日～7月19日。",
    "img": "https://bt.imgix.net/magazine/33437/main/1797843061597_6037f345e43f35fec6dc37e651508593.jpg?v=15&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-   "tries": 0
-  },
-  "https://bijutsutecho.com/magazine/news/exhibition/33449": {
-   "desc": "フィンセント・ファン・ゴッホの晩年の画業に焦点を当てる「大ゴッホ展 アルルの跳ね橋」が2027年2月から28年1月にかけて、神戸市立博物館、福島県立美術館、上野の森美術館の各館で開…",
-   "img": "https://bt.imgix.net/magazine/33449/main/1796956358478_c9490df0c44094d39b31406a59c3d956.jpg?v=22&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://bijutsutecho.com/magazine/news/exhibition/33452": {
@@ -180,6 +170,11 @@
    "img": "https://bt.imgix.net/magazine/33476/main/1797478412524_b5f6809ab2434da4d2449419c7ba35ab.jpg?v=8&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
+  "https://bijutsutecho.com/magazine/news/report/33489": {
+   "desc": "東京・六本木の21_21 DESIGN SIGHTギャラリー3で、奥能登のやきものの魅力とつくり手たちの現在を紹介する展覧会「珠洲（すず）のこと ―中世・奥能登のやきもの」が開幕し…",
+   "img": "https://bt.imgix.net/magazine/33489/main/1797578119328_01d2587b3fa35ce93ec0f3a47ada463b.jpg?v=26&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
   "https://bijutsutecho.com/magazine/news/report/33497": {
    "desc": "AI（人工知能）をめぐる諸問題をアジアの視点から考察する展覧会「AI for All アジアから問い直す社会と芸術」が、東京大学駒場博物館で開幕した。国内外の12組のアーティストが…",
    "img": "https://bt.imgix.net/magazine/33497/main/1797686267799_c7f3fe2b3ec13afb4a58711e0b5a9599.jpg?v=6&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
@@ -188,6 +183,11 @@
   "https://bijutsutecho.com/magazine/news/report/33516": {
    "desc": "2026年は、ポーランドを代表する映画監督アンジェイ・ワイダの生誕100周年、没後10年にあたる。ワイダをはじめ、ロマン・ポランスキーやクシシュトフ・キェシロフスキら、世界の映画史…",
    "img": "https://bt.imgix.net/magazine/33516/main/1798054637139_84b09cd3b523d39924e2565cc2359bde.jpg?v=13&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+   "tries": 0
+  },
+  "https://bijutsutecho.com/magazine/news/report/33526": {
+   "desc": "アラブ首長国連邦（UAE）の首都・アブダビのサディヤット文化地区に、12月11日、グッゲンハイム・アブダビが開館した。フランク・ゲーリーが設計を手がけた総延べ床面積約8万4000平…",
+   "img": "https://bt.imgix.net/magazine/33526/main/1798382809390_560edb86f22b5c61333f357a0d8ae897.jpg?v=20&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
   "https://fashionpost.jp/news/408705": {

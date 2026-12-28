@@ -535,6 +535,11 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
+  "https://monoque.jp/news/7dbd63d97e70a946f92cbe350b61dbd5ba3f6fd2/": {
+   "desc": "ダイヘンはこのほど、厚板溶接向けデジタルサブマージアーク溶接システム「DIGITAL AUTOMELT（デジタルオートメルト）」シリーズのラインナップに、小型・可搬モデル「SW―41D」を追加し、販売を開始した。デジタル制御型として世界最大クラスとなる溶接電流1500Aの高出力を維持しつつ、従来機（据え置き型）比で本体を約34%軽量化、体積を約10%縮小した。価格は1040万円（税抜）で、年間200式の販売を目指す。",
+   "img": "https://monoque.jp/assets/images/favicon.png",
+   "tries": 0
+  },
   "https://monoque.jp/news/7fd948ec488bd81f5c2064353581e64814f37d06/": {
    "desc": "大阪ラセン管工業（大阪市西淀川区、小泉星児社長）は 11 月 24 日、自社で設計・製造・販売する金属製フレキシブルチューブ「ナノフレックス」が、「最小の金属製フレキシブルチューブ」としてギネス世界記録に認定されたと発表した。内径は 0.9 ㍉メートル（実測値 0 ・ 894 ㍉）で、昨年認定を受けた「マイクロミニフレックス」（内径 1.6 ㍉）の自己記録を塗り替え、 2 年連続で世界一を更新した。",
    "img": "https://monoque.jp/assets/images/favicon.png",
@@ -555,8 +560,8 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://monoque.jp/news/95001f950c14d69c443fbc82a28e0d0eca08b318/": {
-   "desc": "YKK AP は 12 月 25 日、スマートホームの業界標準規格「 Matter 」に対応したスマートホームハブ（ = 写真）を発売する。電気錠付き玄関ドア・引戸「スマートドア」や電動シャッターと接続する中継器で、 Amazon 、 Google 、 Apple のサービスと連携できる。参考価格は 4 万 9000 円（取付費・消費税別）。全国で販売し、 2027 年度に 1 ・ 8 億円の売り上げを目指す。",
+  "https://monoque.jp/news/9323428c139d109f21df07041d2269ce6a8337c8/": {
+   "desc": "サンドビック・コロマントはヘッド交換式ドリル「CoroDrill DE20」を発売した。ドリルヘッドとボディをスクリューとナットによって固定する特許取得済みのロック機構で、大きなトルクと径方向の力を受け止め、ドリルヘッドを正確に位置決めする。まずドリル径18~21.5㍉を展開し、同22~33㍉を2027年に発売予定。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
@@ -582,11 +587,6 @@
   },
   "https://monoque.jp/news/c1b4ec6cb4bd83f8fd40048423fbfdcfa239dff3/": {
    "desc": "シーメンス（独）は 12 月１日（現地時間）、 NVIDIA 、 STULZ と共同で、ハイパースケール AI データセンター向けの包括的な 100MW ブループリント（○○）を策定したと発表した。電力、熱管理、オートメーション、コンピュートを統合したリファレンスアーキテクチャで、 IEC （国際電気標準会議）規格を採用する市場向けに設計。ハイパースケーラーやコロケーション事業者が複数拠点で規模拡大する際、電力 1W あたりのトークン数を最適化しつつ、トークン生成までの時間を短縮できるという。",
-   "img": "https://monoque.jp/assets/images/favicon.png",
-   "tries": 0
-  },
-  "https://monoque.jp/news/c3209ae0cbb65d8a4d1d62cd8f64cae4296a940e/": {
-   "desc": "川崎重工業は 11 月 27 日、ドイツの Beckhoff Automation GmbH & Co. KG （以下、ベッコフ）と、次世代コントローラを核とした柔軟で拡張性の高いロボットシステムの実現に向け、協業で基本合意（ MOU ）した。ドイツ・ニュルンベルクで開催された産業オートメーション展「 SPS 2026 」で締結した。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },

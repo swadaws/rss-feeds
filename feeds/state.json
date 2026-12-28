@@ -515,6 +515,21 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
+  "https://monoque.jp/news/21873a3a78351e11eec9b621cad7c7ded265c12c/": {
+   "desc": "プラント建設の設計ソフト分野でリードする Octave が、日本の建設業界に根深く残る「データのサイロ化」の解消に乗り出した。今年 3 月に計測機器大手 Hexagon からソフトウェア専業として分離・独立した同社（米アラバマ州、日本法人 : 日本インターグラフ）は、設計から施工、運転・保全までを一気通貫でつなぐデータ基盤の国内展開を加速させている。",
+   "img": "https://monoque.jp/assets/images/favicon.png",
+   "tries": 0
+  },
+  "https://monoque.jp/news/22f47b995c04eb6e665c5b2facd054bb6486ee09/": {
+   "desc": null,
+   "img": null,
+   "tries": 1
+  },
+  "https://monoque.jp/news/36abbc4da2141e8d9d1fc3cc28210821a0c2606d/": {
+   "desc": "創業 120 年を目前に控える浜松倉庫が、物流改革を新たなフェーズへ進めた。 2025 年秋に竣工した「都田流通センター 2 期棟」は「 DX×GX 」を掲げる未来型物流拠点。完全空調と BCP 対応を両立した環境配慮型の設計に加えて、ラピュタロボティクスの自在型自動倉庫「ラピュタ ASRS 」などの自動化設備も導入し、持続可能な物流の構築に向け高度な省人化と次世代型オペレーションの確立に乗り出した。",
+   "img": "https://monoque.jp/assets/images/favicon.png",
+   "tries": 0
+  },
   "https://monoque.jp/news/5d22e649463cca2f73bc53f6be64f135b58db59a/": {
    "desc": "オーエスジー（OSG）のグループ会社であるオーエスジーダイヤモンドツール（ODT・滋賀県高島市）は12月4日全体会議を開き、2027年12月完成を目指す新工場計画と、ダイヤモンド切削工具事業の戦略を発表した。26年度はOSG、ODTともに過去最高業績を見込む一方、需要が広がるAIデータセンターや半導体、ロボットなどの微細精密分野へ事業を拡大する。",
    "img": "https://monoque.jp/assets/images/favicon.png",
@@ -522,11 +537,6 @@
   },
   "https://monoque.jp/news/6d601892ff71cc11e8aefd38980491218b9408b6/": {
    "desc": "「 50 年後、足場はないかもしれない」。仮設機材大手のタカミヤで、髙宮一雅社長は時おり社内にそう投げかけるという。本業の足場事業に安住せず、危機感を持って新たな領域を切り開こうという発破だ。同社は今、事業の枠を超えて自動化技術の共同開発を加速させている。足場そのものを不要にする「未来足場」から、トラックへの自動積載ロボット、市販のゲームコントローラーで１人が３台を操る「遠隔フォークリフト」まで、開発の最前線に迫った。",
-   "img": "https://monoque.jp/assets/images/favicon.png",
-   "tries": 0
-  },
-  "https://monoque.jp/news/72d71b9de053fa7cc73ac627a2bd7bb7403a4fb1/": {
-   "desc": "富士ソフト、アドバンテック、オリエンタルモーターの 3 社は、モバイルマニピュレータ（自律移動型作業ロボット）を用いたロボットシステムの構築・検証で協業を始めた。富士ソフトが参画する NEDO の研究開発プロジェクトを起点に、製造・物流現場でのフィジカル AI の社会実装を目指す。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
@@ -565,11 +575,6 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://monoque.jp/news/9a29e11d8276a91aaa2f611e337a2e9e87b4c6f8/": {
-   "desc": "スズキは 11 月 30 日、多目的電動台車「 MITRA （ミトラ、古代インド語で友人）」の事業を開始すると発表した。 50 年以上の実績を持つ電動車いすの「走破性」「耐久性」「コンパクトさ」を生かした共通の「ロボットの足」で、パートナー企業の技術やサービスと組み合わせることで、人手不足に直面する工場や物流、農業などの現場に応じた課題解決策を共創する。 2027 年 2 月に出荷を始める。",
-   "img": "https://monoque.jp/assets/images/favicon.png",
-   "tries": 0
-  },
   "https://monoque.jp/news/a9a877edd2ef037c82ab273bb8564f0db1f2f3c4/": {
    "desc": "オリエンタルモーター（東京都台東区）は、 2027 年 1 月 14 日に大阪市の OMM A ホールで、３月 18 日に愛知県の刈谷市産業振興センターで自社展「オリエンタルモーターフェア 2027 」を開催する。",
    "img": "https://monoque.jp/assets/images/favicon.png",
@@ -597,11 +602,6 @@
   },
   "https://monoque.jp/news/d1cf4f88a029dd04b317cc512e4f5464dfdcad37/": {
    "desc": "育良精機は、自社のファイバーレーザー溶接機「ISK-FLシリーズ」と協働ロボットを組み合わせた自動化システムの提案に力を入れている。ファナック社製の協働ロボット「CRXシリーズ」と組み合わせたシステムで、同社が力を入れてきた「安全性」と協働ロボットならではの操作の「簡単さ」が特徴だ。",
-   "img": "https://monoque.jp/assets/images/favicon.png",
-   "tries": 0
-  },
-  "https://monoque.jp/news/e02e1c1c928109c3420b748a29250395aee74f93/": {
-   "desc": "ヤマザキマザックは 11 月 25 日から 3 日間、美濃加茂製作所で自社展「 DISCOVER2026 」を開催した。新製品 4 台を含む 30 台の工作機械を展示。 AI エージェントを活用し、自社ソフトの機能を拡充する提案も行われた。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
@@ -635,24 +635,19 @@
    "img": "https://images.newswitch.jp/images/e49e6751-0920-4646-ad17-2dbec59feede.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/51163": {
+   "desc": "竹中工務店は既設コンクリートを解体することなく設置でき、補強・増設工事の大幅な省力化を実現するアンカー工法「竹中式あと定着アンカー工法」を開発した。先端に広がりのある拡径定着機構により、短い埋め込み長...",
+   "img": "https://images.newswitch.jp/images/b755d1cc-2ce1-4b75-bfdb-6e3c3d855e13.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/51172": {
    "desc": "「機械設計」は創刊70周年・通巻1000号 日刊工業新聞社が刊行する実務雑誌「機械設計」は、機械系製造業の開発者や設計者、生産技術者に向けて、設計実務や動向把握に役立つ、タイムリーな技術情報を提供しています...",
    "img": "https://images.newswitch.jp/images/832a0a82-25fc-4d3d-b555-806b8772367d.jpg",
    "tries": 0
   },
-  "https://newswitch.jp/p/51175": {
-   "desc": "ＴＯＴＯの田村信也社長が日刊工業新聞社の取材に応じ、半導体市況は今後も好調を維持するとの認識を示した。好調な市況を踏まえ、半導体製造装置向け部品を手がけるセラミック事業の拡大に向け、積極的な設備投資と...",
-   "img": "https://images.newswitch.jp/images/cb91cc9e-11a9-4fda-b6e7-c516c553fc3b.jpg",
-   "tries": 0
-  },
   "https://newswitch.jp/p/51176": {
    "desc": "ロボット業界はＡＩ（人工知能）でロボットを自律制御するフィジカルＡＩの普及が追い風となった。ＡＩ活用の世界的な関心の高まりを受け、半導体や電子機器関連の大規模投資が活発化し、ロボット需要が拡大した。日...",
    "img": "https://images.newswitch.jp/images/ad77e411-147a-4a5c-9eaa-8b2afc0071f1.png",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51177": {
-   "desc": "日立建機はカナダのトロイラス・マイニング・コーポレーションや現地販売代理店のウェイジャックス・コーポレーションと、同国ケベック州の金・銅鉱山プロジェクト向け鉱山機械の供給と長期サポートに関する発注内示...",
-   "img": "https://images.newswitch.jp/images/436417ab-dc6a-4471-819b-6bb94097cf4e.jpg",
    "tries": 0
   },
   "https://newswitch.jp/p/51178": {
@@ -855,6 +850,11 @@
    "img": "https://images.newswitch.jp/images/4efb6091-308b-411d-8cea-bd5c7dd12db6.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/51220": {
+   "desc": "タダノは三菱ふそうトラック・バスの小型電気自動車（ＥＶ）トラック「ｅキャンター」に搭載する電動カーゴクレーンを開発した。２０２７年春の発売を目指す。環境性能に加え、騒音値がモデル作業時で６５デシベルと...",
+   "img": "https://images.newswitch.jp/images/d04e991b-8641-4b2d-9202-36f58acd899b.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/51228": {
    "desc": "ＴＳＵＤＡ ＣＯＮＳＴＲＵＣＴＩＯＮ ＣＯＭＰＡＮＹ（大阪市東淀川区、津田直樹代表取締役）は、施主が工事の一部を担うことで施工費用を抑えるサービス「教えて！工務店」を拡大する。費用を削減できるとして、...",
    "img": "https://images.newswitch.jp/images/c717954e-e19c-4e4a-980b-3ca44e5c72c1.png",
@@ -870,10 +870,9 @@
   "https://newswitch.jp/p/51160": "2026-12-28T06:17:09.285540+09:00",
   "https://newswitch.jp/p/51161": "2026-12-28T06:17:09.285540+09:00",
   "https://newswitch.jp/p/51162": "2026-12-28T06:17:09.285540+09:00",
+  "https://newswitch.jp/p/51163": "2026-12-28T14:17:07.987655+09:00",
   "https://newswitch.jp/p/51172": "2026-12-23T12:17:08.798700+09:00",
-  "https://newswitch.jp/p/51175": "2026-12-23T10:17:11.378866+09:00",
   "https://newswitch.jp/p/51176": "2026-12-23T10:17:11.378866+09:00",
-  "https://newswitch.jp/p/51177": "2026-12-23T10:17:11.378866+09:00",
   "https://newswitch.jp/p/51178": "2026-12-23T10:17:11.378866+09:00",
   "https://newswitch.jp/p/51179": "2026-12-23T10:17:11.378866+09:00",
   "https://newswitch.jp/p/51180": "2026-12-23T10:17:11.378866+09:00",
@@ -914,6 +913,7 @@
   "https://newswitch.jp/p/51217": "2026-12-27T06:17:11.177617+09:00",
   "https://newswitch.jp/p/51218": "2026-12-28T06:17:09.285540+09:00",
   "https://newswitch.jp/p/51219": "2026-12-28T06:17:09.285540+09:00",
+  "https://newswitch.jp/p/51220": "2026-12-28T14:17:07.987655+09:00",
   "https://newswitch.jp/p/51228": "2026-12-28T11:17:07.977126+09:00"
  },
  "uomo": {}

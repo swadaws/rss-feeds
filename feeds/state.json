@@ -565,11 +565,6 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://monoque.jp/news/8312b8b72dfd5158abb7cc9fe997c3dc91b202ac/": {
-   "desc": "髙丸工業は 10 月 30 日、独自開発した遠隔溶接ロボットシステム「 WELDEMOTO （ウェルデモート）」を使い、横浜市の就労継続支援 B 型事業所「テクノベース」の利用者が約 400 ㌔離れた同社西宮工場のロボットを遠隔操作して大型部品を溶接する様子を公開した。髙丸泰幸専務は「当社のツールを使うことで、就労機会に恵まれなかった人が自由に働ける環境になれば」と力を込める。",
-   "img": "https://monoque.jp/assets/images/favicon.png",
-   "tries": 0
-  },
   "https://monoque.jp/news/8ab7df04ab63df72be7eb14d782e20fb8a045387/": {
    "desc": "エンシュウは JIMTOF2026 において、「変革、伴走」をテーマに掲げブースを出展。従来の「工作機械を売るだけ」のビジネスモデルから脱却し、センシング技術による予知保全、ロボットを活用した工場内物流の自働化、さらには保全ナレッジの AI 活用まで、顧客の生産ライン全体の最適化に寄り添う「モノづくりインテグレーション」を強く打ち出した。",
    "img": "https://monoque.jp/assets/images/favicon.png",
@@ -582,6 +577,11 @@
   },
   "https://monoque.jp/news/9323428c139d109f21df07041d2269ce6a8337c8/": {
    "desc": "サンドビック・コロマントはヘッド交換式ドリル「CoroDrill DE20」を発売した。ドリルヘッドとボディをスクリューとナットによって固定する特許取得済みのロック機構で、大きなトルクと径方向の力を受け止め、ドリルヘッドを正確に位置決めする。まずドリル径18~21.5㍉を展開し、同22~33㍉を2027年に発売予定。",
+   "img": "https://monoque.jp/assets/images/favicon.png",
+   "tries": 0
+  },
+  "https://monoque.jp/news/9ed8a24dedd18a0881d23984e9bb604d0ebcf1b9/": {
+   "desc": "アマダと日立製作所は11月26日、AIエージェントとフィジカルAIの実装について協業を加速すると発表した。アマダの顧客工場の自律化とアマダの保守サービスの高度化を目指す。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
@@ -620,6 +620,11 @@
    "img": "https://images.newswitch.jp/images/5c1be827-911d-4281-900d-4afb824b3bb3.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/51147": {
+   "desc": "2026年もニュースイッチでは「自動車」に関するニュースを多く配信しました。その中で、反響が大きかった記事３選を紹介します。 3カ月で1万台超受注の快進撃…トヨタ、「bZ4X」の競争力が増している要因 記事は...",
+   "img": "https://images.newswitch.jp/images/3488d862-6f1c-4e36-9fde-003e1303ae76.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/51148": {
    "desc": "2026年もニュースイッチでは「半導体」に関するニュースを多く配信しました。その中で、反響が大きかった記事３選を紹介します。 半導体装置、中国向け現地生産が加速中…変化する「巨大市場」と向き合う 記事は...",
    "img": "https://images.newswitch.jp/images/22a2e87f-3948-4680-ad2b-2bb3c33f7ae7.jpg",
@@ -643,11 +648,6 @@
   "https://newswitch.jp/p/51163": {
    "desc": "竹中工務店は既設コンクリートを解体することなく設置でき、補強・増設工事の大幅な省力化を実現するアンカー工法「竹中式あと定着アンカー工法」を開発した。先端に広がりのある拡径定着機構により、短い埋め込み長...",
    "img": "https://images.newswitch.jp/images/b755d1cc-2ce1-4b75-bfdb-6e3c3d855e13.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51181": {
-   "desc": "イオンは２１日、２０４０年までに最大１０００拠点にペロブスカイト太陽電池の導入を目指すと発表した。グループの大型商業施設、コンビニエンスストアなどさまざまな規模や業態を対象とする。潜在的な需要は約１７...",
-   "img": "https://images.newswitch.jp/images/71f6ca39-7591-4298-98f8-db3031349f26.jpg",
    "tries": 0
   },
   "https://newswitch.jp/p/51182": {
@@ -867,12 +867,12 @@
  "newswitch": {
   "https://newswitch.jp/p/51134": "2026-12-29T06:17:08.011613+09:00",
   "https://newswitch.jp/p/51137": "2026-12-26T06:17:08.219593+09:00",
+  "https://newswitch.jp/p/51147": "2026-12-29T08:17:08.664435+09:00",
   "https://newswitch.jp/p/51148": "2026-12-28T06:17:09.285540+09:00",
   "https://newswitch.jp/p/51160": "2026-12-28T06:17:09.285540+09:00",
   "https://newswitch.jp/p/51161": "2026-12-28T06:17:09.285540+09:00",
   "https://newswitch.jp/p/51162": "2026-12-28T06:17:09.285540+09:00",
   "https://newswitch.jp/p/51163": "2026-12-28T14:17:07.987655+09:00",
-  "https://newswitch.jp/p/51181": "2026-12-23T12:17:08.798700+09:00",
   "https://newswitch.jp/p/51182": "2026-12-23T16:17:08.445352+09:00",
   "https://newswitch.jp/p/51184": "2026-12-24T06:17:09.571079+09:00",
   "https://newswitch.jp/p/51185": "2026-12-24T06:17:09.571079+09:00",

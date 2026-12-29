@@ -555,11 +555,6 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://monoque.jp/news/753ca3e3ce4ae93a3afb313255bf386273231b64/": {
-   "desc": "主要な半導体メーカーで構成する世界半導体市場統計（WSTS）12月1日、今年の世界半導体市場が前年比126.6%増の1兆8032億㌦（158円換算で約286兆円）と、前年の2倍超に拡大するとの予測を発表した。AIデータセンター向け投資の活発化が背景で、6月の前回予測から3000億㌦近く上方修正した。",
-   "img": "https://monoque.jp/assets/images/favicon.png",
-   "tries": 0
-  },
   "https://monoque.jp/news/7dbd63d97e70a946f92cbe350b61dbd5ba3f6fd2/": {
    "desc": "ダイヘンはこのほど、厚板溶接向けデジタルサブマージアーク溶接システム「DIGITAL AUTOMELT（デジタルオートメルト）」シリーズのラインナップに、小型・可搬モデル「SW―41D」を追加し、販売を開始した。デジタル制御型として世界最大クラスとなる溶接電流1500Aの高出力を維持しつつ、従来機（据え置き型）比で本体を約34%軽量化、体積を約10%縮小した。価格は1040万円（税抜）で、年間200式の販売を目指す。",
    "img": "https://monoque.jp/assets/images/favicon.png",
@@ -585,8 +580,8 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
-  "https://monoque.jp/news/a9a877edd2ef037c82ab273bb8564f0db1f2f3c4/": {
-   "desc": "オリエンタルモーター（東京都台東区）は、 2027 年 1 月 14 日に大阪市の OMM A ホールで、３月 18 日に愛知県の刈谷市産業振興センターで自社展「オリエンタルモーターフェア 2027 」を開催する。",
+  "https://monoque.jp/news/bcc89d044195d59f1518b11317dec6e9b5e0a4b4/": {
+   "desc": "ワルタージャパンはこのほど、モジュール式溝入れ工具システム「WedgeFit G5610―P/G5620―P」と、ヘッド交換式ドリル「Drion・tec E―Peak D5150」用の新交換ヘッド2種を発売した。多様な加工ニーズへの柔軟な対応と、現場の工具在庫・コスト削減を両立する。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
@@ -607,6 +602,11 @@
   },
   "https://monoque.jp/news/d1cf4f88a029dd04b317cc512e4f5464dfdcad37/": {
    "desc": "育良精機は、自社のファイバーレーザー溶接機「ISK-FLシリーズ」と協働ロボットを組み合わせた自動化システムの提案に力を入れている。ファナック社製の協働ロボット「CRXシリーズ」と組み合わせたシステムで、同社が力を入れてきた「安全性」と協働ロボットならではの操作の「簡単さ」が特徴だ。",
+   "img": "https://monoque.jp/assets/images/favicon.png",
+   "tries": 0
+  },
+  "https://monoque.jp/news/f6de4c2a65489dbedc0ebd9a19b9f5f59a4e61de/": {
+   "desc": "三菱地所と（一社）TMIP（Tokyo Marunouchi Innovation Platform）は12月2日、ヒューマノイドロボットを物流施設の荷役作業などに使うことを前提に三菱地所本社（東京都千代田区）で実施している初期検証を報道陣に公開した。三菱地所の吉竹宏樹・物流施設事業部長は「2030年代前半に100台規模での実装を目指す」と言う。",
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },

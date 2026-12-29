@@ -620,6 +620,11 @@
    "img": "https://images.newswitch.jp/images/5c1be827-911d-4281-900d-4afb824b3bb3.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/51146": {
+   "desc": "2026年もニュースイッチでは「テクノロジー」に関するニュースを多く配信しました。その中で、反響が大きかった記事３選を紹介します。 技術力で日本がエネルギー産出国に…トヨタの研究組織が開発する「凧揚げ発...",
+   "img": "https://images.newswitch.jp/images/f9ebc78a-b8e1-4e6e-a31d-907857e18a24.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/51147": {
    "desc": "2026年もニュースイッチでは「自動車」に関するニュースを多く配信しました。その中で、反響が大きかった記事３選を紹介します。 3カ月で1万台超受注の快進撃…トヨタ、「bZ4X」の競争力が増している要因 記事は...",
    "img": "https://images.newswitch.jp/images/3488d862-6f1c-4e36-9fde-003e1303ae76.jpg",
@@ -650,14 +655,9 @@
    "img": "https://images.newswitch.jp/images/b755d1cc-2ce1-4b75-bfdb-6e3c3d855e13.jpg",
    "tries": 0
   },
-  "https://newswitch.jp/p/51184": {
-   "desc": "ダイハツ工業は２２日、軽自動車用ストロングハイブリッドシステムを搭載した新モデルを２０２７年春ごろに発売すると発表した。ストロングハイブリッドはモーター単独で走行可能だが、大型化・複雑化しやすく軽自動...",
-   "img": "https://images.newswitch.jp/images/1be4cd6d-e873-4bd9-a7e7-a04f9441b16a.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51185": {
-   "desc": "ソニーはタムロンに対する買収提案を撤回した。２１日付でタムロンに通知した。ソニーは買収を通じ、カメラ関連事業の強化とタムロンの企業価値向上を狙っていた。ソニーはタムロンとの協議について、企業価値向上に...",
-   "img": "https://images.newswitch.jp/images/1c2869ec-5d18-41be-908a-43b7e0d98360.jpg",
+  "https://newswitch.jp/p/51166": {
+   "desc": "大阪ラセン管工業（大阪市西淀川区、小泉星児社長）の内径０・９ミリメートルの「ナノフレックス」が、世界最小径の金属製フレキシブルチューブのギネス世界記録に認定された。超精密機器や内視鏡など医療機器の革新...",
+   "img": "https://images.newswitch.jp/images/894b69ca-a891-41a9-86c9-926b15f9fcfe.jpg",
    "tries": 0
   },
   "https://newswitch.jp/p/51186": {
@@ -665,34 +665,14 @@
    "img": "https://images.newswitch.jp/images/578decd8-c2f6-441c-adfb-07d91f82ed0e.jpg",
    "tries": 0
   },
-  "https://newswitch.jp/p/51187": {
-   "desc": "明光電子（横浜市港北区、野毛田晃二社長）は、太陽光発電と全固体電池、障害物があっても安定通信が期待できる無線モジュールを組み合わせた「インフラ・防災監視向け通信システム＝写真」を開発した。発電した電気...",
-   "img": "https://images.newswitch.jp/images/39240e9a-8b5f-4bdc-b0e1-db9086ef31a3.jpg",
-   "tries": 0
-  },
   "https://newswitch.jp/p/51188": {
    "desc": "富士フイルムは先端レジストの開発・品質保証設備を増強する。富士フイルムエレクトロニクスマテリアルズの静岡工場（静岡県吉田町）で、ＡｒＦ（フッ化アルゴン）レジストの評価に使用するＡｒＦ液浸露光機などを更...",
    "img": "https://images.newswitch.jp/images/95dde9b6-6d8c-41cc-8968-0dbcbf3f92cd.jpg",
    "tries": 0
   },
-  "https://newswitch.jp/p/51189": {
-   "desc": "ＡＩサーバー向け需要好調 半導体市場における需要拡大を背景に、関連材料を手がける機能化学各社は供給体制の強化を急ぐ。住友ベークライトや日産化学など、中国で供給網を強化する動きも活発...",
-   "img": "https://images.newswitch.jp/images/13188e0e-a343-4945-9186-eff9dafe49e2.png",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51190": {
-   "desc": "海外産供給制限に備え 木造賃貸住宅 拡販弾み 大東建託が国産木材の調達網の拡充を推し進めている。住友林業グループで製材を手がける木環の杜（こわのもり、福島県いわき市）を新たな調達...",
-   "img": "https://images.newswitch.jp/images/51084a91-0b92-47e7-b7c4-a74d54d06d05.jpg",
-   "tries": 0
-  },
   "https://newswitch.jp/p/51191": {
    "desc": "東京大学の広川敦也大学院生と細畠拓也准教授、理化学研究所の山形豊チームディレクターらは、ニッケル・リンメッキシートを塑性加工することに成功した。厚さ３００マイクロメートル（マイクロは１００万分の１）の...",
    "img": "https://images.newswitch.jp/images/3fc317f4-62de-45ac-b6b2-0874be61d365.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51194": {
-   "desc": "日本風力発電協会や太陽光発電協会、日本気候リーダーズ・パートナーシップ（ＪＣＬＰ）、ＳＥＭＩなど企業グループ８団体は１７日、再生可能エネルギーの導入拡大を求める共同声明を発表した。風力発電や太陽光発電...",
-   "img": "https://images.newswitch.jp/images/daf901f5-cfa5-4a32-9fe5-45a45dea084d.jpg",
    "tries": 0
   },
   "https://newswitch.jp/p/51195": {
@@ -859,6 +839,26 @@
    "desc": "ＴＳＵＤＡ ＣＯＮＳＴＲＵＣＴＩＯＮ ＣＯＭＰＡＮＹ（大阪市東淀川区、津田直樹代表取締役）は、施主が工事の一部を担うことで施工費用を抑えるサービス「教えて！工務店」を拡大する。費用を削減できるとして、...",
    "img": "https://images.newswitch.jp/images/c717954e-e19c-4e4a-980b-3ca44e5c72c1.png",
    "tries": 0
+  },
+  "https://newswitch.jp/p/51229": {
+   "desc": "ＳＵＢＡＲＵ（スバル）がスポーツ多目的車（ＳＵＶ）の廉価帯モデルを拡充する。手の届く価格でスバル車の走りを体感できるクルマを提案し、ファンの裾野を広げる。排気量１８００ｃｃ水平対向直噴ターボエンジンを...",
+   "img": "https://images.newswitch.jp/images/b11d495e-9647-4d35-90cb-8061e2e48f4c.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51230": {
+   "desc": "好業績が続く東京エレクトロンでは、半導体製造の後工程向け装置でも引き合いが増している。検査装置のプローバーの需要が旺盛で、生産を担うグループ会社の東京エレクトロンテクノロジーソリューションズ（山梨県韮...",
+   "img": "https://images.newswitch.jp/images/c0e519c7-071f-4ea1-9608-a9ac7b046af7.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51232": {
+   "desc": "太陽光発電の経済メリット追求 中堅・中小企業などが参加する「再エネ１００宣言ＲＥＡｃｔｉｏｎ（アールイーアクション）協議会」の集計によると、２０２５年度時点で参加する１１１社・団体...",
+   "img": "https://images.newswitch.jp/images/6a0a1dec-bfe7-4be5-86d9-05befe8eb6ae.png",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51239": {
+   "desc": "投資ブーム前に学術基盤確立必要 ＡＩ（人工知能）でロボットなどを自律的に動かすフィジカルＡＩの急拡大を受けて、人間が行うフィジカル（身体的）なサービスをＡＩで生成する技術基盤が整いつつある。ロボットの...",
+   "img": "https://images.newswitch.jp/images/b3e58408-87dc-4510-bd72-bd1f45b10092.jpg",
+   "tries": 0
   }
  },
  "bijutsutecho": {},
@@ -867,21 +867,17 @@
  "newswitch": {
   "https://newswitch.jp/p/51134": "2026-12-29T06:17:08.011613+09:00",
   "https://newswitch.jp/p/51137": "2026-12-26T06:17:08.219593+09:00",
+  "https://newswitch.jp/p/51146": "2026-12-30T06:17:09.740386+09:00",
   "https://newswitch.jp/p/51147": "2026-12-29T08:17:08.664435+09:00",
   "https://newswitch.jp/p/51148": "2026-12-28T06:17:09.285540+09:00",
   "https://newswitch.jp/p/51160": "2026-12-28T06:17:09.285540+09:00",
   "https://newswitch.jp/p/51161": "2026-12-28T06:17:09.285540+09:00",
   "https://newswitch.jp/p/51162": "2026-12-28T06:17:09.285540+09:00",
   "https://newswitch.jp/p/51163": "2026-12-28T14:17:07.987655+09:00",
-  "https://newswitch.jp/p/51184": "2026-12-24T06:17:09.571079+09:00",
-  "https://newswitch.jp/p/51185": "2026-12-24T06:17:09.571079+09:00",
+  "https://newswitch.jp/p/51166": "2026-12-30T06:17:09.740386+09:00",
   "https://newswitch.jp/p/51186": "2026-12-24T12:17:10.577839+09:00",
-  "https://newswitch.jp/p/51187": "2026-12-24T06:17:09.571079+09:00",
   "https://newswitch.jp/p/51188": "2026-12-24T12:17:10.577839+09:00",
-  "https://newswitch.jp/p/51189": "2026-12-24T06:17:09.571079+09:00",
-  "https://newswitch.jp/p/51190": "2026-12-24T06:17:09.571079+09:00",
   "https://newswitch.jp/p/51191": "2026-12-24T16:17:07.967937+09:00",
-  "https://newswitch.jp/p/51194": "2026-12-24T06:17:09.571079+09:00",
   "https://newswitch.jp/p/51195": "2026-12-25T06:17:09.684285+09:00",
   "https://newswitch.jp/p/51196": "2026-12-25T06:17:09.684285+09:00",
   "https://newswitch.jp/p/51197": "2026-12-25T12:17:09.722686+09:00",
@@ -914,7 +910,11 @@
   "https://newswitch.jp/p/51224": "2026-12-29T14:17:08.477853+09:00",
   "https://newswitch.jp/p/51226": "2026-12-29T06:17:08.011613+09:00",
   "https://newswitch.jp/p/51227": "2026-12-29T06:17:08.011613+09:00",
-  "https://newswitch.jp/p/51228": "2026-12-28T11:17:07.977126+09:00"
+  "https://newswitch.jp/p/51228": "2026-12-28T11:17:07.977126+09:00",
+  "https://newswitch.jp/p/51229": "2026-12-30T06:17:09.740386+09:00",
+  "https://newswitch.jp/p/51230": "2026-12-30T06:17:09.740386+09:00",
+  "https://newswitch.jp/p/51232": "2026-12-30T06:17:09.740386+09:00",
+  "https://newswitch.jp/p/51239": "2026-12-30T06:17:09.740386+09:00"
  },
  "uomo": {}
 }

@@ -205,11 +205,6 @@
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/26162323/GANNI_SS27_LOOKBOOK_4x5_LOOK_1-1-e1795677840454.jpg",
    "tries": 0
   },
-  "https://fashionpost.jp/news/408845": {
-   "desc": "SPERRY (スペリー) と Colbo (コルボ) の新作コラボレーションモデル「Sperry x Colbo Sirah Loafer」が発表された。クラシックなシルエットと柔らかな履き心地のレザーシューズが2色展開で発売。",
-   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/26180314/106208_LBE_ColboxSperryPocketbook_004_06.jpg",
-   "tries": 0
-  },
   "https://fashionpost.jp/news/408899": {
    "desc": "CHANEL (シャネル) が、12月3日(木)から12月16日(水)の間、Warehouse TERRADA D HALL (寺田倉庫 D ホール) にてホリデー特別イベントを開催。今年はウィンター ヴィレッジの住人たちに招かれて、魔法のような冬の世界で心踊るひとときを。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/26185851/1920x1080_LOGO.jpg",
@@ -490,6 +485,11 @@
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/27111109/study11_cover_final-1.jpg",
    "tries": 0
   },
+  "https://fashionpost.jp/news/411383": {
+   "desc": "写真を中心とした展覧会を企画するギャラリー 229 (ニーニーキュー) が、出版活動をスタート。その第一弾として、写真家・小野啓による写真集『ダークモール』を12月16日 (水) に刊行した。また、刊行を記念した展覧会が2027年1月31日 (日) まで開催中。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/29035045/DSC_7974-1920x1920.jpg",
+   "tries": 0
+  },
   "https://monoque.jp/news/0fe188cedce4459775e0c2b5dc751c378670aba0/": {
    "desc": "高力ボルトの締結確認に欠かせない「合いマーク」。橋梁や建築現場で一次締めと本締めの2段階で締める際、一次締め後に線を引き、本締め後にナットだけが回って軸や座金が共回りしていないか確認するための不可欠な印だ。しかし高所や狭所で多くのボルトにペンで1本ずつ線を引く作業は、仕上がりのばらつきや膨大なマーキング点数による負担が長年の課題だった。",
    "img": "https://monoque.jp/assets/images/favicon.png",
@@ -650,11 +650,6 @@
    "img": "https://images.newswitch.jp/images/b755d1cc-2ce1-4b75-bfdb-6e3c3d855e13.jpg",
    "tries": 0
   },
-  "https://newswitch.jp/p/51182": {
-   "desc": "日本通運は物流事業の脱炭素化に向けた取り組みの一環として、日野自動車が開発した国内初の燃料電池大型トラック量産モデル「日野プロフィア Ｚ ＦＣＶ」の第１号車（写真）を導入した。実際の物流業務で活用し、...",
-   "img": "https://images.newswitch.jp/images/17b2ca72-e9f5-43fd-bd72-45d3bf9bb256.jpg",
-   "tries": 0
-  },
   "https://newswitch.jp/p/51184": {
    "desc": "ダイハツ工業は２２日、軽自動車用ストロングハイブリッドシステムを搭載した新モデルを２０２７年春ごろに発売すると発表した。ストロングハイブリッドはモーター単独で走行可能だが、大型化・複雑化しやすく軽自動...",
    "img": "https://images.newswitch.jp/images/1be4cd6d-e873-4bd9-a7e7-a04f9441b16a.jpg",
@@ -693,11 +688,6 @@
   "https://newswitch.jp/p/51191": {
    "desc": "東京大学の広川敦也大学院生と細畠拓也准教授、理化学研究所の山形豊チームディレクターらは、ニッケル・リンメッキシートを塑性加工することに成功した。厚さ３００マイクロメートル（マイクロは１００万分の１）の...",
    "img": "https://images.newswitch.jp/images/3fc317f4-62de-45ac-b6b2-0874be61d365.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51193": {
-   "desc": "愛知県蒲郡市を拠点に遺品整理・生前整理・空き家整理業務を手がけるピアルカ（愛知県蒲郡市、広浜直樹代表取締役）。本部・直営における遺品整理や解体、買い取りなどの２０２６年の年間受注件数は、前年比約１・５...",
-   "img": "https://images.newswitch.jp/images/4e33585f-976f-456e-9a07-4ddc0d977ebd.jpg",
    "tries": 0
   },
   "https://newswitch.jp/p/51194": {
@@ -835,6 +825,11 @@
    "img": "https://images.newswitch.jp/images/d04e991b-8641-4b2d-9202-36f58acd899b.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/51221": {
+   "desc": "乗用車メーカー８社が２４日発表した１１月の生産実績によると、８社合計の世界生産台数は前年同月比０・２％増の１９９万８４台となり、４カ月ぶりに前年同月を上回った。海外生産が同２・６％減と５カ月連続で減少...",
+   "img": "https://images.newswitch.jp/images/91855e5a-61c9-4a44-b057-c3c1fc44309a.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/51222": {
    "desc": "東海理化が開発した発光エンブレムが、トヨタ自動車の高級車ブランド「レクサス」の新型車「ＴＺ」に初めて採用された。メッキ調の外観と光透過性を両立し、車両の意匠性や視認性を高めた。 点灯時にはメッキ調に...",
    "img": "https://images.newswitch.jp/images/0df9f57e-280e-4186-82b1-1e411a7384ba.jpg",
@@ -843,6 +838,11 @@
   "https://newswitch.jp/p/51223": {
    "desc": "東洋炭素は米スタートアップのエックスエナジーから次世代小型モジュール炉（ＳＭＲ）の高温ガス炉４基分の黒鉛製品を受注した。受注額は５０億－６０億円の見通しで、２０２９年に納品予定。東洋炭素が受注した黒鉛...",
    "img": "https://images.newswitch.jp/images/342bdc7a-b99a-4f08-b7b1-f7e4fed02d3c.jpg",
+   "tries": 0
+  },
+  "https://newswitch.jp/p/51224": {
+   "desc": "ハリマ化成グループは電子部品の外部電極向けに、柔軟性と導電性を両立した樹脂銅ペーストを開発した。積層セラミックコンデンサー（ＭＬＣＣ）など電子部品の電極材料は一般的に銀が使われるが、貴金属価格の変動や...",
+   "img": "https://images.newswitch.jp/images/17b6bc6a-acd7-4fd0-8270-51189e674918.jpg",
    "tries": 0
   },
   "https://newswitch.jp/p/51226": {
@@ -873,7 +873,6 @@
   "https://newswitch.jp/p/51161": "2026-12-28T06:17:09.285540+09:00",
   "https://newswitch.jp/p/51162": "2026-12-28T06:17:09.285540+09:00",
   "https://newswitch.jp/p/51163": "2026-12-28T14:17:07.987655+09:00",
-  "https://newswitch.jp/p/51182": "2026-12-23T16:17:08.445352+09:00",
   "https://newswitch.jp/p/51184": "2026-12-24T06:17:09.571079+09:00",
   "https://newswitch.jp/p/51185": "2026-12-24T06:17:09.571079+09:00",
   "https://newswitch.jp/p/51186": "2026-12-24T12:17:10.577839+09:00",
@@ -882,7 +881,6 @@
   "https://newswitch.jp/p/51189": "2026-12-24T06:17:09.571079+09:00",
   "https://newswitch.jp/p/51190": "2026-12-24T06:17:09.571079+09:00",
   "https://newswitch.jp/p/51191": "2026-12-24T16:17:07.967937+09:00",
-  "https://newswitch.jp/p/51193": "2026-12-24T06:17:09.571079+09:00",
   "https://newswitch.jp/p/51194": "2026-12-24T06:17:09.571079+09:00",
   "https://newswitch.jp/p/51195": "2026-12-25T06:17:09.684285+09:00",
   "https://newswitch.jp/p/51196": "2026-12-25T06:17:09.684285+09:00",
@@ -910,8 +908,10 @@
   "https://newswitch.jp/p/51218": "2026-12-28T06:17:09.285540+09:00",
   "https://newswitch.jp/p/51219": "2026-12-28T06:17:09.285540+09:00",
   "https://newswitch.jp/p/51220": "2026-12-28T14:17:07.987655+09:00",
+  "https://newswitch.jp/p/51221": "2026-12-29T14:17:08.477853+09:00",
   "https://newswitch.jp/p/51222": "2026-12-29T06:17:08.011613+09:00",
   "https://newswitch.jp/p/51223": "2026-12-29T06:17:08.011613+09:00",
+  "https://newswitch.jp/p/51224": "2026-12-29T14:17:08.477853+09:00",
   "https://newswitch.jp/p/51226": "2026-12-29T06:17:08.011613+09:00",
   "https://newswitch.jp/p/51227": "2026-12-29T06:17:08.011613+09:00",
   "https://newswitch.jp/p/51228": "2026-12-28T11:17:07.977126+09:00"

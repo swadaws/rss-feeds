@@ -190,11 +190,6 @@
    "img": "https://bt.imgix.net/magazine/33526/main/1798382809390_560edb86f22b5c61333f357a0d8ae897.jpg?v=20&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
    "tries": 0
   },
-  "https://fashionpost.jp/news/408705": {
-   "desc": "JW ANDERSON (JW アンダーソン) が、UGG (アグ) とのコラボレーションコレクションのキャンペーンを公開。Tanya & Zhenya Posternak (ターニャ＆ジェーニャ・ポステルナク) が撮影を手がけ、モデルの Kaia Gerber (カイア・ガーバー) と音楽家 Dev Hynes (デヴ・ハインズ) が出演した。",
-   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/26125010/DIGITAL_ONLINE_ONLY_sRGB_3234_IMAGINE_260717_JWANDERSON_UGG_KG_01_121_F1.jpg",
-   "tries": 0
-  },
   "https://fashionpost.jp/news/408723": {
    "desc": "STAR JEWELRY (スタージュエリー) が、「Beyond the Stars」をキーワードに掲げたホリディコレクションを展開。無限に広がる宇宙や夜空に瞬く星々をモチーフに、ブランド創立80周年を締めくくるジュエリーの数々が登場。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/11/26135137/ASTRAL-SKY-e1796006734115.jpg",
@@ -453,6 +448,11 @@
   "https://fashionpost.jp/news/411144": {
    "desc": "Valentino Garavani (ヴァレンティノ ガラヴァーニ) が、ホリデーシーズンに向けて、メゾンを象徴する「DeVain (ドゥ ヴェイン) 」バッグのカプセルコレクションを発表。フランス出身の Eloïse Labarbe-Lafon (エロイーズ・ラバルブ＝ラフォン) が撮影した幻想的なビジュアルに注目。",
    "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/24143522/Valentino_Cruise27-DevainHolidayCapsule_Logo_4x3_01.jpg",
+   "tries": 0
+  },
+  "https://fashionpost.jp/news/411192": {
+   "desc": "Louis Vuitton (ルイ・ヴィトン) のシグネチャーレザー・ライン「エピ」から、新作コレクションが登場。誕生から40年以上を経てなお愛されれるレザーを、メゾンを象徴する5つのバッグを通じて、再解釈する。同アイテムは、2027年1月1日(金)から発売される予定だ。",
+   "img": "https://static.fashionpost.jp/article/wp-content/uploads/2026/12/24170322/WOMAN-CAMPAIGN_EPI-LEATHER2027_EDITORIALIZATION_NUMBER_DIGITAL_PRESS_KIT_IMG10_TIFF_CMJN_1920x1080.jpg",
    "tries": 0
   },
   "https://fashionpost.jp/news/411193": {

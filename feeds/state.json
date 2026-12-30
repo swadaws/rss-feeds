@@ -655,19 +655,14 @@
    "img": "https://images.newswitch.jp/images/b755d1cc-2ce1-4b75-bfdb-6e3c3d855e13.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/51165": {
+   "desc": "宇宙輸送ビジネス飛躍 ２０２６年は日本の宇宙開発における変革の年だった。大型基幹ロケット「Ｈ３」の運用が再開し、６月に新形態の打ち上げ成功、三菱重工業に一部移行するなどの動きが進展...",
+   "img": "https://images.newswitch.jp/images/4a01d745-4adb-4b67-9b32-68cd00d229b8.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/51166": {
    "desc": "大阪ラセン管工業（大阪市西淀川区、小泉星児社長）の内径０・９ミリメートルの「ナノフレックス」が、世界最小径の金属製フレキシブルチューブのギネス世界記録に認定された。超精密機器や内視鏡など医療機器の革新...",
    "img": "https://images.newswitch.jp/images/894b69ca-a891-41a9-86c9-926b15f9fcfe.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51186": {
-   "desc": "品質は日本基準／国内工場設立視野 ＥＭＴ（横浜市西区、山本浩二代表取締役）は、２０２７年春に日本市場に自社ブランドの軽電気自動車（ＥＶ）を投入する。中国江蘇省の塩城工場で量産準備を進めており、中国のサ...",
-   "img": "https://images.newswitch.jp/images/578decd8-c2f6-441c-adfb-07d91f82ed0e.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51188": {
-   "desc": "富士フイルムは先端レジストの開発・品質保証設備を増強する。富士フイルムエレクトロニクスマテリアルズの静岡工場（静岡県吉田町）で、ＡｒＦ（フッ化アルゴン）レジストの評価に使用するＡｒＦ液浸露光機などを更...",
-   "img": "https://images.newswitch.jp/images/95dde9b6-6d8c-41cc-8968-0dbcbf3f92cd.jpg",
    "tries": 0
   },
   "https://newswitch.jp/p/51191": {
@@ -850,6 +845,11 @@
    "img": "https://images.newswitch.jp/images/c0e519c7-071f-4ea1-9608-a9ac7b046af7.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/51231": {
+   "desc": "内閣官房・有識者会議、新制度検討を要望 東京都内の大学の定員増加を抑制する「２３区規制」の延長をめぐる議論が結論を出せない状況に陥っている。内閣官房の有識者会議は、規制延長の判断を...",
+   "img": "https://images.newswitch.jp/images/c06baf85-998c-46da-a297-c99fe21756b5.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/51232": {
    "desc": "太陽光発電の経済メリット追求 中堅・中小企業などが参加する「再エネ１００宣言ＲＥＡｃｔｉｏｎ（アールイーアクション）協議会」の集計によると、２０２５年度時点で参加する１１１社・団体...",
    "img": "https://images.newswitch.jp/images/6a0a1dec-bfe7-4be5-86d9-05befe8eb6ae.png",
@@ -874,9 +874,8 @@
   "https://newswitch.jp/p/51161": "2026-12-28T06:17:09.285540+09:00",
   "https://newswitch.jp/p/51162": "2026-12-28T06:17:09.285540+09:00",
   "https://newswitch.jp/p/51163": "2026-12-28T14:17:07.987655+09:00",
+  "https://newswitch.jp/p/51165": "2026-12-30T14:17:08.615516+09:00",
   "https://newswitch.jp/p/51166": "2026-12-30T06:17:09.740386+09:00",
-  "https://newswitch.jp/p/51186": "2026-12-24T12:17:10.577839+09:00",
-  "https://newswitch.jp/p/51188": "2026-12-24T12:17:10.577839+09:00",
   "https://newswitch.jp/p/51191": "2026-12-24T16:17:07.967937+09:00",
   "https://newswitch.jp/p/51195": "2026-12-25T06:17:09.684285+09:00",
   "https://newswitch.jp/p/51196": "2026-12-25T06:17:09.684285+09:00",
@@ -913,6 +912,7 @@
   "https://newswitch.jp/p/51228": "2026-12-28T11:17:07.977126+09:00",
   "https://newswitch.jp/p/51229": "2026-12-30T06:17:09.740386+09:00",
   "https://newswitch.jp/p/51230": "2026-12-30T06:17:09.740386+09:00",
+  "https://newswitch.jp/p/51231": "2026-12-30T14:17:08.615516+09:00",
   "https://newswitch.jp/p/51232": "2026-12-30T06:17:09.740386+09:00",
   "https://newswitch.jp/p/51239": "2026-12-30T06:17:09.740386+09:00"
  },

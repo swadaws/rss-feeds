@@ -610,6 +610,11 @@
    "img": "https://monoque.jp/assets/images/favicon.png",
    "tries": 0
   },
+  "https://newswitch.jp/p/51116": {
+   "desc": "人材育成・供給網軸に ２０２６年は産学官組織「九州半導体人材育成等コンソーシアム」の第１期の取り組みが佳境に入った年と言える。同コンソーシアムは２２年３月の発足から５年を第１期とし...",
+   "img": "https://images.newswitch.jp/images/33607604-623f-4503-81e5-bb2a34a6ce60.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/51134": {
    "desc": "精密制御で省人化、増産容易 ダイセルは次世代型の化学プラントの実現に力を入れている。同社が提唱するデスクトップサイズの工場「マイクロプラント」で、６月に新井工場（新潟県妙高市）で半...",
    "img": "https://images.newswitch.jp/images/247831c4-6c4a-4e08-ae33-6bfb8a2982dd.jpg",
@@ -670,6 +675,11 @@
    "img": "https://images.newswitch.jp/images/894b69ca-a891-41a9-86c9-926b15f9fcfe.jpg",
    "tries": 0
   },
+  "https://newswitch.jp/p/51167": {
+   "desc": "ロボトラック（東京都港区、羽賀雄介最高経営責任者〈ＣＥＯ〉）は、自動運転トラックを運用するエコシステム（協業の生態系）構築のため、第三者割当増資で約７億円を調達した。ＮＴＴドコモ・ベンチャーズ（東京都...",
+   "img": "https://images.newswitch.jp/images/f002cee1-a811-4d43-ab39-b79e3b95dd8d.jpg",
+   "tries": 0
+  },
   "https://newswitch.jp/p/51197": {
    "desc": "ＫＯＫＵＳＡＩ ＥＬＥＣＴＲＩＣは２３日、韓国・平沢市に半導体製造装置の新工場を建設すると発表した。成膜装置などを生産するとみられ、ＡＩ（人工知能）関連半導体向けの需要増に対応する。約５０億円を投じ、...",
    "img": "https://images.newswitch.jp/images/fd4aca8e-4ad4-457e-aa3e-4669b0d11950.jpg",
@@ -680,19 +690,9 @@
    "img": "https://images.newswitch.jp/images/ba5c6432-0447-44cf-b979-35a0a55deeff.jpg",
    "tries": 0
   },
-  "https://newswitch.jp/p/51200": {
-   "desc": "溶けるスピードまで計算 阪急阪神ホテルズ（大阪市福島区、小泉秀俊社長）は透明度の高い純氷をノミやのこぎりなどで造形した氷彫刻を宴会やパーティーなどの演出として制作している。国内の規定では高さ１メート...",
-   "img": "https://images.newswitch.jp/images/89911c70-e775-42a4-b1b9-a572553db93a.jpg",
-   "tries": 0
-  },
   "https://newswitch.jp/p/51203": {
    "desc": "ＭＷＣＣ（旧マイクロ波化学）は使用済み太陽光パネルガラスの水平リサイクルに向けた実証設備を大阪事業所（大阪市住之江区）に設置した。マイクロ波を活用し、ガラスに付着したＥＶＡ樹脂などの有機物を除去・低減...",
    "img": "https://images.newswitch.jp/images/872402a1-6596-4834-b972-dc781258f9c2.jpg",
-   "tries": 0
-  },
-  "https://newswitch.jp/p/51205": {
-   "desc": "三菱電機広報部長・高橋真倫子氏 「処事光明」発信の土台に 三菱電機は総合電機メーカーとして人工衛星から家電まで手がける。人々の生活を幅広く支えており、誠実な社風が根付いている。４月には新理念を制定して...",
-   "img": "https://images.newswitch.jp/images/4d8548db-fddf-4c1c-a956-457ba090ffe3.jpg",
    "tries": 0
   },
   "https://newswitch.jp/p/51206": {
@@ -865,6 +865,7 @@
  "fashionpost": {},
  "monoque": {},
  "newswitch": {
+  "https://newswitch.jp/p/51116": "2026-12-31T14:17:08.669924+09:00",
   "https://newswitch.jp/p/51134": "2026-12-29T06:17:08.011613+09:00",
   "https://newswitch.jp/p/51137": "2026-12-26T06:17:08.219593+09:00",
   "https://newswitch.jp/p/51146": "2026-12-30T06:17:09.740386+09:00",
@@ -877,11 +878,10 @@
   "https://newswitch.jp/p/51163": "2026-12-28T14:17:07.987655+09:00",
   "https://newswitch.jp/p/51165": "2026-12-30T14:17:08.615516+09:00",
   "https://newswitch.jp/p/51166": "2026-12-30T06:17:09.740386+09:00",
+  "https://newswitch.jp/p/51167": "2026-12-31T14:17:08.669924+09:00",
   "https://newswitch.jp/p/51197": "2026-12-25T12:17:09.722686+09:00",
   "https://newswitch.jp/p/51199": "2026-12-25T12:17:09.722686+09:00",
-  "https://newswitch.jp/p/51200": "2026-12-25T06:17:09.684285+09:00",
   "https://newswitch.jp/p/51203": "2026-12-25T16:17:10.359634+09:00",
-  "https://newswitch.jp/p/51205": "2026-12-25T09:17:09.690638+09:00",
   "https://newswitch.jp/p/51206": "2026-12-26T14:17:08.373709+09:00",
   "https://newswitch.jp/p/51207": "2026-12-26T06:17:08.219593+09:00",
   "https://newswitch.jp/p/51208": "2026-12-26T06:17:08.219593+09:00",
